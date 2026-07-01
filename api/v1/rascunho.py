@@ -65,14 +65,14 @@ if __name__ == "__main__":
     
     print("--- Busca de Artigos ---")
     try:
-        articles = doaj.search_articles("inteligência artificial", page=1, page_size=5)
+        articles = doaj.search_articles("Thyroid", page=1, page_size=5)
         print(json.dumps(articles, indent=2, ensure_ascii=False))
     except requests.exceptions.HTTPError as e:
         print(f"Erro ao buscar artigos: {e}")
 
     print("\n--- Busca de Periódicos ---")
     try:
-        journals = doaj.search_journals("ciência da computação", page=1, page_size=5)
+        journals = doaj.search_journals("Medicine", page=1, page_size=5)
         print(json.dumps(journals, indent=2, ensure_ascii=False))
     except requests.exceptions.HTTPError as e:
         print(f"Erro ao buscar periódicos: {e}")

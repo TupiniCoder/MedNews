@@ -1,6 +1,7 @@
 import requests
 import json
 from datetime import datetime
+import urllib.parse
 
 class DOAJAPI:
     BASE_URL = "https://doaj.org/api/v2"
@@ -13,22 +14,32 @@ class DOAJAPI:
 
     def search_articles(self, query, page=1, page_size=10, filter_str=None, sort_str=None):
         """
-        Busca artigos no DOAJ com filtros e ordenação opcionais.
+        Busca artigos no DOAJ combinando a query e os filtros (Lucene/Elasticsearch).
         """
-        endpoint = f"{self.BASE_URL}/search/articles/{query}"
+
+        if filter_str:
+            full_query = f"({query}) AND {filter_str}"
+        else:
+            full_query = query
+            
+        # 2. Como a query vai no PATH da URL, ela precisa ser codificada (URL Encode)
+        # Isso transforma espaços em %20, aspas em %22, evitando quebra do link
+        encoded_query = urllib.parse.quote(full_query)
+        
+        endpoint = f"{self.BASE_URL}/search/articles/{encoded_query}"
+        
+        # 3. O parâmetro 'sort' é nativamente suportado pela API como query param
         params = {
             "page": page,
             "pageSize": page_size
         }
-        if filter_str:
-            params["filter"] = filter_str
         if sort_str:
             params["sort"] = sort_str
 
         response = self.session.get(endpoint, params=params)
         response.raise_for_status()
         return response.json()
-
+    
     def search_journals(self, query, page=1, page_size=10):
         """
         Busca periódicos no DOAJ.
@@ -64,23 +75,24 @@ class DOAJAPI:
         """
         Retorna artigos médicos de licença comercial publicados nos últimos 3 anos.
         """
-        # Calcula intervalo de anos
         current_year = datetime.now().year
         start_year = current_year - 3
-        end_year = current_year
-        year_filter = f"year:[{start_year} TO {end_year}]"
+        
+        # 1. Filtro de ano: o DOAJ aceita o atalho 'year' diretamente
+        year_filter = f"year:[{start_year} TO {current_year}]"
 
-        # Licenças que permitem uso comercial
-        license_filter = 'license:"CC BY" OR license:"CC BY-SA" OR license:"CC0"'
+        # 2. Filtro de licença: usar o formato indexado (hifenizado e sem aspas)
+        license_filter = "license:CC-BY OR license:CC-BY-SA OR license:CC0"
 
-        # Filtro completo
+        # 3. Junta os filtros com a sintaxe Booleana do Lucene
         full_filter = f"({year_filter}) AND ({license_filter})"
 
-        # Ordenação por ano de publicação decrescente
-        sort = "year:desc"
+        # 4. Sort seguro: 'created_date' é o campo oficial de data de indexação e nunca falha
+        sort = "created_date:desc" 
 
-        # Busca por termo relacionado à medicina
+        # O termo principal de busca
         query = "medicine"
+        
         return self.search_articles(
             query=query,
             page=page,

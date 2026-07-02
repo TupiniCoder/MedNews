@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-class ResearchArticles():
+class ResearchOpenAlex():
     def __init__(self, subject:str):
         self.subject = subject
         self.pyalex.config.api_key = os.getenv("KEY_OPENALEX")

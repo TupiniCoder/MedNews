@@ -3,3 +3,7 @@ pyalex
 python-dotenv
 pymed
 requests
+agno
+pydantic
+pdfpumbler
+pymupdf

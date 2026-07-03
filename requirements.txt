@@ -5,5 +5,7 @@ pymed
 requests
 agno
 pydantic
-pdfpumbler
 pymupdf
+fitz
+beautifulsoup4
+lxml

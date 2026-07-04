@@ -1,0 +1,116 @@
+from typing import Optional, List, Dict
+from datetime import datetime
+from sqlalchemy.orm import Session
+from .database import SessionLocal
+from .models import Artigo, Resumo
+
+class ArticleRepository:
+    """Active Record simplificado: acessa o banco mas expõe apenas dicionários."""
+
+    def _get_session(self) -> Session:
+        return SessionLocal()
+
+    def add_article(self, article_data: Dict) -> str:
+        """Salva um novo artigo (ou atualiza se o DOI já existir). Retorna o DOI."""
+        with self._get_session() as session:
+            existing = session.query(Artigo).filter_by(doi=article_data["doi"]).first()
+            if existing:
+                # Atualiza campos
+                for key, value in article_data.items():
+                    if key == "data_publicacao" and isinstance(value, str):
+                        value = datetime.strptime(value, "%Y-%m-%d").date()
+                    if hasattr(existing, key) and key != "doi":
+                        setattr(existing, key, value)
+            else:
+                artigo = Artigo(
+                    doi=article_data["doi"],
+                    titulo=article_data.get("titulo"),
+                    data_publicacao=self._parse_date(article_data.get("data_publicacao")),
+                    autores=article_data.get("autores"),
+                    jornal=article_data.get("jornal"),
+                    categoria_medica=article_data.get("categoria_medica"),
+                    path_pdf=article_data.get("path_pdf"),
+                    data_registro=datetime.utcnow(),
+                    is_summarized=article_data.get("is_summarized", False)
+                )
+                session.add(artigo)
+            session.commit()
+            return article_data["doi"]
+
+    def add_summary(self, doi: str, summary_data: Dict) -> None:
+        """Adiciona (ou atualiza) o resumo estruturado e marca o artigo como resumido."""
+        with self._get_session() as session:
+            artigo = session.query(Artigo).filter_by(doi=doi).first()
+            if not artigo:
+                raise ValueError(f"Artigo com DOI {doi} não encontrado.")
+
+            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            if resumo:
+                for key, value in summary_data.items():
+                    if hasattr(resumo, key):
+                        setattr(resumo, key, value)
+            else:
+                resumo = Resumo(
+                    doi=doi,
+                    metadados=summary_data.get("metadados"),
+                    populacao=summary_data.get("populacao"),
+                    intervencao=summary_data.get("intervencao"),
+                    resultados=summary_data.get("resultados"),
+                    impacto_clinico=summary_data.get("impacto_clinico"),
+                    resumo_medico=summary_data.get("resumo_medico")
+                )
+                session.add(resumo)
+
+            artigo.is_summarized = True
+            session.commit()
+
+    def get_articles_by_medical_category(self, category: str) -> List[Dict]:
+        """Busca artigos por categoria médica (texto exato)."""
+        with self._get_session() as session:
+            artigos = session.query(Artigo).filter_by(categoria_medica=category).all()
+            return [self._artigo_to_dict(a) for a in artigos]
+
+    def get_summarized_articles(self) -> List[Dict]:
+        """Retorna todos os artigos que já foram resumidos."""
+        with self._get_session() as session:
+            artigos = session.query(Artigo).filter_by(is_summarized=True).all()
+            return [self._artigo_to_dict(a) for a in artigos]
+
+    def get_article_summary(self, doi: str) -> Optional[Dict]:
+        """Recupera o resumo médico completo de um artigo."""
+        with self._get_session() as session:
+            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            if not resumo:
+                return None
+            return {
+                "doi": resumo.doi,
+                "metadados": resumo.metadados,
+                "populacao": resumo.populacao,
+                "intervencao": resumo.intervencao,
+                "resultados": resumo.resultados,
+                "impacto_clinico": resumo.impacto_clinico,
+                "resumo_medico": resumo.resumo_medico,
+            }
+
+    def _artigo_to_dict(self, artigo: Artigo) -> Dict:
+        return {
+            "doi": artigo.doi,
+            "titulo": artigo.titulo,
+            "data_publicacao": artigo.data_publicacao.isoformat() if artigo.data_publicacao else None,
+            "autores": artigo.autores,
+            "jornal": artigo.jornal,
+            "categoria_medica": artigo.categoria_medica,
+            "path_pdf": artigo.path_pdf,
+            "data_registro": artigo.data_registro.isoformat() if artigo.data_registro else None,
+            "is_summarized": artigo.is_summarized,
+        }
+
+    @staticmethod
+    def _parse_date(value):
+        if value is None:
+            return None
+        if isinstance(value, str):
+            return datetime.strptime(value, "%Y-%m-%d").date()
+        if isinstance(value, datetime):
+            return value.date()
+        return value

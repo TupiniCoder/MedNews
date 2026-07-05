@@ -62,7 +62,6 @@ class ReseachDOAJ():
             sort_str=sort
         )
     
-    @staticmethod
     def parse_article(article):
         bibjson = article.get("bibjson", {})
         
@@ -84,8 +83,12 @@ class ReseachDOAJ():
             "N/A"
         )
 
+        obter_doi = lambda bib: next((id_info.get("id") for id_info in bib.get("identifier", []) if id_info.get("type") == "doi"), "N/A")
+
+
         return {
             "title": bibjson.get("title", "N/A"),
+            "doi": obter_doi(bibjson),
             "authors": ", ".join(a.get("name", "N/A") for a in bibjson.get("author", [])),
             "pub_date": pub_date,
             "journal": bibjson.get("journal", {}).get("title", "N/A"),
@@ -94,27 +97,3 @@ class ReseachDOAJ():
         }
 
 
-# if __name__ == "__main__":
-#     doaj = DOAJAPI()
-
-#     assunto_medico = "Cancer"  # Exemplo de assunto médico
-#     print("Buscando artigos médicos com licença comercial dos últimos 3 anos...\n")
-#     try:
-#         result = doaj.search_medical_commercial_last_3_years(subject=assunto_medico, page=1, page_size=10)
-#         articles = result.get("results", [])
-        
-#         if not articles:
-#             print("Nenhum artigo encontrado.")
-#         else:
-#             for art in articles:
-#                 parsed = doaj.parse_article(art)
-#                 print("-" * 60)
-#                 print(f"Título: {parsed['title']}")
-#                 print(f"Data: {parsed['pub_date']}")
-#                 print(f"Link: {parsed['url']}")
-#                 print(f"Abstract: {parsed['abstract'][:150]}...")
-#             print("-" * 60)
-#             print(f"\nTotal de artigos indexados para essa query: {result.get('total')}")
-            
-#     except requests.exceptions.HTTPError as e:
-#         print(f"Erro na requisição: {e}")

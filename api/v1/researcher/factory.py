@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 from typing import List, Dict, Optional
-from api.v1.reseacher.doaj import ReseachDOAJ
-from api.v1.reseacher.openalex import ResearchOpenAlex
+from api.v1.researcher.doaj import ReseachDOAJ
+from api.v1.researcher.openalex import ResearchOpenAlex
 
 
 class BaseResearcher(ABC):
@@ -14,6 +14,7 @@ class BaseResearcher(ABC):
         Cada dicionário contém obrigatoriamente as chaves:
             - title
             - authors
+            - doi
             - pub_date
             - journal
             - abstract
@@ -60,7 +61,7 @@ class DOAJResearcher(BaseResearcher):
         )
         results = []
         for article in raw.get("results", []):
-            parsed = ReseachDOAJ.parse_article(article)   # ⚠️ depende de correção no doaj.py
+            parsed = ReseachDOAJ.parse_article(article)  
             parsed["source"] = "doaj"
             results.append(parsed)
         return results
@@ -93,6 +94,7 @@ class OpenAlexResearcher(BaseResearcher):
             "abstract": article.get("abstract", "N/A"),
             "url": article.get("doi", "N/A"),   # ou article.get("pdf_url", "N/A")
             "source": "openalex",
+            "doi": article.get("doi", "N/A"),
         }
 
     @staticmethod

@@ -9,3 +9,6 @@ pymupdf
 fitz
 beautifulsoup4
 lxml
+sqlalchemy
+playwright
+chromium

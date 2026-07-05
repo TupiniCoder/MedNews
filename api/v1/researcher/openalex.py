@@ -11,7 +11,7 @@ class ResearchOpenAlex:
         self.pyalex.config.email = os.getenv("EMAIL_OPENALEX")
 
     def openalex_articles(
-        self,  # CORREÇÃO: Necessário para métodos de instância
+        self,
         per_page: int = 10,
         download_content: bool = True,
         save_dir: str = "artigos_medicos" 

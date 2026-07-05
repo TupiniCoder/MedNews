@@ -84,7 +84,7 @@ if __name__ == "__main__":
     extractor = GrobidExtractor()
     
     # Coloque o caminho do seu PDF de teste aqui
-    caminho_pdf = r"C:\Users\Daniel\MedNews\artigos_medicos\W4392353344.pdf"
+    caminho_pdf = r"C:\Users\danie\MedNews\MedNews\data\artigos_medicos\"
     
     resultado = extractor.process_pdf(caminho_pdf)
     

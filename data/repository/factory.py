@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 from .database import SessionLocal
 from .models import Artigo, Resumo
 
-class ArticleRepository:
+class ArticleFactory:
     """Active Record simplificado: acessa o banco mas expõe apenas dicionários."""
 
     def _get_session(self) -> Session:
@@ -24,14 +24,17 @@ class ArticleRepository:
             else:
                 artigo = Artigo(
                     doi=article_data["doi"],
-                    titulo=article_data.get("titulo"),
-                    data_publicacao=self._parse_date(article_data.get("data_publicacao")),
-                    autores=article_data.get("autores"),
-                    jornal=article_data.get("jornal"),
-                    categoria_medica=article_data.get("categoria_medica"),
+                    titulo=article_data.get("title"),
+                    data_publicacao=self._parse_date(article_data.get("pub_date")),
+                    autores=article_data.get("authors"),
+                    jornal=article_data.get("journal"),
+                    categoria_medica=article_data.get("medical_category"),
+                    url=article_data.get("url"),
+                    has_pdf = article_data.get("has_pdf", False),
                     path_pdf=article_data.get("path_pdf"),
                     data_registro=datetime.utcnow(),
                     is_summarized=article_data.get("is_summarized", False)
+                    source=article_data.get("source"),
                 )
                 session.add(artigo)
             session.commit()
@@ -75,6 +78,12 @@ class ArticleRepository:
         with self._get_session() as session:
             artigos = session.query(Artigo).filter_by(is_summarized=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
+        
+    def get_articles_without_pdf(self) -> List[Dict]:
+        """Retorna todos os artigos que não possuem PDF disponível."""
+        with self._get_session() as session:
+            artigos = session.query(Artigo).filter_by(has_pdf=False).all()
+            return [self._artigo_to_dict(a) for a in artigos]
 
     def get_article_summary(self, doi: str) -> Optional[Dict]:
         """Recupera o resumo médico completo de um artigo."""
@@ -100,9 +109,12 @@ class ArticleRepository:
             "autores": artigo.autores,
             "jornal": artigo.jornal,
             "categoria_medica": artigo.categoria_medica,
+            "url": artigo.url,
+            "has_pdf": artigo.has_pdf,
             "path_pdf": artigo.path_pdf,
             "data_registro": artigo.data_registro.isoformat() if artigo.data_registro else None,
             "is_summarized": artigo.is_summarized,
+            "source": artigo.source,
         }
 
     @staticmethod

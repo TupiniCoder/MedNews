@@ -12,9 +12,12 @@ class Artigo(Base):
     autores = Column(Text, nullable=True)           
     jornal = Column(String(255), nullable=True)
     categoria_medica = Column(JSON, nullable=True)   # JSON string
+    has_pdf = Column(Boolean, default=False)
+    url = Column(String(500), nullable=True)
     path_pdf = Column(String(500), nullable=True)
     data_registro = Column(DateTime, default=datetime.utcnow)
     is_summarized = Column(Boolean, default=False)
+    source = Column(String(50), nullable=True)  # Fonte do artigo (ex: "doaj", "pubmed", etc.)
 
     resumo = relationship("Resumo", back_populates="artigo", uselist=False, cascade="all, delete-orphan")
 

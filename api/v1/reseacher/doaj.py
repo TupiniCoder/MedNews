@@ -62,6 +62,7 @@ class ReseachDOAJ():
             sort_str=sort
         )
     
+    @staticmethod
     def parse_article(article):
         bibjson = article.get("bibjson", {})
         

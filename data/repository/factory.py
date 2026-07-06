@@ -1,8 +1,9 @@
 from typing import Optional, List, Dict
 from datetime import datetime
 from sqlalchemy.orm import Session
-from .database import SessionLocal
-from .models import Artigo, Resumo
+from data.repository.database import SessionLocal
+from data.repository.models import Artigo, Resumo
+from dateutil import parser
 
 class ArticleFactory:
     """Active Record simplificado: acessa o banco mas expõe apenas dicionários."""
@@ -33,7 +34,7 @@ class ArticleFactory:
                     has_pdf = article_data.get("has_pdf", False),
                     path_pdf=article_data.get("path_pdf"),
                     data_registro=datetime.utcnow(),
-                    is_summarized=article_data.get("is_summarized", False)
+                    is_summarized=article_data.get("is_summarized", False),
                     source=article_data.get("source"),
                 )
                 session.add(artigo)
@@ -121,8 +122,20 @@ class ArticleFactory:
     def _parse_date(value):
         if value is None:
             return None
+            
         if isinstance(value, str):
-            return datetime.strptime(value, "%Y-%m-%d").date()
+            # Remove espaços extras nas pontas
+            value = value.strip()
+            # Define 1º de Janeiro do ano atual como padrão para preencher lacunas
+            data_padrao = datetime(datetime.now().year, 1, 1)
+            try:
+                # Converte formatos como "2026", "05/2026", "25/12/2026"
+                return parser.parse(value, default=data_padrao, dayfirst=True).date()
+            except (ValueError, TypeError):
+                return None    
         if isinstance(value, datetime):
             return value.date()
+        if isinstance(value, date):
+            return value
+            
         return value

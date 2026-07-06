@@ -1,7 +1,7 @@
 from sqlalchemy import Column, String, Date, Boolean, DateTime, Text, ForeignKey, JSON
 from sqlalchemy.orm import relationship
 from datetime import datetime
-from .database import Base
+from data.repository.database import Base, engine
 
 class Artigo(Base):
     __tablename__ = "artigos"
@@ -34,3 +34,6 @@ class Resumo(Base):
     resumo_medico = Column(Text, nullable=True)
 
     artigo = relationship("Artigo", back_populates="resumo")
+
+Base.metadata.create_all(bind=engine)
+

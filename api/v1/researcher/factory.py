@@ -132,16 +132,47 @@ class OpenAlexResearcher(BaseResearcher):
 
     def _normalize(self, article: dict) -> Dict[str, str]:
         """Traduz um registro do OpenAlex para o dicionário canônico."""
+        # Extrai nome do periódico da estrutura correta
+        primary = article.get("primary_location") or {}
+        source = primary.get("source") or {}
+        journal = source.get("display_name", "N/A")
+
         return {
             "title": article.get("title", "N/A"),
             "authors": self._extract_authors(article),
             "pub_date": article.get("publication_date", "N/A"),
-            "journal": article.get("journal", {}).get("name", "N/A") if isinstance(article.get("journal"), dict) else "N/A",
+            "journal": journal,
             "abstract": article.get("abstract", "N/A"),
-            "url": article.get("pdf_url", "N/A"),
+            "url": self._extract_url(article),
             "source": "openalex",
             "doi": article.get("doi", "N/A"),
         }
+
+    def _extract_url(self, article: dict) -> str:
+        """Extrai URL relevante do trabalho: PDF > landing page > DOI."""
+        # Tenta PDF na localização primária
+        primary = article.get("primary_location") or {}
+        pdf = primary.get("pdf_url")
+        if pdf:
+            return pdf
+
+        # Tenta PDF na melhor localização aberta
+        best_oa = article.get("best_oa_location") or {}
+        pdf = best_oa.get("pdf_url")
+        if pdf:
+            return pdf
+
+        # Fallback: landing page da localização primária
+        landing = primary.get("landing_page_url")
+        if landing:
+            return landing
+
+        # Último recurso: monta link do DOI
+        doi = article.get("doi", "")
+        if doi and doi != "N/A":
+            return f"https://doi.org/{doi}"
+
+        return "N/A"
 
     @staticmethod
     def _extract_authors(article: dict) -> str:

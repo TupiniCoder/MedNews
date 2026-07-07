@@ -138,7 +138,7 @@ class OpenAlexResearcher(BaseResearcher):
             "pub_date": article.get("publication_date", "N/A"),
             "journal": article.get("journal", {}).get("name", "N/A") if isinstance(article.get("journal"), dict) else "N/A",
             "abstract": article.get("abstract", "N/A"),
-            "url": article.get("doi", "N/A"),   # ou article.get("pdf_url", "N/A")
+            "url": article.get("pdf_url", "N/A"),
             "source": "openalex",
             "doi": article.get("doi", "N/A"),
         }

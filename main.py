@@ -23,8 +23,6 @@
 #     except requests.exceptions.HTTPError as e:
 #         print(f"Erro na requisição: {e}")
 
-from sqlalchemy import engine
-
 from api.v1.researcher.factory import ResearcherFactory
 from data.repository.factory import ArticleFactory
 from api.v1.cleaner.pdf_extractor import WebPDFExtractor
@@ -61,17 +59,19 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
 
 def extractor_pdf_from_url():
     """Função para extrair PDFs de artigos que possuem URL mas não possuem PDF armazenado."""
-    artigos_sem_pdf = ArticleFactory.get_articles_without_pdf()
+    factory = ArticleFactory()
+    artigos_sem_pdf = factory.get_articles_without_pdf()
     extractor = WebPDFExtractor()
 
     for artigo in artigos_sem_pdf:
         url = artigo.get("url")
         if url:
             try:
+                print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
                 # Aqui você chamaria a função que baixa o PDF e retorna o caminho do arquivo
                 path_pdf = extractor.extract_from_url(url)
-                ArticleFactory.update_article_pdf(artigo["doi"], path_pdf)
-                print(f"PDF baixado e atualizado para o artigo DOI: {artigo['doi']}")
+                factory.update_article_pdf(artigo["doi"], path_pdf)
+
             except Exception as e:
                 print(f"Erro ao baixar PDF para o artigo DOI: {artigo['doi']}. Erro: {e}")
         else:
@@ -104,5 +104,4 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-
-search_and_store_articles(fontes="doaj", assunto_medico="Semaglutide")
+search_and_store_articles(fontes="semantic_scholar", assunto_medico="Thyroid Cancer")

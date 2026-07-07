@@ -40,6 +40,16 @@ class ArticleFactory:
                 session.add(artigo)
             session.commit()
             return article_data["doi"]
+        
+    def update_article_pdf(self, doi: str, path_pdf: Optional[str]) -> None:
+        """Atualiza o caminho do PDF de um artigo existente."""
+        with self._get_session() as session:
+            artigo = session.query(Artigo).filter_by(doi=doi).first()
+            if not artigo:
+                raise ValueError(f"Artigo com DOI {doi} não encontrado.")
+            artigo.path_pdf = path_pdf
+            artigo.has_pdf = bool(path_pdf)
+            session.commit()
 
     def add_summary(self, doi: str, summary_data: Dict) -> None:
         """Adiciona (ou atualiza) o resumo estruturado e marca o artigo como resumido."""

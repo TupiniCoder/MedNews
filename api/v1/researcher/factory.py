@@ -1,7 +1,10 @@
 from abc import ABC, abstractmethod
+import re
 from typing import List, Dict, Optional
 from api.v1.researcher.doaj import ReseachDOAJ
 from api.v1.researcher.openalex import ResearchOpenAlex
+from api.v1.researcher.semantic_scholar import SemanticScholarAPI
+from api.v1.researcher.europe_pmc import EuropePMC
 
 
 class BaseResearcher(ABC):
@@ -67,6 +70,49 @@ class DOAJResearcher(BaseResearcher):
         return results
 
 
+# ── Adapter SemanticScholar ──────────────────────────────────────────────
+class SemanticScholarResearcher(BaseResearcher):
+    def __init__(self):
+        self._api = SemanticScholarAPI()
+
+    def search(self, query: str, page: int = 1, page_size: int = 10) -> List[Dict[str, str]]:
+        articles = self._api.buscar_por_assunto(query, limite=page_size)
+        results = []
+        for article in articles:
+            parsed = self._normalize(article)
+            parsed["source"] = "semantic_scholar"
+            results.append(parsed)
+        return results
+
+    def _normalize(self, article: dict) -> Dict[str, str]:
+        external_ids = article.get("externalIds") or {}
+        doi = external_ids.get("DOI", "N/A")
+        doi_url = f"https://doi.org/{doi}" if doi != "N/A" else article.get("url", "N/A")
+        oa_pdf = article.get("openAccessPdf") or {}
+        url_final = oa_pdf.get("url", doi_url)
+
+        return {
+            "title": article.get("title") or "N/A",
+            "authors": self._extract_authors(article),
+            # Prioriza a data completa, faz fallback pro ano apenas
+            "pub_date": article.get("publicationDate") or str(article.get("year", "N/A")),
+            # No Semantic Scholar, o jornal vem no campo "venue"
+            "journal": article.get("venue") or "N/A",
+            "abstract": article.get("abstract") or "N/A",
+            "url": url_final, 
+            "source": "semanticscholar",
+            "doi": doi
+        }
+
+    @staticmethod
+    def _extract_authors(article: dict) -> str:
+        authors = article.get("authors", [])
+        if not authors:
+            return "N/A"
+        return ", ".join(
+            a.get("name", "N/A") for a in authors if isinstance(a, dict) and "name" in a
+        )
+
 # ── Adapter OpenAlex ──────────────────────────────────────────
 class OpenAlexResearcher(BaseResearcher):
     def __init__(self):
@@ -106,7 +152,50 @@ class OpenAlexResearcher(BaseResearcher):
             a.get("name", "N/A") for a in authors if isinstance(a, dict)
         )
 
+# ── Adapter Europe PMC ─────────────────────────────────────────
+class EuropePMCResearcher(BaseResearcher):
+    def __init__(self):
+        self._api = EuropePMC()
 
+    def search(self, query: str, page: int = 1, page_size: int = 10) -> List[Dict[str, str]]:
+        articles = self._api.search_articles(query=query, page=page, page_size=page_size)
+        results = []
+        for article in articles:
+            parsed = self._normalize(article)
+            parsed["source"] = "europe_pmc"
+            results.append(parsed)
+        return results
+
+    def _normalize(self, article: dict) -> Dict[str, str]:
+        """Traduz um registro do Europe PMC para o dicionário canônico."""
+        
+        doi = article.get("doi", "N/A")
+        url_final = f"https://doi.org/{doi}" if doi != "N/A" else "N/A"
+        # O Europe PMC envia uma lista de URLs. Vamos caçar especificamente o PDF aberto.
+        lista_urls = article.get("fullTextUrlList", {}).get("fullTextUrl", [])
+        for link in lista_urls:
+            # Pegamos o link que é explicitamente o PDF hospedado no próprio Europe PMC
+            if link.get("documentStyle") == "pdf" and "europepmc.org" in link.get("url", ""):
+                url_final = link.get("url")
+                break
+        # 2. Limpeza de Abstract (O Europe PMC às vezes manda tags HTML)
+        abstract_sujo = article.get("abstractText", "N/A")
+        abstract_limpo = re.sub(r'<[^>]+>', '', abstract_sujo) if abstract_sujo != "N/A" else "N/A"
+
+        return {
+            "title": article.get("title", "N/A"),
+            # O EuropePMC já entrega a string de autores pronta, separada por vírgula
+            "authors": article.get("authorString", "N/A"),
+            "pub_date": article.get("firstPublicationDate", str(article.get("pubYear", "N/A"))),
+            "journal": article.get("journalTitle", "N/A"),
+            "abstract": abstract_limpo,
+            "url": url_final, 
+            "source": "europepmc",
+            "doi": doi
+        }
+    
 # Registro das implementações conhecidas (ponto de extensão: basta adicionar mais linhas)
 ResearcherFactory.register("doaj", DOAJResearcher)
 ResearcherFactory.register("openalex", OpenAlexResearcher)
+ResearcherFactory.register("semantic_scholar", SemanticScholarResearcher)
+ResearcherFactory.register("europe_pmc", EuropePMCResearcher)

@@ -20,25 +20,24 @@ class ResearchOpenAlex:
         Busca artigos médicos abertos com licença CC-BY e 
         retorna metadados estruturados e os caminhos dos arquivos baixados.
         """
-        PUBLISHERS_LIVRES = (
-            "P4310320527" # Frontiers Media SA
-            "|P4310315561" # MDPI
-            "|P4310315706" # Public Library of Science (PLOS)
-            "|P4310319900" # Springer Nature
-            "|P4310319965" # BMC Medicine
-            "|P4310315706" # PLOS Medicine
-            "|P4310320257" # JAMA Network Open
-        )
+        # PUBLISHERS_LIVRES = (
+        #     "P4310320527" # Frontiers Media SA
+        #     "|P4310315561" # MDPI
+        #     "|P4310315706" # Public Library of Science (PLOS)
+        #     "|P4310319900" # Springer Nature
+        #     "|P4310319965" # BMC Medicine
+        #     "|P4310315706" # PLOS Medicine
+        #     "|P4310320257" # JAMA Network Open
+        # )
 
         filter_configs = {
             "title.search": self.subject, # Usando o atributo da classe
             "title_and_abstract.search":"Randomized|Randomised|Double-blind|Double-masked|Multicenter|Placebo-controlled|Systematic review|Meta-analysis|Prospective cohort",
             "concepts.id": "C71924100",  
             "type": "article",
-            "primary_location.source.host_organization": PUBLISHERS_LIVRES,
+            # "primary_location.source.host_organization": PUBLISHERS_LIVRES,
             "citation_normalized_percentile.is_in_top_10_percent": True, 
             "is_oa": True,
-            "best_oa_location.license": "cc-by|cc0|pd|cc-by-sa",
             "publication_year":'2026|2025|2024|2023|2022|2021|2020',
             "is_retracted": False
         }

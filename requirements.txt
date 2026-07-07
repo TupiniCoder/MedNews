@@ -13,3 +13,5 @@ sqlalchemy
 playwright
 chromium
 toons
+curl_cffi
+playwright_stealth

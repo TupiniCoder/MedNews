@@ -4,8 +4,10 @@ from pydantic import BaseModel, Field
 from typing import List, Optional, Text
 import os
 from dotenv import load_dotenv
+from pathlib import Path
 
-load_dotenv()  
+# Carrega .env do diretório raiz do projeto
+load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env')  
 
 
 SYSTEM_PROMPT = """\
@@ -32,11 +34,15 @@ class ArticleSpecialties(BaseModel):
 class Medical_CategorizerAgent:
 
     def __init__(self, model_id: str = "deepseek/deepseek-v4-pro", temperature: float = 0.3):
+            api_key = os.getenv("OPENROUTER_API_KEY")
+            if not api_key:
+                raise ValueError("OPENROUTER_API_KEY não encontrada. Verifique o arquivo .env ou a variável de ambiente.")
+
             self.agent = Agent(
                 model=OpenRouter(
                     id=model_id, 
                     temperature=temperature, 
-                    api_key=os.getenv("OPENROUTER_API_KEY"),
+                    api_key=api_key,
                     ),
                 instructions=SYSTEM_PROMPT,
                 

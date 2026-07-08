@@ -1,5 +1,6 @@
+
 from sqlalchemy import Column, String, Date, Boolean, DateTime, Text, ForeignKey, JSON
-from sqlalchemy.orm import relationship
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 from datetime import datetime
 from data.repository.database import Base, engine
 
@@ -11,7 +12,7 @@ class Artigo(Base):
     data_publicacao = Column(Date, nullable=True)
     autores = Column(Text, nullable=True)           
     jornal = Column(String(255), nullable=True)
-    categoria_medica = Column(JSON, nullable=True)   # JSON string
+    categoria_medica: Mapped[list[str] | None] = mapped_column(JSON, nullable=True)
     has_pdf = Column(Boolean, default=False)
     url = Column(String(500), nullable=True)
     path_pdf = Column(String(500), nullable=True)

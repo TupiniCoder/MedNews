@@ -1,5 +1,5 @@
 from typing import Optional, List, Dict
-from datetime import datetime
+from datetime import datetime, date
 from sqlalchemy.orm import Session
 from data.repository.database import SessionLocal
 from data.repository.models import Artigo, Resumo
@@ -50,6 +50,7 @@ class ArticleFactory:
             artigo.path_pdf = path_pdf
             artigo.has_pdf = bool(path_pdf)
             session.commit()
+            
 
     def add_summary(self, doi: str, summary_data: Dict) -> None:
         """Adiciona (ou atualiza) o resumo estruturado e marca o artigo como resumido."""

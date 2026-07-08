@@ -1,41 +1,17 @@
-# if __name__ == "__main__":
-#     doaj = ReseachDOAJ()
-
-#     assunto_medico = "Cancer"  # Exemplo de assunto médico
-#     print("Buscando artigos médicos com licença comercial dos últimos 3 anos...\n")
-#     try:
-#         result = doaj.search_medical_commercial_last_3_years(subject=assunto_medico, page=1, page_size=10)
-#         articles = result.get("results", [])
-        
-#         if not articles:
-#             print("Nenhum artigo encontrado.")
-#         else:
-#             for art in articles:
-#                 parsed = doaj.parse_article(art)
-#                 print("-" * 60)
-#                 print(f"Título: {parsed['title']}")
-#                 print(f"Data: {parsed['pub_date']}")
-#                 print(f"Link: {parsed['url']}")
-#                 print(f"Abstract: {parsed['abstract'][:150]}...")
-#             print("-" * 60)
-#             print(f"\nTotal de artigos indexados para essa query: {result.get('total')}")
-            
-#     except requests.exceptions.HTTPError as e:
-#         print(f"Erro na requisição: {e}")
-
 from api.v1.researcher.factory import ResearcherFactory
 from data.repository.factory import ArticleFactory
-from api.v1.cleaner.pdf_extractor import WebPDFExtractor
+from api.v1.cleaner.pdf_extractor import ExtractorPMC
 from api.v1.cleaner.grobid_api import GrobidExtractor
 from api.v1.agents.slicer_agent import ArticleSlicer
 from api.v1.agents.summarizer_agent import ArticleSummary
+from api.v1.agents.categorizer_agent import Medical_CategorizerAgent
+from dotenv import load_dotenv
 
-
-
+load_dotenv()
 
 def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
     """Função para buscar artigos médicos e armazená-los no banco de dados."""
-    sources = fontes #str ou lista de fontes, ex: ['doaj', 'openalex']
+    sources = fontes
     subject = assunto_medico  # Exemplo de assunto médico
 
     resultado = ResearcherFactory.search(
@@ -44,8 +20,14 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
     )
 
     for artigo in resultado:
-        try:
 
+        title = artigo.get("title", "Título não disponível")
+        categorizer = Medical_CategorizerAgent()
+        specialities = categorizer.categorize_article(title)
+        artigo['medical_category'] = specialities
+        
+        
+        try:
             ArticleFactory().add_article(article_data=artigo)
         except Exception as e:
             print(f"Erro ao adicionar artigo: {e}")
@@ -55,13 +37,14 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
         print(f"Data: {artigo['pub_date']}")
         print(f"Link: {artigo['url']}")
         print(f"Abstract: {artigo['abstract'][:150]}...")
+        print(f"Journal: {artigo["journal"]}")
 
 
 def extractor_pdf_from_url():
     """Função para extrair PDFs de artigos que possuem URL mas não possuem PDF armazenado."""
     factory = ArticleFactory()
     artigos_sem_pdf = factory.get_articles_without_pdf()
-    extractor = WebPDFExtractor()
+    extractor = ExtractorPMC()
 
     for artigo in artigos_sem_pdf:
         url = artigo.get("url")
@@ -69,13 +52,14 @@ def extractor_pdf_from_url():
             try:
                 print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
                 # Aqui você chamaria a função que baixa o PDF e retorna o caminho do arquivo
-                path_pdf = extractor.extract_from_url(url)
+                path_pdf = extractor.baixar_pdf_europepmc(url)
                 factory.update_article_pdf(artigo["doi"], path_pdf)
 
             except Exception as e:
                 print(f"Erro ao baixar PDF para o artigo DOI: {artigo['doi']}. Erro: {e}")
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui URL para download do PDF.")
+
 
 def cleaner_and_summarizer():
     """Função para limpar e resumir artigos que possuem PDF armazenado."""
@@ -104,4 +88,4 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-search_and_store_articles(fontes="semantic_scholar", assunto_medico="Thyroid Cancer")
+search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")

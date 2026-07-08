@@ -147,7 +147,7 @@ class OpenAlexResearcher(BaseResearcher):
             "source": "openalex",
             "doi": article.get("doi", "N/A"),
         }
-
+    
     def _extract_url(self, article: dict) -> str:
         """Extrai URL relevante do trabalho: PDF > landing page > DOI."""
         # Tenta PDF na localização primária
@@ -173,6 +173,7 @@ class OpenAlexResearcher(BaseResearcher):
             return f"https://doi.org/{doi}"
 
         return "N/A"
+
 
     @staticmethod
     def _extract_authors(article: dict) -> str:
@@ -212,13 +213,22 @@ class EuropePMCResearcher(BaseResearcher):
         # 2. Limpeza de Abstract (O Europe PMC às vezes manda tags HTML)
         abstract_sujo = article.get("abstractText", "N/A")
         abstract_limpo = re.sub(r'<[^>]+>', '', abstract_sujo) if abstract_sujo != "N/A" else "N/A"
+        
+        journal_info = article.get("journalInfo", {})
+        journal_obj = journal_info.get("journal", {})
+        journal_name = journal_obj.get("title")
+
+        if not journal_name:
+            book_details = article.get("bookOrReportDetails", {})
+            journal_name = book_details.get("publisher", "N/A")
+        
 
         return {
             "title": article.get("title", "N/A"),
             # O EuropePMC já entrega a string de autores pronta, separada por vírgula
             "authors": article.get("authorString", "N/A"),
             "pub_date": article.get("firstPublicationDate", str(article.get("pubYear", "N/A"))),
-            "journal": article.get("journalTitle", "N/A"),
+            "journal": journal_name,
             "abstract": abstract_limpo,
             "url": url_final, 
             "source": "europepmc",

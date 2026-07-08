@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from pathlib import Path
 
 # Carrega .env do diretório raiz do projeto
-load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env')  
+load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env', override=True)  
 
 
 # --- Agent definition ---

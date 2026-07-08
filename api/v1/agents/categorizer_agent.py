@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from pathlib import Path
 
 # Carrega .env do diretório raiz do projeto
-load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env')  
+load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env' , override=True)  
 
 
 SYSTEM_PROMPT = """\
@@ -54,4 +54,4 @@ class Medical_CategorizerAgent:
     def categorize_article(self, article_title: str) -> List[str]:
             """Recebe o título de um artigo e retorna uma lista de especialidades médicas em Português do Brasil."""
             result = self.agent.run(article_title)
-            return result.content
+            return result.content.especialidades

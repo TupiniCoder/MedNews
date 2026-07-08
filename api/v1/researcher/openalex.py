@@ -2,13 +2,18 @@ import os
 import requests
 from pathlib import Path
 from typing import Union, List, Dict, Any
+import pyalex
 from pyalex import Works 
+from dotenv import load_dotenv
+    
+load_dotenv()
 
 class ResearchOpenAlex:
+    
     def __init__(self, subject: str):
         self.subject = subject
-        self.pyalex.config.api_key = os.getenv("KEY_OPENALEX")
-        self.pyalex.config.email = os.getenv("EMAIL_OPENALEX")
+        pyalex.config.api_key = os.getenv("KEY_OPENALEX")
+        pyalex.config.email = os.getenv("EMAIL")
 
     def openalex_articles(
         self,
@@ -89,8 +94,27 @@ class ResearchOpenAlex:
             # LÓGICA DE DOWNLOAD
             # ==========================================
             pdf_url = None
-            if w.get('primary_location') and w['primary_location'].get('pdf_url'):
-                pdf_url = w['primary_location']['pdf_url']
+            
+            # 1. Verifica se a localização primária tem o link do PDF diretamente
+            if w.get('primary_location'):
+                pdf_url = w['primary_location'].get('pdf_url')
+
+            # 2. Alternativa: Busca na melhor localização aberta (Nome correto: best_oa_location)
+            if not pdf_url and w.get('best_oa_location'):
+                pdf_url = w['best_oa_location'].get('pdf_url')
+                
+            # 3. Força Bruta: Varre todas as localizações (locations) conhecidas pelo OpenAlex
+            if not pdf_url and w.get('locations'):
+                for loc in w['locations']:
+                    if loc and loc.get('pdf_url'):
+                        pdf_url = loc['pdf_url']
+                        break
+            
+            # (Opcional) 4. Fallback final pela chave open_access global
+            if not pdf_url and w.get('open_access') and w['open_access'].get('oa_url'):
+                oa_url = w['open_access']['oa_url']
+                if oa_url.endswith('.pdf'):
+                    pdf_url = oa_url
 
             if pdf_url:
                 try:
@@ -132,7 +156,8 @@ class ResearchOpenAlex:
                 "publication_date": pub_date,
                 "doi": doi,
                 "pdf_saved_path": pdf_path_saved, 
-                "html_saved_path": html_saved_path
+                "html_saved_path": html_saved_path,
+                "url": pdf_url
             })
 
         return enriched

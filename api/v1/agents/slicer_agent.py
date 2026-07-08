@@ -1,9 +1,13 @@
 from agno.agent import Agent
-from agno.models.openai import OpenAIChat
+from agno.models.openrouter import OpenRouter
 from pydantic import BaseModel, Field
 from typing import Optional, Text
 import os
+from dotenv import load_dotenv
+from pathlib import Path
 
+# Carrega .env do diretório raiz do projeto
+load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env', override=True)  
 
 # --- Pydantic models matching criteria_resumo.json ---
 class Metadados(BaseModel):
@@ -120,12 +124,21 @@ class ArticleSlicer:
     """Summarizes a medical article into a structured Pydantic model."""
 
     def __init__(self, model_id: str = "deepseek/deepseek-v4-pro", temperature: float = 0.1):
+        api_key = os.getenv("OPENROUTER_API_KEY")
+        if not api_key:
+            raise ValueError("OPENROUTER_API_KEY não encontrada. Verifique o arquivo .env ou a variável de ambiente.")
+        
+        print(f"DEBUG: OPENROUTER_API_KEY loaded: {api_key[:6]}...{api_key[-4:]}")
+
         self.agent = Agent(
-            model=OpenAIChat(id=model_id, temperature=temperature),
-            output_model=ResumoEstruturado,
-            system_prompt=SYSTEM_PROMPT,
-            base_url="https://openrouter.ai",
-            api_key=os.getenv("OPENROUTER_API_KEY")
+            model=OpenRouter(
+                    id=model_id, 
+                    temperature=temperature, 
+                    api_key=api_key,
+                    ),
+            output_schema=ResumoEstruturado,
+            instructions=SYSTEM_PROMPT,
+            api_key=api_key
             # Optional: add memory if needed across runs
             # memory=AgentMemory(),
         )
@@ -134,4 +147,3 @@ class ArticleSlicer:
         """Run the agent on the given article text and return structured output."""
         result: ResumoEstruturado = self.agent.run(article_text)
         return result.model_dump() #Converte o objeto Pydantic para um dicionario Python.
-

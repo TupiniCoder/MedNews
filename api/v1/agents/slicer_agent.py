@@ -1,9 +1,11 @@
 from agno.agent import Agent
-from agno.models.openai import OpenAIChat
+from agno.models.openrouter import OpenRouter
 from pydantic import BaseModel, Field
 from typing import Optional, Text
 import os
+from dotenv import load_dotenv
 
+load_dotenv()  
 
 # --- Pydantic models matching criteria_resumo.json ---
 class Metadados(BaseModel):
@@ -121,10 +123,13 @@ class ArticleSlicer:
 
     def __init__(self, model_id: str = "deepseek/deepseek-v4-pro", temperature: float = 0.1):
         self.agent = Agent(
-            model=OpenAIChat(id=model_id, temperature=temperature),
-            output_model=ResumoEstruturado,
-            system_prompt=SYSTEM_PROMPT,
-            base_url="https://openrouter.ai",
+            model=OpenRouter(
+                    id=model_id, 
+                    temperature=temperature, 
+                    api_key=os.getenv("OPENROUTER_API_KEY"),
+                    ),
+            output_schema=ResumoEstruturado,
+            instructions=SYSTEM_PROMPT,
             api_key=os.getenv("OPENROUTER_API_KEY")
             # Optional: add memory if needed across runs
             # memory=AgentMemory(),

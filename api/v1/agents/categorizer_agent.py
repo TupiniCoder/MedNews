@@ -1,5 +1,5 @@
 from agno.agent import Agent
-from agno.models.openrouter import OpenRouterResponses
+from agno.models.openrouter import OpenRouter
 from pydantic import BaseModel, Field
 from typing import List, Optional, Text
 import os
@@ -33,7 +33,7 @@ class Medical_CategorizerAgent:
 
     def __init__(self, model_id: str = "deepseek/deepseek-v4-pro", temperature: float = 0.3):
             self.agent = Agent(
-                model=OpenRouterResponses(
+                model=OpenRouter(
                     id=model_id, 
                     temperature=temperature, 
                     api_key=os.getenv("OPENROUTER_API_KEY"),

@@ -20,6 +20,7 @@ class SemanticScholarAPI:
             "query": assunto,
             "limit": limite,
             "fieldsOfStudy": "Medicine", # Filtro estrito para literatura médica
+            "publicationTypes": "ClinicalTrial,MetaAnalysis,Review",
             "fields": "title,authors,year,publicationDate,venue,abstract,isOpenAccess,openAccessPdf,externalIds,url"
         }
         

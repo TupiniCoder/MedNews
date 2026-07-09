@@ -16,3 +16,4 @@ chromium
 toons
 curl_cffi
 llama-parse
+nest_asyncio

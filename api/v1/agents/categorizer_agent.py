@@ -54,4 +54,7 @@ class Medical_CategorizerAgent:
     def categorize_article(self, article_title: str) -> List[str]:
             """Recebe o título de um artigo e retorna uma lista de especialidades médicas em Português do Brasil."""
             result = self.agent.run(article_title)
-            return result.content.especialidades
+            if result.content:
+                return result.content.especialidades
+            else:
+                return result.content

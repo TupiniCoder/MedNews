@@ -96,6 +96,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-# search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
-# extractor_pdf_from_url()
+search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
+extractor_pdf_from_url()
 cleaner_and_summarizer()

@@ -76,21 +76,3 @@ class GrobidExtractor:
             "abstract": abstract_text,
             "body": body_text.strip()
         }
-
-# ==========================================
-# TESTE DE EXECUÇÃO
-# ==========================================
-if __name__ == "__main__":
-    extractor = GrobidExtractor()
-    
-    # Coloque o caminho do seu PDF de teste aqui
-    caminho_pdf = r"C:\Users\danie\MedNews\MedNews\data\artigos_medicos"
-    
-    resultado = extractor.process_pdf(caminho_pdf)
-    
-    if resultado:
-        print("-" * 60)
-        print(f"TÍTULO DO ARTIGO:\n{resultado['title']}\n")
-        print(f"ABSTRACT:\n{resultado['abstract'][:300]}...\n")
-        print(f"CORPO DO TEXTO (AMOSTRA):\n{resultado['body'][:800]}...")
-        print("-" * 60)

@@ -5,6 +5,7 @@ from typing import Optional, Text
 import os
 from dotenv import load_dotenv
 from pathlib import Path
+from .slicer_agent import ResumoEstruturado
 
 # Carrega .env do diretório raiz do projeto
 load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env', override=True)  
@@ -66,17 +67,15 @@ class ArticleSummary:
             api_key = os.getenv("OPENROUTER_API_KEY")
             if not api_key:
                 raise ValueError("OPENROUTER_API_KEY não encontrada. Verifique o arquivo .env ou a variável de ambiente.")
-            
-            print(f"DEBUG: OPENROUTER_API_KEY loaded: {api_key[:6]}...{api_key[-4:]}")
 
             self.agent = Agent(
                   model=OpenRouter(
                     id=model_id, 
                     temperature=temperature, 
                     api_key=api_key,
+                    max_tokens=8000
                     ),
                 instructions=SYSTEM_PROMPT,
-                api_key=api_key
                 # Optional: add memory if needed across runs
                 # memory=AgentMemory(),
             )
@@ -115,7 +114,7 @@ class ArticleSummary:
                 summary_lines.append(f"Conclusão Factual: {article_sliced['impacto_clinico'].get('conclusao_factual', 'N/A')}")
 
             objeto_toon = toons.dumps(summary_lines)     #Objeto TOON e mais adequado para input de LLM
-
+            
             #Chama LLM para gerar resumo final
             final_summary = self.agent.run(objeto_toon)  #Retorna o resumo final em texto
             return final_summary.content

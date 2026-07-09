@@ -1,11 +1,12 @@
 from api.v1.researcher.factory import ResearcherFactory
 from data.repository.factory import ArticleFactory
 from api.v1.cleaner.pdf_extractor import ExtractorPMC
-from api.v1.cleaner.grobid_api import GrobidExtractor
+from api.v1.cleaner.llama_parse import LlamaParseExtractor
 from api.v1.agents.slicer_agent import ArticleSlicer
 from api.v1.agents.summarizer_agent import ArticleSummary
 from api.v1.agents.categorizer_agent import Medical_CategorizerAgent
 from dotenv import load_dotenv
+import json
 
 load_dotenv()
 
@@ -63,23 +64,30 @@ def extractor_pdf_from_url():
 
 def cleaner_and_summarizer():
     """Função para limpar e resumir artigos que possuem PDF armazenado."""
-    artigos_com_pdf = ArticleFactory.get_articles_with_pdf()
-    grobid_extractor = GrobidExtractor()
+    artigos_com_pdf = ArticleFactory().get_articles_with_pdf()
+    llama_extractor = LlamaParseExtractor()
     slicer = ArticleSlicer()
     summarizer = ArticleSummary()
 
     for artigo in artigos_com_pdf:
-        pdf_path = artigo.get("pdf_path")
-        if pdf_path:
+        if artigo.get('is_summarized') == True:
+            #Pula caso o artigo ja tenha sido resumido.
+            continue
+        path_pdf = artigo.get("path_pdf")
+    
+        if path_pdf:
             try:
-                # Extrair texto do PDF usando GROBID
-                extracted_content = grobid_extractor.extract_text_from_pdf(pdf_path)
+                # Extrair texto do PDF usando GROBIDp
+                extracted_content = llama_extractor.process_pdf(path_pdf)
                 if extracted_content:
                     # Resumir o conteúdo extraído
+                    print("[*] Enviando artigo para o Agente LLM...")
                     artigo_estruturado = slicer.slice_article(extracted_content)
+                    print(artigo_estruturado)
+                    ArticleFactory().add_summary(artigo["doi"], artigo_estruturado)
                     resumo_final = summarizer.summarize_article(artigo_estruturado)
-                    ArticleFactory.update_article_summary(artigo["doi"], resumo_final)
-
+                    ArticleFactory().add_resumo_medico(artigo['doi'], resumo_final)
+                    
                     print(f"Artigo DOI: {artigo['doi']} processado com sucesso.")
                 else:
                     print(f"Falha ao extrair conteúdo do PDF para o artigo DOI: {artigo['doi']}.")
@@ -88,4 +96,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
+# search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
+# extractor_pdf_from_url()
+cleaner_and_summarizer()

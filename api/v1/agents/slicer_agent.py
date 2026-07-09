@@ -5,6 +5,7 @@ from typing import Optional, Text
 import os
 from dotenv import load_dotenv
 from pathlib import Path
+import json
 
 # Carrega .env do diretório raiz do projeto
 load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / '.env', override=True)  
@@ -110,14 +111,19 @@ class ResumoEstruturado(BaseModel):
 
 # --- Agent definition ---
 SYSTEM_PROMPT = """\
-You are an expert in medical literature analysis. 
-You will receive the full text of a medical article.
-Extract the information needed to fill the structured output schema.
-Be factual and concise.
-If a piece of information is NOT present in the article, leave the corresponding field empty (null). 
-Do NOT invent, assume, or hallucinate any data.
-Return only the structured JSON output matching the provided schema. 
-No extra commentary.
+You are an expert in medical literature analysis and Evidence-Based Medicine (EBM). 
+You will receive the full text of a medical scientific article.
+Your task is to extract the exact clinical information needed to fill the structured output schema.
+
+CRITICAL RULES:
+1. ZERO HALLUCINATION: Be strictly factual and objective. If a piece of information is NOT explicitly present in the article, you MUST leave the corresponding field empty (return the strict JSON `null` value, not a string). Do NOT invent, assume, or infer any data.
+2. LANGUAGE: All extracted text, summaries, and descriptions MUST be translated and output strictly in Brazilian Portuguese (PT-BR). Keep universal medical acronyms (e.g., RCT, GLP-1, HR) as appropriate.
+3. CONCISENESS: Extract the core clinical value. Be direct. Do not include academic fluff.
+4. STRICT FORMATTING: Output ONLY valid, raw JSON. Do NOT wrap the JSON in markdown formatting (e.g., absolutely no ```json or ```). You MUST use double quotes (") for all keys and string values, never single quotes. Do not include any conversational text, introductory, or concluding remarks.
+5. SCHEMA COMPLIANCE: You MUST use the exact keys and hierarchical structure defined in the EXPECTED JSON SCHEMA below. Do not invent your own keys.
+
+EXPECTED JSON SCHEMA:
+{schema_json}
 """
 
 class ArticleSlicer:
@@ -128,22 +134,45 @@ class ArticleSlicer:
         if not api_key:
             raise ValueError("OPENROUTER_API_KEY não encontrada. Verifique o arquivo .env ou a variável de ambiente.")
         
-        print(f"DEBUG: OPENROUTER_API_KEY loaded: {api_key[:6]}...{api_key[-4:]}")
+        esquema_texto = json.dumps(ResumoEstruturado.model_json_schema(), indent=2)
+        instrucoes_finais = SYSTEM_PROMPT.replace("{schema_json}", esquema_texto)
 
         self.agent = Agent(
             model=OpenRouter(
                     id=model_id, 
                     temperature=temperature, 
                     api_key=api_key,
-                    ),
+                    request_params={
+                        "response_format": {"type": "json_object"}
+                    },
+                    max_tokens=8000
+            ),
+
             output_schema=ResumoEstruturado,
-            instructions=SYSTEM_PROMPT,
-            api_key=api_key
+            instructions=instrucoes_finais
             # Optional: add memory if needed across runs
             # memory=AgentMemory(),
         )
-
-    def slice_article(self, article_text: str) -> ResumoEstruturado:
-        """Run the agent on the given article text and return structured output."""
-        result: ResumoEstruturado = self.agent.run(article_text)
-        return result.model_dump() #Converte o objeto Pydantic para um dicionario Python.
+    def slice_article(self, article_text: str) -> dict | None:
+            """Run the agent on the given article text and return structured output as a dictionary."""
+            print("[*] Fatiando artigo com o Agente LLM...")
+            
+            try:
+                # 1. Executa o agente
+                response = self.agent.run(article_text)
+                
+                # 2. Verifica se a resposta existe e se o conteúdo não é vazio (None)
+                if response and response.content:
+                    # Opcional: Se quiser garantir que não é uma string de erro que passou direto
+                    if hasattr(response.content, 'model_dump'):
+                        return response.content.model_dump()
+                    else:
+                        print(f"[-] O agente retornou um formato inesperado: {type(response.content)}")
+                        return None
+                else:
+                    print("[-] Falha na IA: O agente não conseguiu estruturar este artigo (Retornou None).")
+                    return None
+                    
+            except Exception as e:
+                print(f"[-] Erro interno no Agente ao processar o artigo: {e}")
+                return None

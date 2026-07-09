@@ -68,15 +68,27 @@ class ArticleFactory:
                 resumo = Resumo(
                     doi=doi,
                     metadados=summary_data.get("metadados"),
-                    populacao=summary_data.get("populacao"),
-                    intervencao=summary_data.get("intervencao"),
-                    resultados=summary_data.get("resultados"),
+                    populacao=summary_data.get("populacao_pico"),
+                    intervencao=summary_data.get("intervencao_pico"),
+                    resultados=summary_data.get("desfechos_resultados"),
                     impacto_clinico=summary_data.get("impacto_clinico"),
                     resumo_medico=summary_data.get("resumo_medico")
                 )
                 session.add(resumo)
 
-            artigo.is_summarized = True
+            session.commit()
+
+    def add_resumo_medico(self, doi:str, resumo_gerado:str):
+        """Adiciona o resumo medico gerado pelo summarizer_agent"""
+        with self._get_session() as session:
+            artigo = session.query(Artigo).filter_by(doi=doi).first()
+            if not artigo:
+                raise ValueError(f"Artigo com DOI {doi} não encontrado.")
+            
+            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            if resumo:
+                resumo.resumo_medico=resumo_gerado
+                artigo.is_summarized=True
             session.commit()
 
     def get_articles_by_medical_category(self, category: str) -> List[Dict]:
@@ -92,11 +104,18 @@ class ArticleFactory:
             return [self._artigo_to_dict(a) for a in artigos]
         
     def get_articles_without_pdf(self) -> List[Dict]:
-        """Retorna todos os artigos que não possuem PDF disponível."""
+        """Retorna todos os artigos que NAO possuem PDF disponível."""
         with self._get_session() as session:
             artigos = session.query(Artigo).filter_by(has_pdf=False).all()
             return [self._artigo_to_dict(a) for a in artigos]
 
+
+    def get_articles_with_pdf(self) -> List[Dict]:
+        """Retorna todos os artigos que possuem PDF disponível."""
+        with self._get_session() as session:
+            artigos = session.query(Artigo).filter_by(has_pdf=True).all()
+            return [self._artigo_to_dict(a) for a in artigos]
+        
     def get_article_summary(self, doi: str) -> Optional[Dict]:
         """Recupera o resumo médico completo de um artigo."""
         with self._get_session() as session:

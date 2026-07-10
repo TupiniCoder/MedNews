@@ -140,6 +140,7 @@ class OpenAlexResearcher(BaseResearcher):
         return {
             "title": article.get("title", "N/A"),
             "authors": self._extract_authors(article),
+            "pmcid": article.get("ids", {}).get("pmcid", "N/A"),
             "pub_date": article.get("publication_date", "N/A"),
             "journal": journal,
             "abstract": article.get("abstract", "N/A"),
@@ -228,6 +229,7 @@ class EuropePMCResearcher(BaseResearcher):
             "source": "europepmc",
             "doi": doi,
             "pmcid": pmcid,
+
         }
     
 # Registro das implementações conhecidas (ponto de extensão: basta adicionar mais linhas)

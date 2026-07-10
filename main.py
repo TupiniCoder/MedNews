@@ -29,6 +29,7 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
         
         
         try:
+
             ArticleFactory().add_article(article_data=artigo)
         except Exception as e:
             print(f"Erro ao adicionar artigo: {e}")
@@ -45,7 +46,7 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
 def extractor_pdf_from_url():
     """Função para extrair PDFs de artigos que possuem URL mas não possuem PDF armazenado."""
     factory = ArticleFactory()
-    artigos_sem_pdf = factory.get_articles_without_pdf()
+    artigos_sem_pdf = factory.get_articles_without_pdf_or_xml()
     extractor_factory = ExtractorFactory()
 
     for artigo in artigos_sem_pdf:
@@ -56,6 +57,8 @@ def extractor_pdf_from_url():
         if source == "europe_pmc" and pmcid:
             # Quando for europe_pmc, nao havera a extracao de pdf, apenas de XML do artigo.
             print(f"[*] Artigo DOI: {artigo['doi']} é do Europe PMC. Pulando download de PDF, pois será extraído o XML oficial.")
+            if url:
+                factory.update_article_pdf_or_xml(artigo["doi"], "XML")
             continue
 
         if url:
@@ -63,7 +66,7 @@ def extractor_pdf_from_url():
                 print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
                 path_pdf = extractor_factory.download_pdf(url)
                 time.sleep(3)  # Pausa de 3 segundos entre os downloads para evitar sobrecarga
-                factory.update_article_pdf(artigo["doi"], path_pdf)
+                factory.update_article_pdf_or_xml(artigo["doi"], path_pdf)
 
             except Exception as e:
                 print(f"Erro ao baixar PDF para o artigo DOI: {artigo['doi']}. Erro: {e}")
@@ -73,12 +76,13 @@ def extractor_pdf_from_url():
 
 def cleaner_and_summarizer():
     """Função para limpar e resumir artigos que possuem PDF armazenado."""
-    artigos_com_pdf = ArticleFactory().get_articles_with_pdf()
+    artigos_com_pdf = ArticleFactory().get_articles_with_pdf_or_xml()
     extractor_factory = ExtractorFactory()
     slicer = ArticleSlicer()
     summarizer = ArticleSummary()
 
     for artigo in artigos_com_pdf:
+        print(f"[*] Processando artigo DOI: {artigo['doi']}...")
         if artigo.get('is_summarized') == True:
             #Pula caso o artigo ja tenha sido resumido.
             continue
@@ -87,6 +91,7 @@ def cleaner_and_summarizer():
         pmcid = artigo.get("pmcid")
     
         if path_pdf:
+            print(f"[*] Extraindo conteúdo do PDF para o artigo DOI: {artigo['doi']}...")
             try:
                 if source == "europe_pmc" and pmcid:
                     extracted_content = extractor_factory.extract_text(pmcid, method="pmc_xml")
@@ -110,6 +115,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-# search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
+search_and_store_articles(fontes="openalex" , assunto_medico="Thyroid Cancer")
 extractor_pdf_from_url()
 cleaner_and_summarizer()

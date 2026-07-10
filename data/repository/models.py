@@ -14,7 +14,7 @@ class Artigo(Base):
     autores = Column(Text, nullable=True)           
     jornal = Column(String(255), nullable=True)
     categoria_medica: Mapped[list[str] | None] = mapped_column(JSON, nullable=True)
-    has_pdf = Column(Boolean, default=False)
+    has_pdf_or_xml = Column(Boolean, default=False)
     url = Column(String(500), nullable=True)
     path_pdf = Column(String(500), nullable=True)
     data_registro = Column(DateTime, default=datetime.utcnow)

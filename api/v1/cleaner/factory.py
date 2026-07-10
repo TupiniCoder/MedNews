@@ -1,5 +1,5 @@
 from .llama_parse import LlamaParseExtractor
-from .pmc_pdf_extractor import ExtractorPMC
+from .pdf_extractor import ExtractorPDF
 from .pmc_xml_extractor import PMCParser
 
 
@@ -10,7 +10,7 @@ class ExtractorFactory:
         self._extractors = {
             "pmc_xml": PMCParser(),
             "llama_parse": LlamaParseExtractor(),
-            "pmc_download": ExtractorPMC(),
+            "pdf_download": ExtractorPDF(),
         }
 
     def extract_text(self, source: str, method: str = "pmc_xml") -> str | None:
@@ -21,10 +21,10 @@ class ExtractorFactory:
             source: URL do PDF, PMCID (ex: 'PMC13183547') ou caminho de arquivo local.
             method: Método de extração. Valores aceitos:
                 - "pmc_xml"     -> source deve ser um PMCID. Usa API XML do Europe PMC.
-                - "llama_parse" -> se source for URL, faz download do PDF com ExtractorPMC
+                - "llama_parse" -> se source for URL, faz download do PDF com ExtractorPDF
                                   e depois extrai com LlamaParse; se for caminho local,
                                   extrai diretamente.
-                - "pmc_download"-> apenas baixa o PDF da URL (não extrai texto).
+                - "pdf_download"-> apenas baixa o PDF da URL (não extrai texto).
 
         Returns:
             Texto extraído (str) ou None em caso de falha.
@@ -37,8 +37,8 @@ class ExtractorFactory:
             llama = self._extractors["llama_parse"]
             if source.startswith("http"):
                 # Etapa 1: baixar o PDF
-                downloader = self._extractors["pmc_download"]
-                pdf_path = downloader.baixar_pdf_europepmc(source)
+                downloader = self._extractors["pdf_download"]
+                pdf_path = downloader.baixar_pdf(source)
                 if not pdf_path:
                     return None
                 # Etapa 2: extrair texto do PDF baixado
@@ -47,13 +47,13 @@ class ExtractorFactory:
                 # source já é um caminho local
                 return llama.process_pdf(source)
 
-        elif method == "pmc_download":
-            downloader = self._extractors["pmc_download"]
-            return downloader.baixar_pdf_europepmc(source)
+        elif method == "pdf_download":
+            downloader = self._extractors["pdf_download"]
+            return downloader.baixar_pdf(source)
 
         else:
             raise ValueError(f"Método de extração desconhecido: {method}")
 
     def download_pdf(self, url: str) -> str | None:
         """Baixa um PDF da URL fornecida e retorna o caminho do arquivo salvo."""
-        return self._extractors["pmc_download"].baixar_pdf_europepmc(url)
+        return self._extractors["pdf_download"].baixar_pdf(url)

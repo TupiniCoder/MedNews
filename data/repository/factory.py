@@ -32,7 +32,7 @@ class ArticleFactory:
                     jornal=article_data.get("journal"),
                     categoria_medica=article_data.get("medical_category"),
                     url=article_data.get("url"),
-                    has_pdf = article_data.get("has_pdf", False),
+                    has_pdf_or_xml=article_data.get("has_pdf_or_xml", False),
                     path_pdf=article_data.get("path_pdf"),
                     data_registro=datetime.utcnow(),
                     is_summarized=article_data.get("is_summarized", False),
@@ -42,14 +42,14 @@ class ArticleFactory:
             session.commit()
             return article_data["doi"]
         
-    def update_article_pdf(self, doi: str, path_pdf: Optional[str]) -> None:
+    def update_article_pdf_or_xml(self, doi: str, path_pdf: Optional[str]) -> None:
         """Atualiza o caminho do PDF de um artigo existente."""
         with self._get_session() as session:
             artigo = session.query(Artigo).filter_by(doi=doi).first()
             if not artigo:
                 raise ValueError(f"Artigo com DOI {doi} não encontrado.")
             artigo.path_pdf = path_pdf
-            artigo.has_pdf = bool(path_pdf)
+            artigo.has_pdf_or_xml = bool(path_pdf)
             session.commit()
             
 
@@ -104,17 +104,17 @@ class ArticleFactory:
             artigos = session.query(Artigo).filter_by(is_summarized=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
         
-    def get_articles_without_pdf(self) -> List[Dict]:
-        """Retorna todos os artigos que NAO possuem PDF disponível."""
+    def get_articles_without_pdf_or_xml(self) -> List[Dict]:
+        """Retorna todos os artigos que NAO possuem PDF ou XML disponível."""
         with self._get_session() as session:
-            artigos = session.query(Artigo).filter_by(has_pdf=False).all()
+            artigos = session.query(Artigo).filter_by(has_pdf_or_xml=False).all()
             return [self._artigo_to_dict(a) for a in artigos]
 
 
-    def get_articles_with_pdf(self) -> List[Dict]:
-        """Retorna todos os artigos que possuem PDF disponível."""
+    def get_articles_with_pdf_or_xml(self) -> List[Dict]:
+        """Retorna todos os artigos que possuem PDF ou XML disponível."""
         with self._get_session() as session:
-            artigos = session.query(Artigo).filter_by(has_pdf=True).all()
+            artigos = session.query(Artigo).filter_by(has_pdf_or_xml=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
         
     def get_article_summary(self, doi: str) -> Optional[Dict]:
@@ -143,7 +143,7 @@ class ArticleFactory:
             "jornal": artigo.jornal,
             "categoria_medica": artigo.categoria_medica,
             "url": artigo.url,
-            "has_pdf": artigo.has_pdf,
+            "has_pdf_or_xml": artigo.has_pdf_or_xml,
             "path_pdf": artigo.path_pdf,
             "data_registro": artigo.data_registro.isoformat() if artigo.data_registro else None,
             "is_summarized": artigo.is_summarized,

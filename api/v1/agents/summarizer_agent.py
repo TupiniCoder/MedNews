@@ -60,6 +60,7 @@ class ArticleSummary:
                     api_key=api_key,
                     max_tokens=8000
                     ),
+                add_history_to_context=False,  # Desativa o histórico para evitar vazamento de contexto
                 instructions=SYSTEM_PROMPT,
                 # Optional: add memory if needed across runs
                 # memory=AgentMemory(),
@@ -102,4 +103,5 @@ class ArticleSummary:
             
             #Chama LLM para gerar resumo final
             final_summary = self.agent.run(objeto_toon)  #Retorna o resumo final em texto
+
             return final_summary.content

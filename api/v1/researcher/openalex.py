@@ -79,12 +79,14 @@ class ResearchOpenAlex:
             
             # ID do artigo
             work_id = w.get("id", "artigo_desconhecido").split("/")[-1]
+            work_external_ids = w.get("ids", {})
 
             # ==========================================
             # EXTRAÇÃO ESTRUTURADA DE METADADOS
             # ==========================================
             title = w.get("title", "Título não disponível")
             doi = w.get("doi", "N/A")
+            pmcid = work_external_ids.get("pmcid", "N/A")
             pub_date = w.get("publication_date", "N/A")
             
             # Extraindo o nome do Periódico (Journal)
@@ -198,7 +200,8 @@ class ResearchOpenAlex:
                 "pdf_url": pdf_url,
                 "pdf_saved_path": pdf_path_saved, 
                 "html_saved_path": html_saved_path,
-                "url": pdf_url
+                "url": pdf_url,
+                "pmcid": pmcid,
             })
 
         return enriched

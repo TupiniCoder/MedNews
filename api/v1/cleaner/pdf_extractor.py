@@ -2,16 +2,16 @@ import requests
 from pathlib import Path
 import hashlib
 
-class ExtractorPMC:
+class ExtractorPDF:
     def __init__(self, pasta_destino: str = r"data\artigos_medicos"):
         self.pasta_destino = Path(pasta_destino)
         self.pasta_destino.mkdir(parents=True, exist_ok=True)
     
 
 
-    def baixar_pdf_europepmc(self, url_pdf: str) -> str | None:
+    def baixar_pdf(self, url_pdf: str) -> str | None:
         """
-        Baixa um PDF direto do Europe PMC e salva na pasta especificada.
+        Baixa um PDF e salva na pasta especificada.
         Retorna o caminho absoluto do arquivo salvo ou None em caso de falha.
         """
         if not url_pdf or not url_pdf.startswith("http"):
@@ -23,7 +23,6 @@ class ExtractorPMC:
         diretorio.mkdir(parents=True, exist_ok=True)
 
         # 2. Gera um nome de arquivo seguro e único baseado na URL
-        # Ex: PMC9876543_a1b2c3.pdf
         id_base = url_pdf.split("/")[-2] if "PMC" in url_pdf else "artigo"
         url_hash = hashlib.md5(url_pdf.encode('utf-8')).hexdigest()[:6]
         nome_arquivo = f"{id_base}_{url_hash}.pdf"

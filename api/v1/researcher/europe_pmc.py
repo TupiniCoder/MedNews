@@ -28,7 +28,10 @@ class EuropePMC:
         }
         
         try:
-            resposta = requests.get(self.base_url, params=params, timeout=15)
+            headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+            }
+            resposta = requests.get(self.base_url, params=params, headers=headers, timeout=15)
             resposta.raise_for_status()
             
             dados = resposta.json()

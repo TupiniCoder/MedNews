@@ -202,14 +202,8 @@ class EuropePMCResearcher(BaseResearcher):
         """Traduz um registro do Europe PMC para o dicionário canônico."""
         
         doi = article.get("doi", "N/A")
-        url_final = f"https://doi.org/{doi}" if doi != "N/A" else "N/A"
-        # O Europe PMC envia uma lista de URLs. Vamos caçar especificamente o PDF aberto.
-        lista_urls = article.get("fullTextUrlList", {}).get("fullTextUrl", [])
-        for link in lista_urls:
-            # Pegamos o link que é explicitamente o PDF hospedado no próprio Europe PMC
-            if link.get("documentStyle") == "pdf" and "europepmc.org" in link.get("url", ""):
-                url_final = link.get("url")
-                break
+        pmcid = article.get("pmcid", "N/A")
+        url_final = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
         # 2. Limpeza de Abstract (O Europe PMC às vezes manda tags HTML)
         abstract_sujo = article.get("abstractText", "N/A")
         abstract_limpo = re.sub(r'<[^>]+>', '', abstract_sujo) if abstract_sujo != "N/A" else "N/A"
@@ -232,7 +226,8 @@ class EuropePMCResearcher(BaseResearcher):
             "abstract": abstract_limpo,
             "url": url_final, 
             "source": "europepmc",
-            "doi": doi
+            "doi": doi,
+            "pmcid": pmcid,
         }
     
 # Registro das implementações conhecidas (ponto de extensão: basta adicionar mais linhas)

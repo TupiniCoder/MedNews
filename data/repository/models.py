@@ -8,6 +8,7 @@ class Artigo(Base):
     __tablename__ = "artigos"
 
     doi = Column(String(255), primary_key=True, index=True)
+    pmcid = Column(String(255), nullable=True, index=True)
     titulo = Column(String(500), nullable=False)
     data_publicacao = Column(Date, nullable=True)
     autores = Column(Text, nullable=True)           

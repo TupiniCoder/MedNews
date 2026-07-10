@@ -2,11 +2,13 @@ from api.v1.researcher.factory import ResearcherFactory
 from data.repository.factory import ArticleFactory
 from api.v1.cleaner.pdf_extractor import ExtractorPMC
 from api.v1.cleaner.llama_parse import LlamaParseExtractor
+from api.v1.cleaner.extract_for_pmcid import PMCParser
 from api.v1.agents.slicer_agent import ArticleSlicer
 from api.v1.agents.summarizer_agent import ArticleSummary
 from api.v1.agents.categorizer_agent import Medical_CategorizerAgent
 from dotenv import load_dotenv
 import json
+import time
 
 load_dotenv()
 
@@ -34,11 +36,12 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
             print(f"Erro ao adicionar artigo: {e}")
         print("-" * 60)
         print(f"Título: {artigo['title']}")
+        print(f"PMCID: {artigo['pmcid']}")
         print(f"DOI: {artigo['doi']}")
         print(f"Data: {artigo['pub_date']}")
         print(f"Link: {artigo['url']}")
         print(f"Abstract: {artigo['abstract'][:150]}...")
-        print(f"Journal: {artigo["journal"]}")
+        print(f"Journal: {artigo['journal']}")
 
 
 def extractor_pdf_from_url():
@@ -47,13 +50,24 @@ def extractor_pdf_from_url():
     artigos_sem_pdf = factory.get_articles_without_pdf()
     extractor = ExtractorPMC()
 
+
+
     for artigo in artigos_sem_pdf:
         url = artigo.get("url")
+        pmcid = artigo.get("pmcid")
+        source = artigo.get("source")
+
+        if source == "europe_pmc" and pmcid:
+            # Quando for europe_pmc, nao havera a extracao de pdf, apenas de XML do artigo.
+            print(f"[*] Artigo DOI: {artigo['doi']} é do Europe PMC. Pulando download de PDF, pois será extraído o XML oficial.")
+            continue
+
         if url:
             try:
                 print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
                 # Aqui você chamaria a função que baixa o PDF e retorna o caminho do arquivo
                 path_pdf = extractor.baixar_pdf_europepmc(url)
+                time.sleep(3)  # Pausa de 3 segundos entre os downloads para evitar sobrecarga
                 factory.update_article_pdf(artigo["doi"], path_pdf)
 
             except Exception as e:
@@ -68,17 +82,22 @@ def cleaner_and_summarizer():
     llama_extractor = LlamaParseExtractor()
     slicer = ArticleSlicer()
     summarizer = ArticleSummary()
+    extrator_pmcid = PMCParser()
 
     for artigo in artigos_com_pdf:
         if artigo.get('is_summarized') == True:
             #Pula caso o artigo ja tenha sido resumido.
             continue
         path_pdf = artigo.get("path_pdf")
+        source = artigo.get("source")
+        pmcid = artigo.get("pmcid")
     
         if path_pdf:
             try:
-                # Extrair texto do PDF usando GROBIDp
-                extracted_content = llama_extractor.process_pdf(path_pdf)
+                if source == "europe_pmc" and pmcid:
+                    extracted_content = extrator_pmcid.extrair_texto_oficial(pmcid)
+                else:
+                    extracted_content = llama_extractor.process_pdf(path_pdf)
                 if extracted_content:
                     # Resumir o conteúdo extraído
                     print("[*] Enviando artigo para o Agente LLM...")
@@ -96,6 +115,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
+# search_and_store_articles(fontes="europe_pmc" , assunto_medico="Semaglutide")
 extractor_pdf_from_url()
 cleaner_and_summarizer()

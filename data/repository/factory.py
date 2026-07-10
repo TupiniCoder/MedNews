@@ -25,6 +25,7 @@ class ArticleFactory:
             else:
                 artigo = Artigo(
                     doi=article_data["doi"],
+                    pmcid=article_data.get("pmcid"),
                     titulo=article_data.get("title"),
                     data_publicacao=self._parse_date(article_data.get("pub_date")),
                     autores=article_data.get("authors"),
@@ -135,6 +136,7 @@ class ArticleFactory:
     def _artigo_to_dict(self, artigo: Artigo) -> Dict:
         return {
             "doi": artigo.doi,
+            "pmcid": artigo.pmcid,
             "titulo": artigo.titulo,
             "data_publicacao": artigo.data_publicacao.isoformat() if artigo.data_publicacao else None,
             "autores": artigo.autores,

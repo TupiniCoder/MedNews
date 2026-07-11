@@ -136,6 +136,11 @@ class OpenAlexResearcher(BaseResearcher):
         primary = article.get("primary_location") or {}
         source = primary.get("source") or {}
         journal = source.get("display_name", "N/A")
+        # Se houver XML do artigo, atribui a URL do XML; caso contrário, tenta extrair a URL do PDF
+        if article.get("content_urls").get("grobid_xml"):
+            url = article.get("content_urls").get("grobid_xml")
+        else:
+            url = self._extract_url(article)
 
         return {
             "title": article.get("title", "N/A"),
@@ -144,7 +149,7 @@ class OpenAlexResearcher(BaseResearcher):
             "pub_date": article.get("publication_date", "N/A"),
             "journal": journal,
             "abstract": article.get("abstract", "N/A"),
-            "url": self._extract_url(article),
+            "url": url,
             "source": "openalex",
             "doi": article.get("doi", "N/A"),
         }

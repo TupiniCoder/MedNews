@@ -29,7 +29,6 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
         
         
         try:
-
             ArticleFactory().add_article(article_data=artigo)
         except Exception as e:
             print(f"Erro ao adicionar artigo: {e}")
@@ -41,6 +40,7 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
         print(f"Link: {artigo['url']}")
         print(f"Abstract: {artigo['abstract'][:150]}...")
         print(f"Journal: {artigo['journal']}")
+    
 
 
 def extractor_pdf_from_url():
@@ -54,9 +54,8 @@ def extractor_pdf_from_url():
         pmcid = artigo.get("pmcid")
         source = artigo.get("source")
 
-        if source == "europe_pmc" and pmcid:
-            # Quando for europe_pmc, nao havera a extracao de pdf, apenas de XML do artigo.
-            print(f"[*] Artigo DOI: {artigo['doi']} é do Europe PMC. Pulando download de PDF, pois será extraído o XML oficial.")
+        if (source == "europe_pmc" and pmcid) or (source == "openalex" and "grobid-xml" in url):
+            print(f"[*] Artigo DOI: {artigo['doi']} possui XML, dispensando o download do PDF...")
             if url:
                 factory.update_article_pdf_or_xml(artigo["doi"], "XML")
             continue
@@ -115,6 +114,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-search_and_store_articles(fontes="openalex" , assunto_medico="Thyroid Cancer")
+# search_and_store_articles(fontes="openalex" , assunto_medico="atherosclerosis")
 extractor_pdf_from_url()
 cleaner_and_summarizer()

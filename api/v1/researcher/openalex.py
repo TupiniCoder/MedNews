@@ -43,7 +43,7 @@ class ResearchOpenAlex:
         "|P431030017" #Sage Publications
         "|P4310311648" #Oxford University Press
         "|P4310311794" #Cambridge University Press
-        "P4310319881"  #IEEE
+        "|P4310319881"  #IEEE
         )
 
         filter_configs = {

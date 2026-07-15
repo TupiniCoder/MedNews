@@ -22,12 +22,6 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
 
     for artigo in resultado:
 
-        title = artigo.get("title", "Título não disponível")
-        categorizer = Medical_CategorizerAgent()
-        specialities = categorizer.categorize_article(title)
-        artigo['medical_category'] = specialities
-        
-        
         try:
             ArticleFactory().add_article(article_data=artigo)
         except Exception as e:
@@ -60,7 +54,7 @@ def extractor_pdf_from_url():
                 factory.update_article_pdf_or_xml(artigo["doi"], "XML")
             continue
 
-        if url:
+        else:
             try:
                 print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
                 path_pdf = extractor_factory.download_pdf(url)
@@ -69,9 +63,6 @@ def extractor_pdf_from_url():
 
             except Exception as e:
                 print(f"Erro ao baixar PDF para o artigo DOI: {artigo['doi']}. Erro: {e}")
-        else:
-            print(f"Artigo DOI: {artigo['doi']} não possui URL para download do PDF.")
-
 
 def cleaner_and_summarizer():
     """Função para limpar e resumir artigos que possuem PDF armazenado."""
@@ -89,7 +80,7 @@ def cleaner_and_summarizer():
         source = artigo.get("source")
         pmcid = artigo.get("pmcid")
     
-        if path_pdf:
+        if path_pdf == "XML":
             print(f"[*] Extraindo conteúdo do PDF para o artigo DOI: {artigo['doi']}...")
             try:
                 if source == "europe_pmc" and pmcid:
@@ -102,7 +93,7 @@ def cleaner_and_summarizer():
                     print("[*] Enviando artigo para o Agente LLM...")
                     artigo_estruturado = slicer.slice_article(extracted_content)
                     print(artigo_estruturado)
-                    ArticleFactory().add_summary(artigo["doi"], artigo_estruturado)
+                    ArticleFactory().add_article_data(artigo["doi"], artigo_estruturado)
                     resumo_final = summarizer.summarize_article(artigo_estruturado)
                     ArticleFactory().add_resumo_medico(artigo['doi'], resumo_final)
                     
@@ -114,6 +105,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-# search_and_store_articles(fontes="openalex" , assunto_medico="atherosclerosis")
+search_and_store_articles(fontes="openalex" , assunto_medico="atherosclerosis")
 extractor_pdf_from_url()
 cleaner_and_summarizer()

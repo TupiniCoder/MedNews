@@ -2,7 +2,7 @@ from typing import Optional, List, Dict
 from datetime import datetime, date
 from sqlalchemy.orm import Session
 from data.repository.database import SessionLocal
-from data.repository.models import Artigo, Resumo
+from data.repository.models import Artigo, DadosInstrinsecos, Resumos, Usuarios, StatusArtigo
 from dateutil import parser
 
 class ArticleFactory:
@@ -53,27 +53,26 @@ class ArticleFactory:
             session.commit()
             
 
-    def add_summary(self, doi: str, summary_data: Dict) -> None:
+    def add_article_data(self, doi: str, summary_data: Dict) -> None:
         """Adiciona (ou atualiza) o resumo estruturado e marca o artigo como resumido."""
         with self._get_session() as session:
             artigo = session.query(Artigo).filter_by(doi=doi).first()
             if not artigo:
                 raise ValueError(f"Artigo com DOI {doi} não encontrado.")
 
-            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            resumo = session.query(DadosInstrinsecos).filter_by(doi=doi).first()
             if resumo:
                 for key, value in summary_data.items():
                     if hasattr(resumo, key):
                         setattr(resumo, key, value)
             else:
-                resumo = Resumo(
+                resumo = DadosInstrinsecos(
                     doi=doi,
                     metadados=summary_data.get("metadados"),
                     populacao=summary_data.get("populacao_pico"),
                     intervencao=summary_data.get("intervencao_pico"),
                     resultados=summary_data.get("desfechos_resultados"),
                     impacto_clinico=summary_data.get("impacto_clinico"),
-                    resumo_medico=summary_data.get("resumo_medico")
                 )
                 session.add(resumo)
 
@@ -86,7 +85,7 @@ class ArticleFactory:
             if not artigo:
                 raise ValueError(f"Artigo com DOI {doi} não encontrado.")
             
-            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            resumo = session.query(Resumos).filter_by(doi=doi).first()
             if resumo:
                 resumo.resumo_medico=resumo_gerado
                 artigo.is_summarized=True
@@ -110,17 +109,16 @@ class ArticleFactory:
             artigos = session.query(Artigo).filter_by(has_pdf_or_xml=False).all()
             return [self._artigo_to_dict(a) for a in artigos]
 
-
     def get_articles_with_pdf_or_xml(self) -> List[Dict]:
         """Retorna todos os artigos que possuem PDF ou XML disponível."""
         with self._get_session() as session:
             artigos = session.query(Artigo).filter_by(has_pdf_or_xml=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
         
-    def get_article_summary(self, doi: str) -> Optional[Dict]:
+    def get_article_data(self, doi: str) -> Optional[Dict]:
         """Recupera o resumo médico completo de um artigo."""
         with self._get_session() as session:
-            resumo = session.query(Resumo).filter_by(doi=doi).first()
+            resumo = session.query(DadosInstrinsecos).filter_by(doi=doi).first()
             if not resumo:
                 return None
             return {
@@ -130,8 +128,17 @@ class ArticleFactory:
                 "intervencao": resumo.intervencao,
                 "resultados": resumo.resultados,
                 "impacto_clinico": resumo.impacto_clinico,
-                "resumo_medico": resumo.resumo_medico,
             }
+    
+    def articles_doi_for_users(self, user_id: str) -> List:
+        """Retorna todos os DOIs dos artigos que foram enviados para um usuário específico."""
+        with self._get_session() as session:
+            usuario = session.query(Usuarios).filter_by(id=user_id).first()
+            if not usuario:
+                return "Usuário não encontrado."
+            artigos = usuario.artigos_recebidos
+            return [a.doi for a in artigos]
+
 
     def _artigo_to_dict(self, artigo: Artigo) -> Dict:
         return {
@@ -149,6 +156,8 @@ class ArticleFactory:
             "is_summarized": artigo.is_summarized,
             "source": artigo.source,
         }
+
+    
 
     @staticmethod
     def _parse_date(value):

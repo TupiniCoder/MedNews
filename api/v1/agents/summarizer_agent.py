@@ -103,5 +103,6 @@ class ArticleSummary:
             
             #Chama LLM para gerar resumo final
             final_summary = self.agent.run(objeto_toon)  #Retorna o resumo final em texto
+            print(f"[*] Resumo final gerado pelo Agente LLM:\n{final_summary.content}")
 
             return final_summary.content

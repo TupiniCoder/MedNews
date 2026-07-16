@@ -47,6 +47,7 @@ class ResearchOpenAlex:
             "is_oa": True,
             "has_content.grobid_xml": True|False,
             "has_content.pdf": True,
+            "has_fulltext": True,
             "publication_year":'2026|2025|2024|2023|2022|2021|2020',
             "is_retracted": False
         }

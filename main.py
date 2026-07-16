@@ -72,19 +72,23 @@ def cleaner_and_summarizer():
     summarizer = ArticleSummary()
 
     for artigo in artigos_com_pdf:
+        time.sleep(2)  # Pausa de 2 segundos entre os processamentos para evitar sobrecarga
         print(f"[*] Processando artigo DOI: {artigo['doi']}...")
         if artigo.get('is_summarized') == True:
             #Pula caso o artigo ja tenha sido resumido.
             continue
         path_pdf = artigo.get("path_pdf")
+        url = artigo.get("url") 
         source = artigo.get("source")
         pmcid = artigo.get("pmcid")
     
         if path_pdf == "XML":
-            print(f"[*] Extraindo conteúdo do PDF para o artigo DOI: {artigo['doi']}...")
+            print(f"[*] Extraindo conteúdo do PDF/XML para o artigo DOI: {artigo['doi']}...")
             try:
                 if source == "europe_pmc" and pmcid:
                     extracted_content = extractor_factory.extract_text(pmcid, method="pmc_xml")
+                elif source == "openalex" and "grobid-xml" in url:
+                    extracted_content = extractor_factory.extract_text(url, method="openalex_xml")
                 else:
                     extracted_content = extractor_factory.extract_text(path_pdf, method="llama_parse")
                 
@@ -105,6 +109,6 @@ def cleaner_and_summarizer():
         else:
             print(f"Artigo DOI: {artigo['doi']} não possui caminho de PDF válido.")
 
-search_and_store_articles(fontes="openalex" , assunto_medico="atherosclerosis")
+# search_and_store_articles(fontes="openalex" , assunto_medico="atherosclerosis")
 extractor_pdf_from_url()
 cleaner_and_summarizer()

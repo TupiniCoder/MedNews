@@ -66,14 +66,20 @@ class ArticleFactory:
                     if hasattr(resumo, key):
                         setattr(resumo, key, value)
             else:
-                resumo = DadosInstrinsecos(
-                    doi=doi,
-                    metadados=summary_data.get("metadados"),
-                    populacao=summary_data.get("populacao_pico"),
-                    intervencao=summary_data.get("intervencao_pico"),
-                    resultados=summary_data.get("desfechos_resultados"),
-                    impacto_clinico=summary_data.get("impacto_clinico"),
-                )
+                try:
+                    resumo = DadosInstrinsecos(
+                        doi=doi,
+                        metadados=summary_data.get("metadados"),
+                        populacao=summary_data.get("populacao_pico"),
+                        intervencao=summary_data.get("intervencao_pico"),
+                        resultados=summary_data.get("desfechos_resultados"),
+                        impacto_clinico=summary_data.get("impacto_clinico"),
+                    )
+                    artigo.is_parsed = True  # Marca o artigo como resumido
+
+                except Exception as e:
+                    print(f"Erro ao parsear o artigo|  DOI {doi}: {e}")
+                    return None
                 session.add(resumo)
 
             session.commit()
@@ -87,8 +93,23 @@ class ArticleFactory:
             
             resumo = session.query(Resumos).filter_by(doi=doi).first()
             if resumo:
-                resumo.resumo_medico=resumo_gerado
-                artigo.is_summarized=True
+                if hasattr(resumo, resumo_gerado):
+                    print(f"Resumo médico para o artigo DOI {doi} já existe.")
+                    return None
+            else:
+                try:
+                    resumo = Resumos(
+                        doi=doi,
+                        resumo_gerado=resumo_gerado
+                    )
+                    artigo.is_summarized = True  # Marca o artigo como resumido
+                except Exception as e:
+                    print(f"Erro ao criar o resumo médico para o artigo DOI {doi}: {e}")
+                    return None
+                
+
+                session.add(resumo)
+                    
             session.commit()
 
     def get_articles_by_medical_category(self, category: str) -> List[Dict]:
@@ -113,6 +134,12 @@ class ArticleFactory:
         """Retorna todos os artigos que possuem PDF ou XML disponível."""
         with self._get_session() as session:
             artigos = session.query(Artigo).filter_by(has_pdf_or_xml=True).all()
+            return [self._artigo_to_dict(a) for a in artigos]
+        
+    def get_article_parsed(self) -> List[Dict]:
+        """Retorna todos os artigos que foram parseados e possuem dados intrinsecos."""
+        with self._get_session() as session:
+            artigos = session.query(Artigo).filter_by(is_parsed=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
         
     def get_article_data(self, doi: str) -> Optional[Dict]:

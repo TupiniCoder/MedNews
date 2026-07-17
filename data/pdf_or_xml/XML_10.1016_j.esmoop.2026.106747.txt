@@ -1,0 +1,17 @@
+
+--- Methods: ---
+We conducted a retrospective multicenter analysis of consecutive ES-SCLC patients treated with first-line platinum-etoposide plus PD-L1 inhibitors (atezolizumab or durvalumab) across nine centers in Poland and the Czech Republic.IrAEs were analyzed as binary variables and categorized as thyroid irAEs, other (non-thyroid) irAEs, or any irAE.Progression-free survival (PFS) and overall survival (OS) were estimated using the Kaplan-Meier method with log-rank tests and multivariable Cox models adjusted for key clinical covariates.
+Results: A total of 284 patients were included (median age 66 years).Any irAE occurred in 95 patients (33.5%).Thyroid irAEs were observed in 47 patients (16.5%), whereas other irAEs occurred in 54 patients (19.0%).Hypothyroidism was the most frequent thyroid irAE (53.2%).In univariate analysis, thyroid irAEs were associated with improved OS (median 15.6 vs 10.8 months; p=0.030), while median PFS showed a non-significant difference (7.2 vs 6.0 months; p=0.206).Non-thyroid irAEs were not associated with OS.In multivariable analysis, thyroid irAEs showed a nonsignificant trend toward reduced mortality risk (HR 0.77; 95% CI 0.51-1.16;p=0.21), whereas ECOG ≥2 and liver metastases remained independent adverse prognostic factors.
+
+--- Conclusions: ---
+In this large real-world multicenter cohort from Poland and the Czech Republic, thyroid irAEs occurred in approximately one-sixth of ES-SCLC patients treated with first-line chemo-immunotherapy and were associated with prolonged OS in univariate analysis, but not independently after adjustment for established clinical prognostic factors.
+Legal entity responsible for the study: The authors.
+
+--- Funding: ---
+Has not received any funding.Methods: Adult pts with confirmed, newly diagnosed ES-SCLC, measurable disease (per RECIST 1.1), an ECOG PS of 0 to 2, and adequate organ function were eligible.
+
+--- Disclosure: ---
+Trilaciclib (240 mg/m 2 ) or placebo (PBO) was given IV once daily prior to E/P (G1T28-02/TRACES) or E/P/A (G1T28-05) on days 1-3 of each 21-day cycle.In G1T28-05, E/P/ A was given for ≤4 cycles then A monotherapy every 21 days.In TRACES, E/P was given for ≤6 cycles.Duration and/or incidence of severe neutropenia (primary endpoints), anemia, thrombocytopenia, leukopenia, lymphopenia, and hospitalization due to CIM or sepsis, were measured.
+Results: Myeloprotection data are provided in the table.
+M. Lisik-Habib: Financial Interests, Personal, Invited Speaker: MSD, AstraZeneca, Act as an ESO Ambassador for 2023-2024: ESO/ESCO; Non-Financial Interests, Personal, Officer, ESCO faculty member since Nov 2025: ESO/ESCO; Non-Financial Interests, Personal, Advisory Role, Monitors healthcare service availability, provider quality, and resources in Lesser Poland (population ∼3 million), is responsible for quality of education in clinical pharmacology: Malopolska Provincial Office.M. Ziobro: Financial Interests, Personal, Advisory Role: BMS, MSD, Gilead, Novartis; Financial Interests, Personal, Invited Speaker: BMS, Gilead, Novartis, AstraZeneca, Roche, Amgen, MSD, Servier; Financial Interests, Personal, Principal Investigator: MSD, BMS.L.M. Kuncman: Financial Interests, Personal, Advisory Board: AstraZeneca; Financial Interests, Personal, Invited Speaker, Lectures: AstraZeneca, Roche.All other authors have declared no conflicts of interest.
+Medical writing support was provided by Lisa Moore, PhD, of Envision Catalyst, Envision Medical Communications, part of Envision Pharma Group.

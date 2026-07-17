@@ -4,8 +4,6 @@ from pathlib import Path
 from dotenv import load_dotenv
 from llama_parse import LlamaParse
 
-# Apague a importação do nest_asyncio. Não precisamos mais dele.
-
 class LlamaParseExtractor:
     def __init__(self):
         caminho_env = Path(__file__).resolve().parent.parent.parent.parent / '.env'
@@ -15,7 +13,6 @@ class LlamaParseExtractor:
         if not self.api_key:
             raise ValueError("[-] ERRO: Chave LLAMA_API_KEY não encontrada.")
 
-    # 1. A BOLHA DE ISOLAMENTO: Uma função 100% assíncrona
     async def _aload_pdf(self, caminho_str: str):
         """Instancia o LlamaParse e baixa o PDF dentro de um laço de eventos dedicado."""
         parser = LlamaParse(

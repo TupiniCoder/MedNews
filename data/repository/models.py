@@ -34,6 +34,7 @@ class Artigo(Base):
     path_pdf = Column(String(500), nullable=True)
     data_registro = Column(DateTime, default=datetime.utcnow)
     is_summarized = Column(Boolean, default=False)
+    is_parsed = Column(Boolean, default=False)
     source = Column(String(50), nullable=True)  # Fonte do artigo (ex: "doaj", "pubmed", etc.)
     usuarios_que_receberam: Mapped[List["Usuarios"]] = relationship(
         "Usuarios",

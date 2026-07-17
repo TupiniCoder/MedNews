@@ -1,0 +1,495 @@
+Introduction
+
+Dementia is a major global health concern with an estimated prevalence of 57.4 million people and is expected to increase to 152.8 million by 2050.
+
+Alzheimer's disease, along with other types of dementia, are in the top 10 causes of mortality globally, contributing to 1.8 million deaths in 2021.
+
+Dementia also incurs a considerable economic burden with the global cost increasing more than 3-fold from $279.6
+
+Abbreviations: EHRs, electronic health records; GIP, Glucose-dependent insulinotropic polypeptide; GLP-1RA, Glucagon-like peptide-1 receptor agonist; HCO, Health Care Organisation; MACE, Major adverse cardiovascular events; SGLT2-i, Sodium glucose co-transporter 2 inhibitors; TTE, Target trial emulation.
+
+billion in 2000, to $948 billion in 2016.
+
+People with type 2 diabetes have a 60% greater risk of developing dementia with shared pathophysiological mechanisms (including insulin resistance and components of the metabolic syndrome) perhaps contributing to this association.
+
+Limited advances in the treatments of dementia has led to the repurposing of other drug classes to prevent dementia.
+
+.
+
+Sodium glucose co-transporter 2 inhibitors (SGLT2-i), and novel GLP-1/incretin-based therapies including tirzepatide and semaglutide, have pleotropic effects beyond their impact on glucose lowering.
+
+SGLT2i offer cardiorenal protection hence their inclusion in NICE guidelines for heart failure and chronic kidney disease, whilst glucagon-like peptide-1 receptor agonists (GLP-1RA) reduce cardiovascular events by 20% and are approved for the treatment of obesity.
+
+Tirzepatide produces greater weight loss than approved GLP-1 RAs with comparable safety and tolerability profiles.
+
+In a real-world data study, treatment with tirzepatide was associated with lower all-cause mortality, adverse cardiovascular events, and adverse kidney events compared with GLP-1RA
+
+.
+
+Recent data suggests that SGLT2-i and GLP-1RAs may be associated with a reduced risk of incident dementia.
+
+A retrospective nationwide Korean cohort study demonstrated that treatment with SGLT2-i in people with type 2 diabetes resulted in a 21% lower risk of all-cause dementia when compared to other oral glucose-lowering medications.
+
+Semaglutide was associated with a 40-70% lower dementia incidence when compared to insulin or other GLP1-RAs.
+
+However, a systematic review demonstrated that GLP1-RAs showed no benefit in reducing cerebral amyloid-beta plaques and tau tangle deposition nor were they associated with improving cognition.
+
+The impact of tirzepatide on dementia outcomes has not been assessed.
+
+We aimed to assess the real-world evidence for the impact of tirzepatide compared to semaglutide and SGLT2i on incident dementia in people with type 2 diabetes, by emulating a large target trial analysis from TriNetx, a global federated database.
+
+Materials and methods
+
+Specification of the target trials
+
+Study overview
+
+We compared new use of tirzepatide, semaglutide and SGLT2-i on first-time diagnoses of dementia using a target trial emulation framework.
+
+SGLT2-i use was selected as the reference arm given previous studies showing a reduction in the risk of dementia.
+
+Electronic supplementary material (ESM) lists key protocol components.
+
+The target trials are specified as follows:
+
+Eligibility criteria
+
+Inclusion criteria for all target trials included patients with type 2 diabetes who had medical encounters with a Health Care Organisation (HCO) between May 2022 and May 2023, were prescribed one of tirzepatide, semaglutide, or SGLT2-i during this time window, and were diagnosed with at least one condition among GLP-1 (+/-GIP) RA and SGLT2-i prescription guidelines (components of the metabolic syndrome including obesity, hypertension, dyslipidaemia, heart disease, stroke, or HbA1c ≥ 8.5%).
+
+To avoid immortal time bias, follow-up began on the day after the index event (first prescription), and no person-time prior to treatment initiation contributed to follow-up.
+
+The eligibility window (May 2022-May 2023) was chosen to ensure concurrent availability of tirzepatide and therefore synchronise time zero across all treatment strategies.
+
+Exclusion criteria included a diagnosis of type 1 diabetes, history of dementia prior to the index event (index event is defined as the initiation of tirzepatide, semaglutide or SGLT2-i at baseline), co-prescription of any of the treatment or reference medications, contraindications to initiating GLP-1 (+/-GIP) RA or SGLT2-i therapy (pancreatitis, thyroid cancer, gallstones, gastroparesis, diabetic ketoacidosis, thrush) based on contraindications, warnings, and limited use information for tirzepatide, semaglutide, liraglutide or dulaglutide, and had no use of any glucoselowering therapy within the past 6 months ("new user").
+
+Although some GLP-1 RA trials mandate patients have a HbA1c between 7-10%, we have not opted to use this as an inclusion criterion in the current study.
+
+We justify this because trials will often use an upper limit of 10% for safety reasons as insulin would be introduced as escalation therapy should HbA1c be poorly controlled on the trial drug.
+
+Despite emulating a target trial, we have used real world data and therefore safety criteria were not as stringently matched as in a phase 2 or 3 trial whilst maximising population size to ensure adequate power of the outcome.
+
+Treatment strategies In each of the three target trials, the treatment strategies were the initiation of tirzepatide, semaglutide or SGLT2-i at baseline (index event), but not both.
+
+In fact, patients cannot have been co-prescribed any of the drugs evaluated at any point in the electronic health record history.
+
+For all treatment strategies, initiation of use is defined as the first prescription for the drug, consistent with an intention-to-treat design.
+
+The treatment strategy is assigned at baseline, regardless of medication use adherence, medication switch, or add-on.
+
+The index event followed an active comparator new-user design where analysis was of new starters of each drug, one day after drug initiation.
+
+Patients were followed up for 2 years.
+
+Study outcomes
+
+The primary outcome was a first-time diagnosis of incident dementia documented in patient electronic health records (EHRs).
+
+Dementia was defined as a composite endpoint comprised of Alzheimer's disease, vascular dementia or mixed dementia.
+
+Secondary outcomes included MACE and all-cause mortality.
+
+We performed falsification analyses using Bell's palsy as an outcome considering Bell's palsy should have no theoretical association with any of the treatment drugs.
+
+Each eligible patient was followed from the index event until the occurrence of the outcome, death, loss to followup, or 2 years after the index event, whichever occurred first.
+
+Analysis approach The causal estimates of interest represent the intention-to-treat effect of being assigned to the treatment strategies.
+
+Cumulative incidences were estimated using the Kaplan-Meier survival analysis in patients who were propensity-score matched (1:1 using nearest-neighbour greedy matching with a caliper of 0.25 times the standard deviation) for baseline covariates.
+
+Hazard ratios (HRs) and 95% CIs were calculated.
+
+All models are adjusted for confounders at baseline by propensity-score-matching baseline covariates.
+
+To assess the potential influence of unmeasured confounding, we calculated E-values for both the hazard ratio point estimates and the confidence interval limits closest to the null, following the VanderWeele-Ding method for HR < 1. Hazard ratios were first inverted before applying the standard formula.
+
+The E-value represents the minimum strength of association that an unmeasured confounder would need with both exposure and outcome to fully explain the observed association.
+
+E-values are shown in ESM Table
+
+1
+
+.
+
+Emulation of the target trials
+
+Study design
+
+We explicitly emulated the target trials described previously using data and built-in analytic functions on the TriNetX Analytics platform.
+
+TriNetX (LLC, Cambridge, MA, USA) is a global federated health research network that has access to both inpatient and outpatient electronic medical records from health care organisations internationally; largely secondary, and tertiary care providers in North America and Western Europe.
+
+This analysis was conducted on the Global Collaborative Network, which contains data from over 150 million patients, across over 140 HCOs, with access to diagnoses, procedures, medications, laboratory values and genomic information worldwide.
+
+Data analysis was undertaken in December 2024.
+
+The built-in analytics within the TriNetX Analytic platform analysed patient-level data; however, only population-level results are reported to users.
+
+TriNetX data are HIPAA (Health Insurance Portability and Accountability Act) deidentified and access to protected health information is not allowed.
+
+Therefore, there is no risk for protected health information disclosure, and Institutional Review Board review was not required.
+
+Further details on the network have been described elsewhere.
+
+.
+
+Each component of the target trial was emulated using EHRs from the TriNetX Analytics platform.
+
+Patients were classified into drug groups: treatment arm (tirzepatide or semaglutide) or reference arm (SGLT2-i) based on the first prescription in the study period (May 2022 to May 2023), which was the baseline or index event.
+
+The study period was chosen because tirzepatide was approved by the FDA in the treatment of type 2 diabetes in May 2022, with an upper limit of May 2023 to ensure adequate follow-up for participating patients.
+
+Eligibility criteria and 32 baseline covariates were evaluated at baseline.
+
+This included a look back period set to "anytime" within the TriNetX Analytical platform; this is capped at a maximum of 20 years, and therefore the earliest date looked back to was 2004.
+
+The treatment and reference arms were separately propensity-score matched for covariates at the baseline to emulate randomisation.
+
+After propensity-score matching, all groups must have been considered well balanced using a standardised mean difference of < 0.1.
+
+Propensity score matching Cohorts were propensity score matched (PSM), in a 1:1 ratio, for i) sociodemographic variables (age, sex, ethnicity, smoking, alcohol-use disorder, socioeconomic status (problems relating to education and literacy, employment, housing, and psychosocial circumstances)), ii) comorbidities (cardiovascular disease: [ischaemic heart disease, peripheral vascular disease, heart failure, cerebrovascular accident], sleep disorders, depression, traumatic brain injury, hearing loss, mild cognitive impairment (MCI), hypertension, dyslipidaemia), iii) anthropometrics (body mass index (BMI), and systolic and diastolic blood pressure), iv) biochemistry (glomerular filtration rate (GFR), HbA1c), and v) medication (aspirin and non-steroidal anti-inflammatory drugs (NSAIDs)).
+
+All biochemical and anthropometric variables used in the cohort creation (i.e., HbA1c or BMI) must have been the most recent recorded value prior to the index event, however we cannot state the exact duration for each patient as we do not have individual level data.
+
+Definitions for all PSM covariates are presented in ESM Table
+
+2
+
+.
+
+Statistical analysis
+
+Results
+
+Tirzepatide vs. SGLT2-i
+
+Baseline characteristics
+
+We identified a total of 185,028 patients.
+
+15,063 were prescribed tirzepatide and 169,965 prescribed SGLT2-i.
+
+Post PSM there were 14,462 patients per group (Fig.
+
+1
+
+).
+
+Mean age was 54.3 (±11.5) and 54.1 (±13) years for the tirzepatide and SGLT2-i group respectively; 62.8% were female in both groups after matching and most individuals were white.
+
+The characteristics of both groups prior to and after propensity score matching are shown (Table
+
+1
+
+).
+
+Mean follow up after matching for the tirzepatide group was 664 days (SD 153.4 days) and 625 days (SD 202.7 days) for SGLT2-i.
+
+Outcome measures The tirzepatide group was associated with a reduction in the primary outcome of incident dementia over 2 years (hazard ratio = 0.66, 95% CI = 0.47, 0.93, p = 0.02) as shown (Fig.
+
+2a
+
+).
+
+The number of patients with dementia in each group was 55 and 79 respectively.
+
+The E-value for the point estimate was 2.40, and the Evalue for the CI closest to the null was 1.36.
+
+Moreover, tirzepatide was associated with a reduction in the secondary outcome of MACE (hazard ratio = 0.80, 95% CI = 0.73, 0.90), p < 0.01) (ESM Fig.
+
+4a
+
+) and allcause mortality (hazard ratio = 0.29, 95% CI = 0.23, 0.37, p < 0.01) (ESM Fig.
+
+5a
+
+).
+
+There was no difference in the disease-neutral control outcome of Bell's palsy (hazard ratio = 0.69, 95% CI = 0.41,1.63,
+
+p = 0.16).
+
+Semaglutide vs. SGLT2-i
+
+Baseline characteristics A total of 222,346 patients were identified of whom 81,292 patients were prescribed semaglutide and 141,054 were prescribed an SGLT2-i.
+
+Post PSM there were 57,959 people in each group (ESM Fig.
+
+2
+
+).
+
+Mean age was 59.9 (±11.7) and 59.9 (±12.2) years in the semaglutide and SGLT2-i group respectively.
+
+In both groups, 59% were white and 51% of the semaglutide group, and 52% of the SGLT2-i group female.
+
+The characteristics of both groups are shown (ESM Table
+
+3
+
+).
+
+Mean follow up after matching for the semaglutide group was 656 days (SD 166.4 days) and 621 days (SD 206.1 days) for the SGLT2-i group.
+
+Outcome measures The semaglutide group was associated with a reduction in the primary outcome of incident dementia over 2 years (hazard ratio 0.71, 95% CI 0.63, 0.78], p < 0.01) as shown (Fig.
+
+2b
+
+).
+
+The number of patients with dementia in each group was 518 and 696 respectively.
+
+The E-value for the point estimate was 2.17, and the CI Evalue was 1.88.
+
+Semaglutide was associated with a reduction in the secondary outcomes of MACE (hazard ratio 0.84, 95% CI 0.80, 0.88, p < 0.01) (ESM Fig.
+
+4b
+
+) and all-cause mortality (hazard ratio 0.53, 95% CI 0.49, 0.57, p < 0.01) (ESM Fig.
+
+5b
+
+).
+
+There was no difference in the disease-neutral control outcome of Bell's palsy (hazard ratio = 1.03, 95% CI = 0.79,1.33,
+
+p = 0.85).
+
+Tirzepatide vs. Semaglutide
+
+Baseline characteristics Of 121,688 individuals identified, 12,246 were prescribed tirzepatide and 109,442 were prescribed semaglutide.
+
+Post PSM there were 12,246 people in each group (ESM Fig.
+
+3
+
+).
+
+Mean age was 56 (±11.6) and 56 (±12.6) years for the tirzepatide and semaglutide group respectively.
+
+Both groups were mainly white and over half (57%) in each group were female.
+
+The characteristics for both groups are shown (ESM Table
+
+4
+
+).
+
+Mean follow up after matching for the tirzepatide group was 655 days (SD 165.0 days) and 648 days (SD 175.9 days) for the semaglutide group.
+
+Outcome measures The tirzepatide group demonstrated a reduction in the primary outcome of incident dementia over 2 years (hazard ratio = 0.69, 95% CI = 0.48, 0.99, p = 0.04) (Fig.
+
+2c
+
+).
+
+The number of patients with dementia in each group was 51 and 73 respectively.
+
+The E-value was 2.26 for the point estimate and 1.11 for the CI.
+
+Tirzepatide was not associated with a reduction in the secondary outcome of MACE (hazard ratio = 0.95, 95% CI = 0.85, 1.06, p = 0.34) (ESM Fig.
+
+4c
+
+) but was associated with a reduced risk of all-cause mortality (hazard ratio = 0.72, 95% CI (0.58, 0.90) p < 0.01) when compared to semaglutide (ESM Fig.
+
+5c
+
+).
+
+There was no difference in the disease-neutral control outcome of Bell's palsy (hazard ratio = 0.66, 95% CI = 0.35, 1.24, p = 0.19).
+
+Discussion
+
+We have performed a large retrospective cohort study analysis using real world evidence to demonstrate tirzepatide, a GLP-1/GIP dual receptor agonist, is associated with reduction in incident dementia when compared with semaglutide and SGLT2-i, in individuals with type 2 diabetes over a 2-year period.
+
+Tirzepatide was associated with lower hazards of dementia and mortality relative to semaglutide, with hazard ratios 0.66 and 0.72 respectively, but with no significant difference in MACE.
+
+Importantly, these associations were supported by the absence of differences in the neutral control outcome (Bell's palsy), suggesting specificity of the observed effects.
+
+Bell's palsy was used as a falsification endpoint because it is an acute neurological condition with no established biological link to incretin-based or SGLT2-i therapy, and is recorded using ICD-10 codes in a manner analogous to dementia.
+
+Lack of association with this outcome provides reassurance against substantial residual confounding or systematic coding bias.
+
+Semaglutide was associated with a lower hazard of incident dementia compared with SGLT2-i with a hazard ratio of 0.71.
+
+Tirzepatide and semaglutide were associated with a reduction in MACE and allcause mortality when compared to patients treated with SGLT2-i.
+
+Given real-world data has inherent limitations, our findings may be considered as hypothesis-generating, with head-to-head randomised controlled trials required to provide confirmation of superiority (or noninferiority).
+
+Our estimates reflect short-term differences in recorded dementia diagnoses rather than long-term prevention of dementia.
+
+In addition, the observed reduction in all-cause mortality with tirzepatide vs SGLT2-i is large and is therefore unlikely to be fully causal.
+
+This association could be driven by residual confounding and channelling bias.
+
+Although, the E-value for the point estimate was 6.35 and the E-value for the confidence interval limit closest to the null was 4.85, suggesting that strong unmeasured confounding would be required to eliminate the association under idealised assumptions, such confounding is plausible in this context.
+
+A 2 year follow up due to Tirzepatide's recent approval date is likely insufficient to fully assess the long-term preventive effect of these therapies given that dementia develops over decades.
+
+The calculated E-values help contextualise the potential impact of unmeasured confounding.
+
+For tirzepatide versus SGLT2-i, an unmeasured confounder would require an association of ≥ 2.40 with both exposure and outcome to fully explain the point estimate, and ≥ 1.36 to move the confidence interval to include the null.
+
+For tirzepatide versus semaglutide, these thresholds were 2.26 and 1.11, respectively.
+
+For semaglutide versus SGLT2-i, the corresponding E-values were 2.17 and 1.88.
+
+While the point estimate E-values suggest moderate robustness, the smaller CI E-values indicate that residual confounding remains plausible, especially given the short follow-up and low event rates.
+
+The use of ICD-10 codes may also carry a potential risk of misclassification.
+
+Dementia ascertainment using ICD-10 codes may be incomplete or delayed, and the short follow-up period resulted in low event rates.
+
+Both factors may contribute to imprecision in effect estimates and significantly limit causal interpretation.
+
+Our findings align with evidence suggesting incretin receptor agonists may offer neuroprotection in addition to the well-established cardiometabolic-renal benefits.
+
+A recent retrospective cohort study grouped patients taking tirzepatide or semaglutide together (GLP1-RA users) and demonstrated a lower risk of incident dementia.
+
+Pooled RCT data has shown that GLP1-RA treatment was associated with a 53% lower rate of developing dementia compared to placebo in type 2 diabetes.
+
+Wang et al utilised observational data to demonstrate that semaglutide was associated with a 40-70% reduced risk of dementia in those with type 2 diabetes using target trial emulation from the TriNetX network
+
+.
+
+The greater relative efficacy of semaglutide in that study compared to our may be in part be attributed to the comparison with glucose lowering therapies such as DPP4i and sulphonylureas, whereas our comparator was SGLT2-i.
+
+Another sequential trial emulation, that did not include tirzepatide, demonstrated that GLP1-RAs were associated with a 31% lower risk of dementia when compared to sulphonylureas and a 23% lower risk of dementia when compared to DPP4i in older individuals with type 2 diabetes.
+
+Moreover, a recent retrospective cohort study found that people with obesity treated with GLP1-RA had a significantly lower risk of developing Alzheimer's disease and Lewy-body dementia with the greatest (56.2% lower risk) reduction being for vascular dementia.
+
+.
+
+In a recent, large real-world study utilising the US Department of Veterans Affairs databases GLP-1RA use was associated with a reduced risk of substance use and psychotic disorders, seizures and neurocognitive disorders (including Alzheimer's disease and dementia).
+
+Secondary analysis of data from the EXSCEL trial of once-weekly exenatide showed an effect on ficolin-2 (FCN2), soluble vascular cell adhesion protein 1 (sVCAM1) and protein cluster, which were sustained in people over the age of 65 years.
+
+The EVOKE and EVOKE + trials were the first large-scale randomised, double blinded phase 3 trials to investigate the disease-modifying potential of oral semaglutide in participants with early-stage symptomatic Alzheimer's disease, including the effects on Alzheimer's disease biomarkers and neuroinflammation.
+
+The trials did not confirm superiority of semaglutide versus placebo in the reduction of progression from mild cognitive impairment toAlzheimer's dementia, despite small improvements in Alzheimer's diseaserelated biomarkers in both trials.
+
+The 'Evaluating liraglutide in Alzheimer's disease' (ELAD) trial was a multicentre, randomised, double-blind, placebo-controlled, phase 2b clinical trial involving 204 participants with mild-moderate Alzheimer's disease.
+
+This trial also did not achieve a significant improvement in its primary outcome (cerebral glucose metabolism), but did reduce cognitive decline and showed slower brain volume loss.
+
+Tirzepatide shows greater efficacy for improving dementia-associated risk factors such as hyperglycaemia, hypertension and obesity
+
+[28,29 30,31]
+
+, which may in part explain the greater risk reduction in incident dementia in our study.
+
+These randomised trial findings highlight the potential need to modify risk factors at an earlier stage rather than contradict the present analysis of incident dementia risk in those with type 2 diabetes.
+
+GIP/GLP-1 dual RAs and GIP/GLP-1/glucagon receptor tri-agonists have shown superior neuroprotective effects relative to GLP1-RA monotherapy in rodent models of Alzheimer's disease and Parkinson disease.
+
+GLP-1R signalling promotes the clearance of amyloid β (Aβ) (1-42) in the cerebral cortex and restores aquaporin 4 subcellular polarization in reactive astrocytes.
+
+In experimental rat models tirzepatide demonstrates a protective effect on spatial learning and memory impairment, through improving insulin resistance, inhibiting Aβ accumulation and normalising inflammation signalling pathways.
+
+However, in two mouse models of Alzheimer's disease, both semaglutide and tirzepatide showed no improvement in structural and functional measures of neurodegeneration.
+
+Our study shows a significant reduction in incident dementia with tirzepatide and semaglutide compared to SGLT2-i and a further greater impact of tirzepatide compared to semaglutide.
+
+We did not conduct formal subgroup analyses for incident dementia due to the low number of events.
+
+Our results represent average effects across the study population, and exploration of heterogeneity will be an important focus for future work as more events accrue.
+
+In this study, both tirzepatide and semaglutide were associated with a lower risk of MACE compared with SGLT2-i, but there was no statistically significant difference in MACE between tirzepatide and semaglutide.
+
+The comparison between tirzepatide and semaglutide involved a smaller cohort and fewer events, which may have limited statistical power to detect modest differences in cardiovascular risk.
+
+Recent (unpublished) data from the STEER trial presented at the 2025 European Society of Cardiology (ESC) in Madrid, Spain, showed that a significant 57% risk reduction for heart attack, stroke and cardiovascular-related death or death from any cause with semaglutide compared to tirzepatide.
+
+.
+
+In addition, short follow-up duration and residual bias may have contributed to the observed patterns.
+
+SGLT2-i may be prescribed to individuals with established chronic kidney disease or heart failure, whereas incretin-based therapies are more commonly used in patients with obesity or metabolic syndrome.
+
+Despite the use of PSM, such baseline differences in cardiovascular and renal risk may influence MACE incidence independently of treatment effects.
+
+These findings support the need for RCTs to determine the impact of incretin-based therapies and to elucidate the precise molecular mechanisms for their benefits on dementia in people with type 2 diabetes.
+
+Strengths and Limitations
+
+Our study utilised a target trial emulation and active comparator new user design approach.
+
+To maintain internal validity and minimise bias, we applied a 6-month washout period requiring no glucose-lowering therapy before index.
+
+This ensured a true new-user design, mitigating several well-recognised sources of bias.
+
+This includes carryover effects from previous antidiabetic therapies that could modify metabolic risk profiles at baseline, depletion of susceptibles, whereby individuals who previously discontinued GLP-1RA or SGLT2-i due to intolerance would preferentially enter comparator arms and finally, exposure misclassification, which is particularly relevant because TriNetX does not capture refill behaviour, medication adherence, or dose titration.
+
+This approach aligns with methodological standards for target trial emulation and active-comparator new-user designs.
+
+However, this may reduce generalisability by excluding patients already established on antidiabetic therapies.
+
+Nevertheless, this criterion is essential for reducing confounding due to prior treatment exposure, preventing depletion of susceptibles bias, and ensuring clean alignment of time zero across treatment strategies within a TTE framework.
+
+Real-world data cannot provide randomised or controlled comparisons.
+
+In a randomised trial, the interval between the time when an individual first met the eligibility criteria and the time the individual started treatment or control would be the same.
+
+However, in our real-world study, to meet the eligibility criteria, a patient must have been initiated on one of the respective treatment or control drugs (tirzepatide, semaglutide, SGLT2-i), and therefore it is not possible to state the time period between which they were theoretically eligible for the treatment and starting the treatment itself.
+
+Second, in data extracted from electronic health records in an administrative database, there is potential for a lack of data completeness.
+
+This is amplified in the use of open circuit databases like TriNetX where it is possible that a patient may move outside of the HCO and therefore longitudinal data is lost; specifically, this may impact the accuracy of the true incidence rate of dementia, although it would be expected that the number of patients moving outside of the HCO be comparable between arms.
+
+Nevertheless, this may not be the case and therefore likely bias risk estimates of incident dementia by underestimating.
+
+A further limitation is the inability to assess treatment adherence, persistence or discontinuation, as TriNetX does not capture refill information, dose titration or explicit stop dates.
+
+Differences in real-world tolerability profiles may bias comparative effectiveness estimates.
+
+As such, the use of an intention-to-treat framework may attenuate or distort true associations, although it mimics real-world effectiveness.
+
+TriNetX will exclude missing values from any relevant analysis, but it does not provide imputation or any other statistical technique.
+
+Residual bias confounding remains possible despite PSM with potential confounding variables, such as accurate alcohol consumption and smoking, both being poorly coded.
+
+To address this, we PSM for ischaemic heart disease as a further proxy marker of smoking.
+
+Despite extensive matching, residual channeling bias may remain due to preferential prescribing of SGLT2-i in individuals with chronic kidney disease or heart failure and tirzepatide/semaglutide in those with obesity, as demonstrated by the baseline characteristics prior to matching.
+
+Moreover, the relatively low incidence of dementia in these patients means we may be underpowered to detect treatment differences in head-to-head analyses (tirzepatide vs semaglutide).
+
+Our follow-up duration of 2 years is relatively short given that dementia can take decades to develop, however, tirzepatide was only available from May 2022 for type 2 diabetes in the United States.
+
+Tirzepatide was approved for obesity in November 2023 and there was insufficient follow-up data available at the time of analysis, therefore we could not examine the effect of tirzepatide compared to semaglutide, in patients with obesity (without type 2 diabetes).
+
+Once these data are available, it would be warranted to assess whether results remain consistent, especially with the higher doses of incretin-based therapies used in obesity treatment.
+
+The 2-year window is a short window which may influence baseline covariate distribution, particularly BMI and cardiometabolic burden, due to early adopters typically being more obese/metabolically complex.
+
+This may affect generalisability, although internal validity is preserved through propensity score matching.
+
+Conclusion
+
+Our real-world data study demonstrates that tirzepatide is associated with a reduced risk of developing dementia and all-cause mortality in people living with type 2 diabetes when compared with SGLT2-i and semaglutide.
+
+Moreover, tirzepatide and semaglutide were both associated with a reduced risk of MACE in people living with type 2 diabetes when compared with SGLT2-i.
+
+Due to the nature of this study, these findings are hypothesis-generating.
+
+Randomised controlled trials investigating the utility of tirzepatide in the prevention of dementia in higher risk populations are now required.
+
+CRediT authorship contribution statement
+
+Funding
+
+This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.
+
+Declaration of competing interest
+
+SSZ has received: (1) support for conference attendance from Novartis, UCB, AlfaSigma, Eli Lilly; (2) consultancy/speaker fees from Novartis, UCB, AlfaSigma, AbbVie, Jassen.
+
+GYHL is a consultant and speaker for BMS/Pfizer, Boehringer Ingelheim, Daiichi-Sankyo, Anthos (No fees are received personally).
+
+He is co-PI of the AFFIRMO project on multimorbidity in AF (grant agreement No 899871), TARGET project on digital twins for personalised management of atrial fibrillation and stroke (grant agreement No 101136244) and ARISTOTELES project on artificial intelligence for management of chronic long term conditions (grant agreement No 101080189), which are all funded by the EU's Horizon Europe Research & Innovation programme.
+
+DJC has received investigator-initiated grants from Astra Zeneca and Novo Nordisk, support for education from Perspectum with any financial remuneration from pharmaceutical company consultation made to the University of Liverpool and serves as the Topic Advisor for Type 2 Diabetes medications for The National Institute for Health and Care Excellence (NICE), UK.
+
+UA has received honoraria from Procter & Gamble, Viatris, Grunenthal, Daiichi Sankyo, Eli Lilly, Theras and Sanofi for educational meetings and funding for attendance to an educational meeting from Sanofi and Daiichi Sankyo.
+
+UA has also received investigator-led funding by Procter & Gamble, consultancy fees from Axonis therapeutics and is a council member of the Royal Society of Medicine's Vascular, Lipid & Metabolic Medicine Section.

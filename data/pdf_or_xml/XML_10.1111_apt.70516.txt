@@ -1,0 +1,427 @@
+Results: Fifty-five participants were randomised (55% women, 20% with diabetes).
+
+Mean (SD) age, BMI, and FAST at baseline were 48.8
+
+(14)
+
+years, 40.2
+
+(15)
+
+kg/m 2 , 0.62 (0.12), respectively.
+
+The semaglutide group had a significantly greater reduction in FAST compared with placebo (-0.28 vs. -0.12;
+
+p = 0.002).
+
+More semaglutide recipients achieved ≥ 5% weight loss (64% vs. 8.3%; p < 0.001) and ≥ 30% reduction in MRI-PDFF (60% vs. 17%; p = 0.047).
+
+Semaglutide led to a significantly greater reduction in ALT, AST, GGT, HbA1c and LDL cholesterol (p < 0.05).
+
+Gastrointestinal-related adverse events were common but not significantly different between the two groups (p = 0.59).
+
+Conclusions: A NIT-based approach to identify at-risk MASH patients for semaglutide treatment is feasible and effective.
+
+This study provides RCT data showing that FAST, ALT, AST and MRI-PDFF can be used to monitor treatment response.
+
+| Introduction
+
+Metabolic dysfunction-associated steatohepatitis (MASH) is the most common chronic liver disease globally and a leading driver of the rising prevalence of cirrhosis
+
+.
+
+The risk of liver-related morbidity and mortality rises exponentially with the development of progressive stages of fibrosis, assessed by liver biopsy or liver stiffness measurement
+
+.
+
+Patients with obesity
+
+and/ or type 2 diabetes mellitus are at an increased risk for MASH with fibrosis
+
+and a higher rate of fibrosis progression
+
+.
+
+Weight reduction and improved insulin sensitivity through treatment with glucagon-like peptide-1 (GLP-1) receptor agonists have shown efficacy in MASH
+
+.
+
+Notably, a recent Phase III randomised controlled trial demonstrated that semaglutide, a GLP-1 receptor agonist, improved fibrosis after 72 weeks of treatment in patients with MASH and stage F2/3 fibrosis
+
+.
+
+Current regulatory endpoints for accelerated approval in MASH trials are focused on histological changes, including resolution of MASH without worsening of fibrosis and improvement in fibrosis by ≥ 1 stage without worsening of MASH
+
+.
+
+However, clinical practice in the real world has shifted away from liver biopsy assessment and increasingly relies on non-invasive tests (NITs)
+
+.
+
+The FibroScan-aspartate aminotransferase (FAST) score, combining liver stiffness measurement (LSM) assessed by using vibrationcontrolled transient elastography (VCTE), controlled attenuation parameter (CAP), and AST, can effectively identify patients with fibrotic MASH
+
+.
+
+Reflecting this shift in practice, the FDA labels for resmetirom and semaglutide for the treatment of MASH with moderate to advanced fibrosis do not require biopsy confirmation of fibrotic MASH
+
+.
+
+Despite these advances, clinicians still face limited guidance on how to identify suitable candidates for treatment and monitor response using NITs, as emphasised by AASLD recommendations
+
+.
+
+Therefore, utilising a randomised, placebo-controlled study design, we evaluated the utility of NITs to assess eligibility and treatment response in patients with suspected at-risk MASH randomised to semaglutide versus placebo.
+
+| Methods
+
+| Trial Design
+
+The SAMARA trial (SemaAglutide treatMent in the ReAl world for fibrosis due to MASLD in obesity and T2DM) was a multicenter, double-blind, randomised, placebo-controlled trial that was conducted at seven sites in the United States.
+
+The study protocol was approved by Institutional Review Boards at each site, and the trial was registered on Clini calTr ials.
+
+gov with the ID NCT06005012.
+
+The trial was conducted in accordance with the principles of the Declaration of Helsinki and all participants provided written informed consent.
+
+R.L. designed the protocol and RB, FH and SJ analysed the data.
+
+The authorship team had access to all the data and can vouch for the integrity of the data analyses, with de-identified data and source material available upon reasonable request, and adherence to CONSORT reporting guidelines (Supplemental Table
+
+1
+
+).
+
+| Participants
+
+Eligible participants were 18 to 80 years of age with either (1) body mass index (BMI) of ≥ 27 kg/m 2 or (2) BMI ≥ 25 kg/m 2 with the presence of either pre-diabetes or T2DM as defined by the American Diabetes Association.
+
+All participants were required to have a FAST score of ≥ 0.5 and a VCTE of ≥ 8 kPa.
+
+Key exclusion criteria were more than moderate alcohol use (> 20 g/ day for women or > 30 g/day for men), evidence of cirrhosis or hepatic decompensation, VCTE ≥ 20 kPa or evidence of other chronic liver disease other than MASLD.
+
+Full eligibility criteria are available in the Supporting Appendix.
+
+| Randomisation and Masking
+
+Participants were randomised 1:1 to receive semaglutide 2.4 mg subcutaneously weekly or a matching placebo using a randomly permuted block randomisation.
+
+Patients, investigators, trial site staff, and the sponsor remained blinded to treatment assignment throughout the study.
+
+Semaglutide and placebo injections were visually identical using the same syringes and injection volume to preserve blinding.
+
+| Procedures
+
+Participants randomised to the semaglutide group received once-weekly subcutaneous injections for up to 52 weeks, and those assigned to placebo received visually identical, onceweekly subcutaneous placebo for the same duration.
+
+The dose was escalated over 16 weeks, starting at 0.25 mg for 4 weeks, increasing to 0.5 mg for 4 weeks, 1.0 mg for 4 weeks, and 1.7 mg for 4 weeks, before reaching the target maintenance dose of 2.4 mg weekly.
+
+Participants who were unable to tolerate dose escalation due to adverse effects were kept at a lower tolerated dose at the investigator's discretion, with at least one re-escalation attempt.
+
+All participants received standardised dietary and lifestyle counselling in accordance with clinical practice guidelines.
+
+A screening period of up to 10 weeks was followed by randomisation and a structured visit schedule (Supplemental Figure
+
+1
+
+).
+
+In-person visits occurred at baseline, weeks 4, 8, 12, 16, 24, 36 and 52 or end of treatment.
+
+At each clinic visit, assessments included adverse event monitoring, medication adherence, vital signs, anthropometrics and laboratory testing.
+
+Fibrosis and steatosis were assessed by Fibroscan with LSM and CAP at baseline, weeks 24, and the end of treatment.
+
+A subset of participants underwent magnetic resonance imaging-proton density fat fraction (MRI-PDFF) and magnetic resonance elastography (MRE), which were performed at baseline and end of treatment.
+
+Adverse events were recorded and evaluated for severity, duration, outcome, and possible relationship to the study treatment.
+
+Criteria for permanent treatment discontinuation included confirmed pregnancy, pancreatitis, medullary thyroid carcinoma, drug-induced liver injury, suicidal ideation or any Grade 3 toxicity or higher.
+
+| Outcomes
+
+The primary endpoint was the absolute change in the FAST score from baseline to the end of treatment.
+
+The FAST score was calculated using the LSM from VCTE, CAP and AST values using the previously published formula
+
+.
+
+Other key endpoints included improvement from baseline to end of treatment in (1) liver stiffness on VCTE, (2) steatosis by MRI-PDFF, (3) ALT, and (4) AST.
+
+Additional exploratory endpoints included change in body weight, CAP, HbA1c, GGT, FIB-4and MRE.
+
+| Statistical Analysis
+
+A formal sample size calculation was performed based on the observed treatment effects from a prior phase 2 trial of semaglutide in MASH.
+
+In that study, an estimated treatment difference in FAST of -0.25 was observed between semaglutide and placebo with a standard deviation of 0.25-0.30.
+
+Assuming a treatment difference of -0.20 and SD of 0.25, a total sample size of 50 participants would have 80% power to detect a statistically significant difference in FAST score between semaglutide and placebo with a two-sided significance level of 0.05.
+
+For the primary and secondary endpoints, descriptive analyses were performed to compare scores as well as end-of-treatment change scores from baseline between treatment groups.
+
+Frequency tables were also provided for > = 5% Weight loss as well as > = 30% MRI-PDFF reduction summaries by treatment groups.
+
+Categorical variables were analysed using Fisher's exact test, and continuous variables were analysed with the Wilcoxon Rank Sum test.
+
+Missingness rates of less than 20% were analysed without imputation.
+
+SMDs (Cohen's d effect sizes) were calculated for the differences between the two treatment groups of end-of-treatment change scores from baseline.
+
+Cohen's d effect sizes were reported.
+
+Safety data were summarised overall and by treatment groups.
+
+Fisher's exact test was used to compare the number of subjects between groups who experienced any adverse events.
+
+Statistical analyses were performed using R version 4.2.2 (
+
+http:// www
+
+.
+
+r-proje ct.
+
+org).
+
+| Results
+
+| Participant Characteristics
+
+From July 25th, 2023 to March 1st, 2025, 55 patients meeting eligibility criteria were randomised to semaglutide (N = 28) or placebo (N = 27).
+
+49 (89%) patients completed treatment, with four early discontinuations in the semaglutide group, one for gastrointestinal symptoms, and two in the placebo group.
+
+The study was discontinued early at the discretion of the sponsor, with no safety or efficacy concerns contributing to the decision.
+
+The mean (SD) duration of treatment was 6.5 (3.7) months and was not significantly different between treatment groups [semaglutide 6.4 (3.7) months and placebo 6.5 (3.7) months] at which point the trial was stopped by the sponsor.
+
+Baseline characteristics were not significantly different between the two groups (Table
+
+1
+
+).
+
+The mean (SD) age of the study population was 48.8
+
+years, with a mean BMI of 40.2 kg/m 2
+
+and 20% had T2DM.
+
+55% patients were female and 53% were White, and 42% were Hispanic.
+
+The mean (SD) FAST score at baseline was 0.62 (0.12).
+
+The mean (SD) of VCTE, CAP and AST at baseline were 11.47 (3.23) kPa, 327 (38.8) dB/m and 51.7 (20.0)
+
+U/L, respectively, and are not significantly different between treatment groups.
+
+| Primary Endpoint: Effect of Semaglutide on FAST Score
+
+Semaglutide was significantly better than placebo at improving the FAST score, with a mean (SD) change score from baseline at end of treatment in the semaglutide group, -0.28 (0.19), compared with placebo, -0.12 (0.17), p = 0.002 (Table
+
+2
+
+).
+
+The percent change in FAST was also significantly greater in the semaglutide group than the placebo group -44% vs. -20%, p = 0.003 (Figure
+
+1A
+
+).
+
+Treatment effect was not significantly different in key subgroups, including stratification by sex, T2DM and Hispanic ethnicity (Table
+
+S2
+
+).
+
+| Secondary and Exploratory Endpoints
+
+MRI-PDFF was completed on a subset of patients (N = 27, 49%).
+
+Semaglutide-treated patients were significantly more likely than the placebo group to achieve a clinically meaningful ≥ 30% reduction in MRI-PDFF, 60% vs. 17%, p = 0.047 (Figure
+
+1B
+
+, Table
+
+2
+
+).
+
+The mean (SD) percent change in MRI-PDFF was a 35%
+
+reduction in the semaglutide-treated group vs. a 17%
+
+reduction in the placebo group, p = 0.083.
+
+More participants in the semaglutide group than in the placebo group achieved weight reductions of 5% or more (64% vs. 8.3%, p < 0.001) at the end of treatment.
+
+The mean percent change in weight was -8% in the semaglutide group vs. -1% in the placebo group, p < 0.001 (Figure
+
+1C
+
+).
+
+The mean percent change in LSM on VCTE was not significantly different between the semaglutide and placebo groups -16% vs. -13%, p = 0.218.
+
+Similarly, in the MRI subgroup, there was no significant change in MRE at the end of treatment, mean (SD) percent change from baseline, 2%
+
+and this did not differ between semaglutide and placebo-treated groups, p = 0.548.
+
+The mean (SD) percent change in ALT was a decrease of 39%
+
+in semaglutide-treated patients vs. a 9%
+
+decrease in placebo-treated patients from baseline at end of treatment, p < 0.001.
+
+The absolute mean (SD) change in ALT was a decrease of 32 U/L
+
+in semaglutide-treated patients vs. a decrease of 9 U/L
+
+in the placebo-treated patients, p = 0.021.
+
+The mean (SD) percent change in AST was a decrease of 31%
+
+in semaglutide-treated patients vs. a decrease of 10%
+
+in placebo-treated patients, p = 0.010.
+
+The absolute mean (SD) change in AST was a decrease of 18 U/L
+
+in semaglutidetreated patients vs. a decrease of 8 U/L
+
+in placebo-treated patients, p = 0.017 (Table
+
+2
+
+).
+
+The changes in ALT, AST, and FAST increased over the study period (Figure
+
+2
+
+).
+
+There were also positive effects on glycemic control and LDL cholesterol.
+
+The mean (SD) percent change in LDL cholesterol was a decrease of 4%
+
+in semaglutide-treated patients vs. an increase of 13%
+
+in placebo-treated patients, p = 0.024.
+
+The mean (SD) absolute change in HbA1c was a decrease of 0.56% (0.49) in semaglutide-treated patients vs. an increase of 0.02% (0.53) in placebo-treated patients, p < 0.001.
+
+| Safety
+
+Semaglutide was well tolerated.
+
+There were 90 adverse events in the semaglutide group, and 64 in the placebo group (Table
+
+3
+
+).
+
+There was one serious adverse event in the semaglutide-treated group, a concussion, which was deemed unlikely to be related to the treatment arm.
+
+Gastrointestinal adverse events occurred in 50% of semaglutide-treated participants vs. 41% of placebo, p = 0.59.
+
+There were no gallbladderrelated issues or pancreatitis in either study group.
+
+There was one episode of hypoglycemia in the semaglutide-treated group and one dose interruption but no withdrawal from the study for adverse events.
+
+| Discussion
+
+We used an NIT-based approach to select participants with at-risk MASH and monitor treatment response within a multicentre, randomised, placebo-controlled trial designed to evaluate the effect of semaglutide 2.4 mg on NIT-assessed disease activity.
+
+Here we demonstrate that using an NIT approach is feasible and is able to document efficacy without requiring a liver biopsy assessment.
+
+Key inclusion criteria including a FAST score ≥ 0.5 and VCTE ≥ 8 kPa may warrant replication in other NIT-based studies of at-risk MASH.
+
+Semaglutide treatment improved key non-invasive markers of disease activity, including FAST, MRI-PDFF, ALT, and AST.
+
+In addition, semaglutide treatment improved glycemic control, body weight and LDL cholesterol.
+
+| In Context With Published Literature
+
+The major innovation in the design of this trial was the incorporation of non-invasive assessment to determine trial inclusion and treatment response for MASH with moderate to
+
+.
+
+The AASLD Semaglutide treatment guidance aligns VCTE thresholds with the IQR of the study population of the ESSENCE trial, which was 8.5-15.1,
+
+aligning with our VCTE inclusion threshold.
+
+When the VCTE threshold is combined with FAST, using a cut-point of ≥ 0.5 for inclusion, the positive predictive value is significantly enhanced, at 86% in a secondary analysis of the MAESTRO-NASH trial
+
+.
+
+Despite the additional requirement of elevated FAST, the mean was 2.9 kPa, which is below the practice guidance recommendation of 3.1 kPa for treatment initiation.
+
+Further validation of the combined VCTE and FAST treatment threshold including assessment of its impact on diagnostic accuracy, cost-effectiveness and risk of future liver related events is warranted prior to broader implementation.
+
+Importantly, FAST was able to detect a significant treatment response with semaglutide over a short treatment duration prior to the detection of significant changes in VCTE and MRE alone.
+
+This study also validates the feasibility of MRI-PDFF as a marker of treatment response to GLP-1 receptor agonists in this real-world clinical trial wherein the ≥ 30% improvement threshold was achieved in a significantly greater proportion of semaglutidetreated patients
+
+.
+
+However, other modalities, including the MASH Resolution Index, which incorporates MRI-PDFF, ALT and AST
+
+, may have superior performance for MASH resolution, when MRI-PDFF is available
+
+.
+
+An improvement of 17 U/L in ALT has also been associated with treatment response
+
+and treatment with semaglutide was associated with a mean change in ALT of 32 U/L.
+
+| Strengths and Limitations
+
+A major strength of this study is the multicenter, placebocontrolled, blinded trial conducted using NIT assessment of treatment with semaglutide without requiring liver biopsy assessment, reflecting real world clinical practice.
+
+The absence of liver biopsy as a reference may be considered a limitation; however, given direct associations between NITs and clinical outcomes
+
+[26,
+
+utilisation of liver biopsy does not reflect the majority of clinical practice.
+
+In addition, AASLD guidance recommends consideration of treatment in patients with Enhanced Liver Fibrosis (ELF) values of ≥ 9.2-10.5 and ELF improvement ≥ 0.5 as a marker of treatment response and the absence of ELF is a limitation of this study.
+
+However, multiple NITs were evaluated, including MRI-based markers, reflecting the range of options for monitoring treatment response available to clinicians.
+
+Finally, the small sample size and short treatment duration are limitations; however, the study was adequately powered to detect key differences despite an average of 6.5 months on treatment, and the study population was well balanced between treatment groups.
+
+The abbreviated treatment duration may have reduced the ability to detect significant changes in fibrosis-related NITs, which remains a significant limitation.
+
+Future studies of longer treatment duration may be required to see significant changes in LSM on VCTE and MRE that are consistent with histologic improvement.
+
+| Implications for Clinical Practice and Future Research
+
+The evaluation of multiple NITs in this study validated the use of VCTE ≥ 8 kPa + FAST ≥ 0.5 for treatment of likely at-risk MASH.
+
+Furthermore, FAST and MRI-PDFF were validated as key markers of treatment response within 6-12 months of initiation of treatment with GLP-1 receptor agonists and may be preferred over changes in LSM alone when assessing treatment response over a shorter treatment duration.
+
+Studies conducted in larger numbers of participants, including non-US patients, and for a longer duration are needed to further validate these NIT cut-points and markers of treatment response.
+
+In conclusion, in this study of patients with likely at-risk MASH determined by NIT assessment, semaglutide 2.4 mg once weekly was well tolerated and demonstrated significant improvement in FAST and MRI-PDFF and improved cardiometabolic parameters, including body weight, plasma lipids and glycemic control.
+
+is a recipient of research grants (to her institution) from Gilead Sciences and Intercept Pharmaceuticals, and she has served as a consultant for Gilead Sciences, GlaxoSmithKline, and Resolution Therapeutics.
+
+S.K. serves on the Scientific Advisory Boards for Abbvie, Verdiva Bio, 89 Bio and Merck.
+
+Dr. Vuppalanchi has no relevant conflicts of interest related to this manuscript.
+
+However, for full disclosure, he receives institutional research funding from Eli Lilly, Galectin Therapeutics, Takeda, Zydus Therapeutics Inc., and GlaxoSmithKline.
+
+He also serves as a consultant for Fortrea, Medpace, Thermo Fisher, Madrigal Pharmaceuticals, Akero Therapeutics, Regeneron, 89 Bio, GSK, Cogent Biosciences, Agios, and Takeda in various roles, including on steering committees, data safety monitoring committees and adjudication committees related to hepatic safety and clinical outcomes.
+
+13652036, 0, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/apt.70516
+
+by Mount Vernon Nazarene University, Wiley Online Library on [13/01/2026].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

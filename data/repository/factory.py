@@ -100,7 +100,7 @@ class ArticleFactory:
                 try:
                     resumo = Resumos(
                         doi=doi,
-                        resumo_gerado=resumo_gerado
+                        resumo_medico=resumo_gerado
                     )
                     artigo.is_summarized = True  # Marca o artigo como resumido
                 except Exception as e:

@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib
 
 class ExtractorPDF:
-    def __init__(self, pasta_destino: str = r"data\artigos_medicos"):
+    def __init__(self, pasta_destino: str = r"data\pdf_or_xml"):
         self.pasta_destino = Path(pasta_destino)
         self.pasta_destino.mkdir(parents=True, exist_ok=True)
     

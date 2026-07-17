@@ -57,46 +57,28 @@ class OpenAlexParser:
 
 
     def _extrair_apenas_o_miolo(self, soup: BeautifulSoup) -> str | None:
-        # 1. Encontra a tag principal do texto (ignora o teiHeader automaticamente)
-        corpo_artigo = soup.find("text")
-        if not corpo_artigo:
-            print("[-] Não foi possível encontrar a tag <text> com o miolo do artigo.")
+        corpo = soup.find("body")
+        
+        if not corpo:
+            corpo = soup.find("text")
+            
+        if not corpo:
+            print("[-] Não foi possível encontrar a tag principal com o miolo do artigo (<body> ou <text>).")
             return None
 
-        # 2. Limpeza Avançada: Remove elementos indesejados de dentro do corpo antes de extrair o texto
-        # Remove as tags de citações numéricas/bibliográficas (ex:, [2-5]) do meio das frases
-        for ref in corpo_artigo.find_all("ref", type="bibr"):
-            ref.decompose()  # Decompose deleta a tag e o texto dela do XML na memória
+        back_section = soup.find("back")
+        if back_section:
+            back_section.decompose()
 
-        # Remove notas de rodapé ou tabelas flutuantes que possam poluir a leitura sequencial
-        for note in corpo_artigo.find_all("note", place="foot"):
-            note.decompose()
+        for lixo in corpo.find_all(["figure", "table", "formula"]):
+            lixo.decompose()
 
-        # 3. Captura e estrutura o texto por seções (divs)
-        texto_limpo_linhas = []
         
-        # Buscamos as divs que estão estritamente dentro do corpo do texto
-        divs_do_miolo = corpo_artigo.find_all("div")
+        texto_sujo = corpo.get_text(separator="\n\n", strip=True)
+
+        import re
+        texto_limpo = re.sub(r'\[\s*\d+(?:\s*,\s*\d+)*\s*\]', '', texto_sujo)
         
-        for div in divs_do_miolo:
-            # Se a div tiver um título de seção (ex: Introduction, Methods)
-            if div.find("head"):
-                titulo_secao = div.find("head").text.strip()
-                texto_limpo_linhas.append(f"\n--- {titulo_secao} ---")
-            
-            # Pega apenas os parágrafos desta seção específica
-            for p in div.find_all("p"):
-                texto_paragrafo = p.text.strip()
-                if texto_paragrafo:
-                    texto_limpo_linhas.append(texto_paragrafo)
+        texto_limpo = re.sub(r'\n{3,}', '\n\n', texto_limpo)
 
-        # 4. Se por acaso o artigo não usou <div>, pegamos todos os <p> do <text> como plano B
-        if not texto_limpo_linhas:
-            for p in corpo_artigo.find_all("p"):
-                texto_paragrafo = p.text.strip()
-                if texto_paragrafo:
-                    texto_limpo_linhas.append(texto_paragrafo)
-
-        # Junta todo o miolo estruturado
-        miolo_final = "\n".join(texto_limpo_linhas)
-        return miolo_final
+        return texto_limpo.strip()

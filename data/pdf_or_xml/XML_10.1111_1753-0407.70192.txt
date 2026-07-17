@@ -1,0 +1,505 @@
+sleep apnea, and certain types of malignant neoplasms
+
+.
+
+Weight gain is directly associated with increased cardiovascular mortality and reduced quality of life and life expectancy
+
+.
+
+Current therapeutic strategies recommended in clinical guidelines include lifestyle modifications, caloric intake reduction, and increased physical activity as the first-line treatment for obesity
+
+.
+
+However, for individuals with a body mass index (BMI) ≥ 30 kg/m 2 , or ≥ 27 kg/m 2 with obesity-related comorbidities who fail to achieve adequate weight loss through lifestyle changes alone, pharmacotherapy is recommended as an adjunctive treatment
+
+.
+
+Glucagon-like peptide-1 (GLP-1) receptor agonists have emerged as leading pharmacological options due to their favorable safety profiles and significant weight loss outcomes
+
+.
+
+Semaglutide mimics endogenous GLP-1 and activates its receptor in a prolonged manner due to chemical modifications that extend its duration of action in the body, promoting greater insulin secretion, reduced glucagon levels, delayed gastric emptying, and appetite regulation without causing hypoglycemia
+
+.
+
+The STEP trials demonstrated a significant and sustained weight reduction with semaglutide, along with a favorable safety and tolerability profile
+
+.
+
+In 2021, the U.S. Food and Drug Administration (FDA) approved the use of 2.4 mg subcutaneous semaglutide for the treatment of obesity
+
+.
+
+Subsequently, the SELECT trial demonstrated that semaglutide is effective in reducing cardiovascular events in both sexes
+
+.
+
+Tirzepatide is a dual agonist of the glucose-dependent insulinotropic polypeptide (GIP) and GLP-1 receptors.
+
+The synergistic effect of these two incretins promotes weight loss and improves glycemic control
+
+.
+
+Unlike GLP-1, GIP regulates glucagon levels during hypoglycemic episodes and supports fat metabolism
+
+.
+
+The SURMOUNT trials showed significant reductions in weight and improvements in glycemic control with a favorable safety and tolerability profile
+
+.
+
+Consequently, in 2023, tirzepatide was approved by the FDA for chronic weight management at a maximum dose of 15 mg
+
+.
+
+Currently, both therapies appear promising in the management of obesity
+
+.
+
+Although the SURMOUNT-5
+
+trial represents an important advance by providing direct comparative data between the two medications, it remains a single clinical trial conducted in a specific population, which limits the generalizability of its findings.
+
+Therefore, broader analyses that integrate data from multiple studies through a network meta-analysis (NMA) are essential to strengthen comparisons, expand the evidence base, and provide more robust estimates of the relative efficacy of these agents.
+
+This is the first NMA specifically designed to systematically compare the maximum approved doses of tirzepatide and semaglutide in individuals with overweight or obesity.
+
+This study aims to comprehensively and comparatively quantify the magnitude of tirzepatide's efficacy relative to semaglutide in promoting weight loss and improving glycemic parameters by integrating data from multiple randomized controlled trials.
+
+| Materials and Methods
+
+This systematic review and meta-analysis were conducted and reported in accordance with the guidelines outlined in the Cochrane Handbook for Systematic Reviews of Interventions and the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement
+
+.
+
+| Eligibility Criteria
+
+The studies included in this meta-analysis met the following eligibility criteria: (1) randomized controlled trials (RCTs);
+
+(2) population with overweight or obesity; (3) inclusion of subjects with or without T2DM or other concomitant diagnoses; (4) direct comparison between subcutaneous tirzepatide (15 mg) and placebo;
+
+(5)
+
+direct comparison between subcutaneous semaglutide (2.4 mg) and placebo;
+
+(6)
+
+direct comparison between subcutaneous tirzepatide (15 mg) and subcutaneous semaglutide (2.4 mg); and (7) reporting of outcomes related to changes in body weight (kg and %), BMI, or waist circumference (cm).
+
+In addition, studies were included only if they reported at least one of the clinical outcomes of interest.
+
+Studies were excluded if they met any of the following criteria: (1) used another GLP-1 receptor agonist as comparator; (2) enrolled participants under 18 years of age; or (3) did not assess the maximum approved dose of the intervention.
+
+| Endpoints and Sub Analyses
+
+The primary outcomes assessed were the reduction in body weight, expressed in kilograms (kg) or percentage (%), reduction in BMI, and reduction in waist circumference (cm).
+
+Secondary outcomes included changes in glycated hemoglobin (%) and blood glucose levels (mg/dL).
+
+| Search Strategy and Data Extraction
+
+A comprehensive search was conducted in PubMed, Embase, and Cochrane databases from their inception until May 2, 2025.
+
+The search strategy was constructed using the PICO framework and combined with Boolean operators (AND, OR).
+
+The following terms were used across all three databases: ("Obesity" OR "Overweight") AND ("Weight Loss" OR "Weight Reduction") AND ("Tirzepatide" OR "Semaglutide").
+
+The full search strategy for each database is provided in the Supporting Information.
+
+Highlights
+
+Tirzepatide demonstrated greater effectiveness in reducing body weight compared to semaglutide and placebo, both in percentage and absolute kilograms, and also led to more pronounced reductions in BMI and waist circumference.
+
+Beyond weight loss, tirzepatide was superior to semaglutide in improving glycemic parameters, achieving greater reductions in HbA1c and fasting blood glucose in individuals with overweight or obesity.
+
+Additionally, the reference lists of all included studies and relevant reviews were manually screened for supplementary records.
+
+Two independent reviewers (J.C.B. and C.O.F.-B.) screened and assessed studies according to predefined eligibility criteria and quality appraisal methods.
+
+Disagreements between reviewers were resolved through discussion and consensus, with input from a third author (R.H.).
+
+The study protocol was registered in the PROSPERO database on November 13, 2024, under registration number CRD42024614082, and was subsequently updated on June 9, 2025.
+
+| Statistical Analysis
+
+Pairwise meta-analyses and NMA were performed using a frequentist graph-theoretical approach between November 2024 and May 2025.
+
+Continuous outcomes were pooled using mean differences (MD) with 95% confidence intervals (CI), employing the DerSimonian-Laird estimator for between-study variance (τ 2 ).
+
+We aimed to minimize bias by including only RCTs that evaluated FDA-approved doses of semaglutide (2.4 mg) and tirzepatide (15 mg).
+
+To assess potential heterogeneity and inconsistency across studies, we calculated the Q statistic, tau 2 (τ 2 ), and the I 2 index.
+
+An I 2 value greater than 50% was considered indicative of moderate to high heterogeneity.
+
+Network geometry was visualized using network plots illustrating direct comparisons and node connectivity for each outcome.
+
+The ranking of treatments was based on P-scores, which reflect the extent of certainty that one intervention is superior to the others.
+
+P-scores ranged from 0 (worst) to 1 (best), with higher scores indicating greater relative effectiveness.
+
+Statistical significance was defined as a two-sided p value less than 0.05.
+
+All analyses were conducted using R version 4.4.3 with the "netmeta" and "dmetar" packages for meta-analytic modeling and diagnostic visualization.
+
+Funnel plots and Egger's test were used to evaluate publication bias, where ten or more studies were available for an outcome.
+
+Subgroup analyses were not conducted due to insufficient stratified data in the included studies.
+
+| Quality Assessment
+
+The risk of bias in each study was assessed using the tool recommended by the Cochrane Collaboration Handbook
+
+.
+
+For RCTs, we used the Risk of Bias in RCTs (RoB 2) tool
+
+.
+
+This assessment was independently conducted by two reviewers (J.B.C. and L.Z.Z.).
+
+Any discrepancies were resolved through discussion after full-text review, leading to a consensus among the authors.
+
+Publication bias was investigated by funnel-plot analysis of point estimates according to study weights and by Egger's regression test
+
+.
+
+The certainty of evidence for each outcome was assessed using the Grading of Recommendations, Assessment, Development and Evaluations (GRADE) system, implemented through the CINeMA (Confidence in Network Meta-Analysis) web application
+
+.
+
+This tool assesses six domains: within-study bias, reporting bias, indirection, imprecision, heterogeneity, and inconsistency to determine the overall confidence in the results of NMA.
+
+| Results
+
+| Study Selection and Characteristics
+
+As detailed in Figure
+
+1
+
+, the initial search yielded 1228 records.
+
+After removal of duplicate records and ineligible studies, 40 remained and were fully reviewed based on inclusion criteria.
+
+Of these, a total of 28 RCTs were included, 13 studies comparing tirzepatide 15 mg with placebo
+
+, 14 studies comparing semaglutide 2.4 mg with placebo
+
+[5-9, 11, 32-39]
+
+, and 1 study directly comparing tirzepatide 15 mg with semaglutide 2.4 mg
+
+.
+
+Figure
+
+1
+
+illustrates the details of the study selection process.
+
+These studies encompassed a combined population of 34 367 participants, of whom 39.6% were female, with a mean age of 57.8 ± 8.95 years and a mean BMI of 34.2 ± 3.24 kg/m 2 .
+
+The follow-up time between studies varied between 12 and 72 weeks.
+
+Additional study characteristics are summarized in Table
+
+1
+
+.
+
+| Body Weight
+
+Body weight reduction was assessed in four ways: percentage (%), kilograms (kg), BMI, and waist circumference (cm).
+
+For percentage weight reduction, 19 studies comprising 28 424 participants were analyzed.
+
+As illustrated in Figure
+
+2
+
+, semaglutide was superior to placebo (MD -10.53%; 95% CI: -12.26 to -8.81;
+
+I 2 = 95.6%).
+
+Tirzepatide also showed greater efficacy compared to control (MD -16.64%; 95% CI: -18.58 to -14.69;
+
+I 2 = 94.8%).
+
+In the direct comparison, tirzepatide resulted in significantly greater weight loss than semaglutide (MD 6.10%; 95% CI: 3.64 to 8.57).
+
+Regarding absolute weight loss in kilograms, 23 studies involving 14 383 participants were analyzed.
+
+In this outcome, both interventions were superior to placebo: semaglutide versus placebo (MD -8.84 kg; 95% CI: -11.23 to -6.46;
+
+I 2 = 98.2%) and tirzepatide versus placebo (MD -13.40 kg; 95% CI: -15.85 to -10.94;
+
+I 2 = 97.6%).
+
+Tirzepatide demonstrated greater efficacy compared to semaglutide (MD 4.55 kg; 95% CI: 1.28 to 7.83) (Figure
+
+3
+
+).
+
+BMI showed greater reduction with both interventions when compared to placebo: semaglutide versus placebo (MD -3.69 kg/ m 2 ; 95% CI: -4.93 to -2.46;
+
+I 2 = 95.9%) and tirzepatide versus placebo (MD -5.40 kg/m 2 ; 95% IC: -6.54 to -4.26;
+
+I 2 = 98.5%).
+
+In the direct comparison between the two medications, tirzepatide was superior to semaglutide (MD 1.71 kg/m 2 ; 95% CI: 0.08 to 3.34) (Figure
+
+4
+
+).
+
+Similarly, when analyzing waist circumference, both interventions were superior to control: semaglutide versus placebo (MD -8.49
+
+cm; 95% CI: -9.60 to -7.39;
+
+I 2 = 85.1%) and tirzepatide versus placebo (MD -11.38 cm; 95% CI: -12.69, -10.08;
+
+I 2 = 93.7%).
+
+In the comparison between tirzepatide and semaglutide, tirzepatide was significantly more effective in reducing waist circumference (MD 2.89 cm; 95% CI: 1.25 to 4.53) (Figure
+
+5
+
+).
+
+| Glycemic Parameters
+
+Glycemic parameters were assessed in two ways: glycated hemoglobin (HbA1c %) and blood glucose (mg/dL).
+
+HbA1c was reported in 22 studies, encompassing 32 434 participants.
+
+In this outcome, both interventions demonstrated greater efficacy compared to placebo: semaglutide versus placebo (MD -0.57%; 95% CI: -0.65 to -0.48;
+
+I 2 = 98.1%) and tirzepatide versus placebo (MD -0.89%; 95% CI: -1.00 to -0.79;
+
+I 2 = 98.2%).
+
+Tirzepatide was more effective than semaglutide in reducing HbA1c levels (MD 0.33%; 95% CI: 0.20 to 0.46) (Figure
+
+S1
+
+).
+
+Similarly, for blood glucose reduction, both semaglutide (MD -10.07 mg/dL; 95% CI: -15.36 to -4.77;
+
+I 2 = 9.9%) and tirzepatide (MD -20.46 mg/dL; 95% CI: -24.17 to -16.74;
+
+I 2 = 96.2%)
+
+were more effective than placebo.
+
+When comparing the interventions, tirzepatide was superior to semaglutide (MD 10.39 mg/dL; 95% CI: 4.48 to 16.29) (Figure
+
+S2
+
+).
+
+| Ranking of Interventions
+
+Table
+
+2
+
+presents the P-score values, a metric used to indicate which intervention demonstrates the highest efficacy for the outcomes analyzed.
+
+The closer the P-score is to 1, the greater the probability that the intervention ranks first.
+
+Tirzepatide consistently showed the best performance in percentage weight reduction (1.00), absolute weight reduction in kilograms (0.99), BMI reduction (0.99), waist circumference (0.99), HbA1c (1.00), and fasting blood glucose (0.99), indicating superior efficacy compared to semaglutide and placebo.
+
+| Quality Assessment
+
+Sensitivity analyses were performed using funnel plots and Egger's test.
+
+For the outcomes of absolute weight reduction in   kilograms (p = 0.8066), waist circumference (p = 0.1541), glycated hemoglobin (p = 0.0828), and blood glucose (p = 0.2920), a symmetrical distribution of studies around the mean effect was observed in the funnel plots, indicating no statistical evidence of publication bias (Figures
+
+S3-S6
+
+).
+
+For the outcome of percentage weight reduction, the results were borderline (p = 0.0559), suggesting a potential bias that was not statistically confirmed (Figure
+
+S7
+
+).
+
+In contrast, BMI showed statistically significant asymmetry (p = 0.0417), indicating possible publication bias (Figure
+
+S8
+
+).
+
+| Risk of Bias Assessment
+
+The Cochrane Collaboration's tool for assessing RoB-2
+
+was used for quality assessment.
+
+Most RCTs were judged to have a low risk of bias across the five assessed domains.
+
+The studies by Frias et al.
+
+raised some concerns due to the lack of detailed information on the randomization process and the absence of a clear description of how data from participants who discontinued the study were handled.
+
+The SURMOUNT-5
+
+was conducted as an open-label study, which may have introduced bias in outcome assessment.
+
+The study by Heise et al.
+
+was assessed as having a high risk of bias despite its randomized, double-blind design, as it was an exploratory analysis with no imputation of missing data and no adjustment for multiplicity, limiting the reliability of its findings.
+
+The resulting figure is presented in Figure
+
+S9
+
+.
+
+| GRADE Assessment via CINeMA in NMA
+
+The certainty of evidence was assessed using the CINeMA application (Confidence in Network Meta-Analysis), a tool developed by the Cochrane group to apply the principles of GRADE to NMA
+
+.
+
+This approach enables a comprehensive evaluation of six core domains: within-study bias, reporting bias, indirectness, imprecision, heterogeneity, and incoherence.
+
+In the present study, most comparisons yielded high certainty of evidence, despite some specific methodological limitations.
+
+Outcomes such as percentage and absolute reduction in body weight, BMI, waist circumference, HbA1c, and fasting glucose were comparatively assessed between tirzepatide, semaglutide, and placebo.
+
+Although moderate concerns regarding indirectness were identified in several comparisons, imprecision and heterogeneity did not substantially affect the overall confidence in the results.
+
+The direct comparison between semaglutide and tirzepatide, although based on a single study, maintained high certainty of evidence across all evaluated outcomes, despite some concerns related to heterogeneity, particularly for absolute weight and waist circumference.
+
+The use of CINeMA also identified minor incoherence for the fasting glucose outcome, which did not translate into clinically meaningful impact.
+
+Overall, the consistency of findings and the absence of critical bias strengthen the robustness of the estimates.
+
+In summary, the results of this NMA are supported by predominantly high-certainty evidence, lending greater confidence to the conclusions, particularly regarding the superiority of the active interventions over placebo in improving the evaluated metabolic parameters.
+
+A full summary of outcomes is presented in Table
+
+S1
+
+.
+
+| Discussion
+
+In this NMA comprising 28 RCTs and a total of 34 367 participants with obesity, the efficacy of tirzepatide was compared to that of semaglutide and placebo.
+
+The main findings included: (1) a significant reduction in percentage of body weight; (2) a considerable decrease in body weight (kg); (3) a marked reduction in BMI; (4) a decrease in waist circumference (cm); (5) significant reductions in HbA1c levels; and (6) improvements in glycemic control.
+
+These results are illustrated in the graphical abstract image, showing that all evaluated outcomes favored tirzepatide,  reinforcing its therapeutic superiority over semaglutide and placebo.
+
+The pathophysiological complexity of obesity, characterized by multifactorial mechanisms leading to an imbalance between energy intake and expenditure, responds more effectively to therapies that act simultaneously on multiple targets
+
+.
+
+While semaglutide is classified as a monoagonist, acting solely on the GLP-1 receptor, tirzepatide exerts a dual agonist effect by targeting both GLP-1 and GIP receptors
+
+.
+
+This dual action engages multiple metabolic and neuroendocrine pathways, providing a more effective therapeutic response to the complexities inherent in the obese state.
+
+Our findings are in line with previously published evidence in the literature.
+
+The SURMOUNT
+
+and STEP trials
+
+evaluated incretin-based therapies individually against placebo and reported favorable effects on weight reduction among participants.
+
+Similarly, our initial analysis also identified the superiority of both interventions over placebo across the primary outcomes assessed.
+
+Moreover, the SURMOUNT-5 trial
+
+, the only study to date that directly compared tirzepatide with semaglutide in individuals with obesity, demonstrated the superiority of tirzepatide, thereby corroborating the findings observed in our indirect comparative analysis.
+
+Currently, weight reduction in obese patients is recognized as a central factor in the effort to achieve remission or improvement of complications arising from obesity.
+
+However, nonpharmacological interventions alone rarely lead to clinically meaningful and sustained weight loss and are generally insufficient to reach the thresholds required for remission or substantial improvement of associated comorbidities
+
+.
+
+Moreover, current clinical guidelines face limitations in establishing more ambitious therapeutic goals, largely due to the difficulty in achieving significant weight reductions with traditional treatment options
+
+.
+
+In this context, tirzepatide and semaglutide have emerged as promising pharmacological interventions capable not only of promoting substantial weight loss but also of providing additional benefits across multiple clinical domains.
+
+Supporting evidence is found in the SURMOUNT-OSA study
+
+, which evaluated patients with obstructive sleep apnea and obesity, demonstrating that those treated with tirzepatide experienced both a reduction in disease activity and an 18%-20% decrease in body weight.
+
+Similarly, the STEP-HFpEF trials
+
+showed that treatment with semaglutide led to weight loss and improvements in functional capacity, cardiac biomarkers, and quality of life in patients with obesity and heart failure with preserved ejection fraction.
+
+These findings reinforce the potential of these novel therapies not only as weight-loss agents but also as tools for the integrated management of cardiometabolic complications associated with obesity.
+
+The growing interest in pharmacological approaches also reflects the search for less invasive alternatives to bariatric surgery.
+
+Although surgical methods are still considered the most effective interventions for achieving and maintaining substantial weight loss, yielding average reductions of up to 25% of initial body weight, with greater long-term durability and significant improvements in metabolic conditions
+
+, their invasive nature, elevated risk of complications, and the need for hospitalization drive many patients to seek less aggressive, more applicable, and inherently safer alternatives.
+
+In this context, the SURPASS 1 trial
+
+demonstrated that tirzepatide has a favorable safety profile, with adverse events being predominantly gastrointestinal, mild to moderate in intensity, and with few serious events reported.
+
+Combined with weight reductions approaching 20%, these findings position tirzepatide as an effective and safe therapeutic option, particularly suitable for individuals with contraindications to surgery or those who prefer less invasive approaches.
+
+Beyond these average treatment effects, emerging evidence suggests that certain clinical subgroups may experience different magnitudes of benefit with incretin-based therapies.
+
+Participants without Type 2 diabetes have demonstrated greater relative weight loss with tirzepatide compared with those with diabetes
+
+, and individuals with more severe obesity often exhibit larger absolute reductions in body weight with both agents
+
+.
+
+Moreover, although the results achieved with the maximum doses are substantial and clinically meaningful, lower or submaximal doses have also demonstrated efficacy superior to conventional obesity treatment
+
+.
+
+Considering these aspects and the reality of resource-limited settings, it becomes evident that therapeutic decisions cannot rely exclusively on maximal efficacy.
+
+In such contexts, tirzepatide may be preferentially indicated for individuals with severe obesity, obesityrelated organ dysfunction, or Type 2 diabetes requiring more rapid and intense metabolic improvement
+
+.
+
+Conversely, semaglutide remains an appropriate first-line option when cost, availability, or tolerability restricts the use of tirzepatide, particularly in patients who may still benefit from weight reductions in the range of 10%-15%
+
+.
+
+This study has some limitations, primarily related to the scarcity of trials directly comparing tirzepatide and semaglutide.
+
+This limitation required the use of indirect comparisons across studies that, although sharing similar methodological characteristics and including participants with obesity, displayed variations in the clinical profiles of the evaluated populations.
+
+In particular, racial/ethnic backgrounds and the severity of comorbidities differed across trials, but the available data were insufficient to support stratified analyses; this variability may have influenced the magnitude of the therapeutic response and contributed to the heterogeneity observed.
+
+Additionally, most of the included studies had relatively short follow-up durations, which limits a robust long-term assessment of both sustained weight loss and remission of obesity-related comorbidities.
+
+On the other hand, this is the first NMA to evaluate the comparative efficacy of tirzepatide and semaglutide at their maximum recommended doses, including exclusively RCTs.
+
+Outcomes beyond absolute weight loss, such as waist circumference, were also assessed due to their relevance to cardiovascular risk.
+
+| Conclusion
+
+Our findings demonstrate the clinical advantage of tirzepatide over semaglutide and placebo in reducing body weight, both in percentage and absolute kilograms, as well as in decreasing BMI and waist circumference.
+
+However, most available trials provide only short-to mid-term follow-up, which limits conclusions regarding the long-term sustainability of these effects.
+
+Therefore, new randomized controlled trials directly comparing both medications at FDA-approved doses, with follow-up periods of at least two years and conducted in comparable populations, are needed to determine the durability of weight loss, the prolonged metabolic benefits, and the long-term safety profile.
+
+17530407, 2026, 2, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/1753-0407.70192
+
+by Mount Vernon Nazarene University, Wiley Online Library on [11/02/2026].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

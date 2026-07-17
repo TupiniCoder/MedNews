@@ -168,8 +168,8 @@ def summarizer_article():
         except Exception as e:
             print(f"Erro ao resumir o artigo DOI: {doi}. Erro: {e}")
 
-# search_and_store_articles(fontes="openalex" , assunto_medico="Thyroid Cancer")
+# search_and_store_articles(fontes="openalex" , assunto_medico="semaglutide")
 # extract_article_content()
-parser_article()
-# summarizer_article()
+# parser_article()
+summarizer_article()
 

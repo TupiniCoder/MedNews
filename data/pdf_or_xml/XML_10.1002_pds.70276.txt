@@ -1,0 +1,451 @@
+and weight-lowering effects but lack results on cardiovascular outcomes
+
+.
+
+Consequently, it remains unknown whether the modest differences in glucose and weight-lowering effects between semaglutide and dulaglutide translate into clinically relevant differences in cardiovascular outcomes.
+
+Currently, Danish
+
+, European
+
+, and American
+
+guidelines do not favor one GLP-1-RA over another when treating type 2 diabetes.
+
+To examine whether the effects on surrogate markers of metabolic health translate into differences in hard cardiovascular outcomes, this study emulated a target trial in which adults with type 2 diabetes, who were treated with standard care, would have been assigned to either subcutaneous semaglutide or dulaglutide.
+
+| Research Design and Methods
+
+| Specification of the Target Trial and Its Emulation
+
+| Research Question
+
+This nationwide, population-based, new-user, activecomparator cohort study was designed to emulate a target trial (i.e., a hypothetical pragmatic trial that would address the causal question of interest) comparing semaglutide versus dulaglutide to prevent MACE in individuals with type 2 diabetes treated with standard care.
+
+Table
+
+S1
+
+presents the design of the target trial and its emulation.
+
+The data sources used for the emulation are described in detail elsewhere
+
+and their content is summarized in Table
+
+S2
+
+.
+
+Table
+
+S3
+
+presents all codes used in the study.
+
+In Denmark, national healthcare services provide tax-financed access to general practitioners, private practice specialists, and hospitals, as well as partial reimbursement for prescription drug expenses
+
+.
+
+Individual-level linkage of Danish healthcare registries was provided by the unique Civil Personal Registration number given to all Danish citizens at birth or to individuals arriving upon legal immigration
+
+.
+
+Danish registry-based research using healthcare data does not require informed consent from included individuals.
+
+| Population
+
+In the target trial, inclusion criteria would include having type 2 diabetes treated with metformin, insulin, sulfonylureas, dipeptidyl peptidase-4 inhibitors, thiazolidinediones, and/or sodiumglucose co-transporter 2 inhibitors in the prior 365 days and being at least 18 years of age.
+
+Exclusion criteria would include a history of GLP-1-RA treatment or pancreatitis.
+
+The emulation applied eligibility criteria similar to the target trial.
+
+Treated type 2 diabetes was defined as at least one dispensing of the described antihyperglycemic drugs within 365 days before the first-ever dispensing of semaglutide or dulaglutide.
+
+A history of pancreatitis was defined as any registered diagnosis before the first-ever dispensing of semaglutide or dulaglutide.
+
+| Intervention and Comparator
+
+In the target trial, the treatment strategies would be semaglutide (intervention) and dulaglutide (comparator), administered subcutaneously once weekly throughout follow-up unless a contraindication (e.g., pancreatitis) occurred
+
+.
+
+Starting doses would be 0.25, 0.5, or 1.0 mg for semaglutide and 0.75 or 1.5 mg for dulaglutide, with maximal doses of 1.0 and 4.5 mg, respectively.
+
+Treating physicians would be allowed to adjust antihyperglycemic treatment, including GLP-1-RA dosage, according to clinical guidelines and their judgment.
+
+Eligible individuals would be randomly assigned in a 1:2 ratio to either treatment strategy.
+
+The treatment strategies were the same in the emulation as in the target trial, but individuals were assigned to semaglutide or dulaglutide according to their first-ever GLP-1-RA dispensing during the enrollment period
+
+.
+
+Because treatment was not randomly assigned in the emulation, patients initiating semaglutide were propensity score-matched 5:1 to those initiating dulaglutide to reduce confounding (see Statistics below).
+
+A 5:1 rather than 1:1 matching ratio was applied to improve precision, given the small number of dulaglutide users.
+
+| Outcomes
+
+In the target trial, the primary outcome would be a 5-point MACE consisting of myocardial infarction, ischemic stroke, heart failure, coronary revascularization, and cardiovascular death.
+
+Coronary revascularization would include percutaneous coronary intervention or coronary arterial bypass grafting.
+
+Secondary outcomes would include the individual MACE components.
+
+The emulation applied similar outcomes.
+
+The diagnoses and procedures were identified via registrations in the Danish National Patient Registry
+
+, and cardiovascular death was identified via registrations of the immediate or main underlying cause of death in the Danish Register of Causes of Death
+
+.
+
+Key Points
+
+• Do cardiovascular outcomes differ between treatment initiation of semaglutide and dulaglutide in individuals with type 2 diabetes treated with standard care?
+
+• This new-user, active-comparator nationwide cohort study of 2555 individuals who initiated treatment with semaglutide and 569 with dulaglutide, who all had type 2 diabetes treated with standard care, did not find evidence for a substantial difference in cardiovascular outcomes over 3 years between those who initiated semaglutide versus dulaglutide.
+
+• The study results do not support that cardiovascular effectiveness should guide the choice between semaglutide versus dulaglutide when treating type 2 diabetes.
+
+| Time
+
+In the target trial, eligible individuals would be enrolled from February 8, 2018, to June 30, 2022.
+
+The start of follow-up would be at the time of treatment assignment, and the end of follow-up would be at the first occurrence of an outcome, emigration, 3-year follow-up, death, or December 31, 2022 (administrative censoring).
+
+The enrollment period in the emulation would be as specified for the target trial.
+
+The enrollment period was chosen as it reflects a time when semaglutide and dulaglutide were both approved for treating type 2 diabetes in Europe.
+
+The start of follow-up would be at the time of the first-ever semaglutide or dulaglutide dispensing.
+
+The end of follow-up would be as specified for the target trial, except follow-up of cardiovascular death was stopped at the end of 2021, as information on the cause of death was unavailable for 2022
+
+.
+
+| Statistics
+
+Data would be analyzed in per-protocol analyses, that is, the effect of adhering to the assigned treatment, as this effect measure is expected to be most clinically relevant due to potential differences in adherence patterns between the semaglutide and dulaglutide groups
+
+.
+
+Cumulative incidences (i.e., risks) for the semaglutide and dulaglutide groups would be estimated over follow-up using the Aalen-Johansen estimator, censoring individuals when they stop adhering to the assigned treatment strategy
+
+.
+
+Three-year risk differences and risk ratios between the semaglutide and dulaglutide (reference) groups would be estimated using the risk estimates
+
+.
+
+Time-varying inverse probability weights would be used to account for selection bias potentially induced by censoring at the time of treatment nonadherence
+
+.
+
+These weights would be estimated in a logistic regression model including all baseline covariates with time-updated age, diabetes duration, hemoglobin A1c, estimated glomerular filtration rate, urine albumin-creatinine ratio, low and high-density lipoprotein, diagnosis of morbidities, drug initiation (including antihyperglycemic treatment), and time of follow-up.
+
+To estimate the total effect, deaths from non-cardiovascular causes would be considered competing events in the analyses of MACE and cardiovascular death, and death from any cause would be considered a competing event in the analyses of non-fatal outcomes
+
+.
+
+Subgroup analyses would be performed according to age (≤ 65 or > 65 years), sex, and existing cardiovascular disease (myocardial infarction, ischemic stroke, heart failure, stable or unstable angina pectoris, coronary revascularization, or arterial claudication).
+
+For all analyses, missing data would be accounted for by multiple imputation with 10 imputations
+
+.
+
+In the emulation, the per-protocol analyses were performed as specified for the target trial, that is, censoring patients at the time of treatment nonadherence.
+
+Treatment nonadherence was defined as 6 months without dispensing the initiated treatment (likely GLP-1-RA discontinuation) or dispensing of a different GLP-1-RA than the one initiated (likely GLP-1-RA shifting).
+
+Due to nonrandom treatment assignment, propensity score matching was used to account for imbalances of all the baseline covariates presented in Table
+
+1
+
+(see Table
+
+S4
+
+for details on definitions)
+
+.
+
+Up to five initiators of semaglutide were matched to one initiator of dulaglutide without replacement on the propensity score (difference ≤ 0.01) estimated by logistic regression within the predefined subgroups
+
+.
+
+The matching was performed using propensity scores individually within each imputation
+
+.
+
+Covariate balance after matching was evaluated by plotting the absolute standardized mean differences for the semaglutide and dulaglutide groups, with a difference ≤ 0.1 considered to be acceptable
+
+.
+
+Nonparametric bootstrapping, performed after matching, with 200 samples was used to calculate 95% confidence intervals (CIs) for all estimates
+
+.
+
+To assess the impact of missing cause-of-death data for 2022 on the MACE outcome, we performed a sensitivity analysis censoring patients on December 31, 2021.
+
+Analyses were performed with SAS version 9.4 (SAS Institute Inc.).
+
+| Results
+
+| Eligible Population
+
+Between February 8, 2018, and June 30, 2022, 45 170 individuals initiated subcutaneous semaglutide and 787 initiated dulaglutide, among whom 35 959 semaglutide and 752 dulaglutide initiators were eligible for the study (Figure
+
+S1
+
+).
+
+The final cohort included 2535 semaglutide initiators matched to 569 dulaglutide initiators.
+
+Table
+
+S5
+
+presents the baseline characteristics of the groups before matching.
+
+After matching, all baseline characteristics were well-balanced (Table
+
+1
+
+and Figure
+
+S2
+
+).
+
+In the semaglutide and dulaglutide groups, the median age was 61, and females accounted for 36%.
+
+Nonadherence occurred in 25.3% of semaglutide initiators (22.0%
+
+due to no dispensing for 6 months; 3.2% due to switching to another GLP-1-RA) and 56.1% of dulaglutide initiators (24.1% due to no dispensing for 6 months, 32.0% due to switching to another GLP-1-RA).
+
+Among those switching, 95.1% of semaglutide initiators switched to oral semaglutide (Rybelsus) and 93.4% of dulaglutide initiators switched to subcutaneous semaglutide.
+
+Due to higher adherence, the median follow-up, reflecting the time on treatment, was longer in the semaglutide group (2.2 years; interquartile range, 1.0-3.5 years) than in the dulaglutide group (1.4 years; interquartile range, 0.6-2.7 years) (Table
+
+2
+
+).
+
+Adhering to national guidelines, most semaglutide initiators started at 0.25 mg (94.6%), and most dulaglutide initiators at 1.5 mg (82.8%) (Table
+
+S6
+
+).
+
+After 12 months, 51.1% of semaglutide initiators used 1 mg, and 91.9% of dulaglutide initiators used 1.5 mg.
+
+| Outcomes
+
+During follow-up, we observed 103 MACEs in the semaglutide group and 25 in the dulaglutide group, resulting in an incidence rate per 1000 person-years of 25.2 and 18.0, respectively (Table
+
+2
+
+).
+
+Within 3 years, the risk of MACE was 6.0% in the semaglutide group and 6.2% in the dulaglutide group, corresponding to a risk difference of -0.2% (95% CI, -3.2% to 2.8%) and a risk ratio of 0.97 (95% CI, 0.59-1.61)
+
+(Figures
+
+1
+
+and
+
+2
+
+).
+
+The results did not support differences in the cardiovascular effectiveness of semaglutide and dulaglutide across subgroups, except that effect measure modification by sex could not be excluded (risk ratio for women, 3.33; 95% CI, 1.03-10.08;
+
+risk ratio for men, 0.78, 95% CI, 0.47-1.31)
+
+(Figure
+
+2
+
+).
+
+When censoring patients on December 31, 2021, the risk ratio for MACE comparing semaglutide with dulaglutide initiators was 1.16 (95% CI, 0.61-2.21).
+
+For the secondary outcomes, the risk difference and ratio were not substantially different for ischemic stroke, heart failure, or coronary revascularization (Figure
+
+3
+
+).
+
+For myocardial infarction and cardiovascular death, the risk ratio comparing semaglutide with dulaglutide was 3.85 (95% CI, 1.21-12.29)
+
+for myocardial infarction and 2.77 (95% CI, 0.88-8.69)
+
+for cardiovascular death, but these results were imprecise (confidence limit ratios > 10 and > 9.5, respectively) and there was no substantial difference in risk differences (risk difference for myocardial infarction, 1.2; 95% CI, 0.2-2.2;
+
+risk difference for cardiovascular death, 0.8; 95% CI, -0.2 to 1.7).
+
+| Discussion
+
+This target trial emulation did not provide evidence for a substantial difference in cardiovascular outcomes between individuals with type 2 diabetes treated with standard care at baseline, initiating semaglutide versus dulaglutide.
+
+Thus, there was no significant difference in the primary composite MACE outcome.
+
+This finding was consistent across most subgroups, though differences by sex could not be ruled out.
+
+Limited statistical precision for secondary outcomes prevented firm conclusions on deviations from the composite outcome.
+
+Overall, the known modest differences in glucose and weight-lowering effects between semaglutide and dulaglutide did not translate into substantial differences in cardiovascular events.
+
+| Previous Literature
+
+In the SUSTAIN-7 trial, individuals with type 2 diabetes on metformin monotherapy showed modestly greater reductions in hemoglobin A1c and body weight with once-weekly subcutaneous semaglutide 1.0 mg compared with dulaglutide 1.5 mg over 40 weeks
+
+.
+
+Semaglutide was associated with a hemoglobin A1c reduction in percentage points of -1.
+
+-2.8)
+
+.
+
+A recent meta-analysis of clinical trials supported these findings
+
+.
+
+Compared with placebo, the meta-analysis showed modestly greater reductions with semaglutide versus dulaglutide for hemoglobin A1c in percentage points (-1.40; 95% CI, -1.67 to -1.12 vs. -1.09;
+
+95% CI, -1.34 to -0.84) and body weight in kg (-3.13; 95% CI, -3.95 to -2.31 vs. -0.73;
+
+95% CI, -1.56 to 0.10)
+
+.
+
+These findings leave the question of whether such modest differences translate into differences in cardiovascular risks.
+
+Currently, semaglutide (subcutaneous or oral), dulaglutide, liraglutide, and exenatide are considered clinically equivalent due to (1) similar effects on "critical endpoints" and (2) no "clinically relevant differences" for hemoglobin A1c and body weight
+
+.
+
+The SUSTAIN-6 trial showed that once-weekly subcutaneous semaglutide (0.5 mg or 1.0 mg) reduced the risk of MACE (myocardial infarction, stroke, or cardiovascular death) compared with placebo over a median follow-up of 2.1 years (6.6% vs. 8.9%; hazard ratio, 0.74; 95% CI, 0.58-0.95)
+
+.
+
+The REWIND trial later demonstrated that dulaglutide (1.5 mg) also reduced the risk of a similar MACE compared with placebo over a median follow-up of 5.4 years (12.0% vs. 13.4%;
+
+hazard ratio, 0.88; 95% CI, 0.79-0.99)
+
+.
+
+However, indirect comparisons between trial findings are limited by differences in baseline cardiovascular risk profiles, with SUSTAIN-6 including more individuals with cardiovascular disease
+
+.
+
+Our study population differed from those in SUSTAIN-7 (metformin monotherapy)
+
+and SUSTAIN-6 and REWIND (higher cardiovascular risk)
+
+.
+
+With fewer participants having existing cardiovascular disease in our population-based study, it is uncertain whether the trial findings generalize to the broader population
+
+.
+
+Our study used propensity score matching to estimate the average treatment effect among dulaglutide-treated individuals, that is, comparing the effect that would be observed if dulaglutide-treated individuals had been treated with semaglutide instead.
+
+Inverse probability weighting was not used, as it was not feasible to balance the large number of semaglutide initiators with the smaller number of dulaglutide initiators.
+
+| Implications
+
+In the absence of clinical trials, our study may provide the best available guidance for clinical decision-making
+
+, along with the recent meta-analysis of clinical trials solely examining effects on blood glucose and body weight
+
+.
+
+Our study suggests that the modest differences in glucose and weight-lowering effects between semaglutide and dulaglutide do not result in noteworthy differences in cardiovascular outcomes in a broad population of patients with type 2 diabetes.
+
+Therefore, cardiovascular effectiveness should not guide the choice between these drugs when treating type 2 diabetes.
+
+| Limitations
+
+Our study's main limitation is the lack of randomization, which leaves the potential for confounding not accounted for by the measured covariates.
+
+However, after matching, the semaglutide and dulaglutide groups were well balanced on 52 potential confounding covariates.
+
+Still, potential differences between the semaglutide and dulaglutide groups in terms of the unavailable covariates blood pressure, smoking habits, body mass index, and physical activity level are a concern.
+
+However, including a validated approach of identifying hypertension from registry data
+
+as well as chronic pulmonary disease, hospitaldiagnosed obesity, and cholesterol levels in the propensity score calculation likely reduced confounding by these cardiovascular risk factors.
+
+Additionally, by comparing two drugs with identical indications, we likely minimized differences in unmeasured baseline characteristics and reduced the potential for unmeasured confounding
+
+.
+
+Large differences in adherence and switching patterns between semaglutide and dulaglutide initiators precluded estimation of an observational analogue to intention-to-treat analyses.
+
+In our observational analogue to per-protocol analyses, we attempted to account for these differences using inverse probability of censoring weights, although we cannot exclude that residual imbalance in adherence and switching patterns remained.
+
+Registrations of the outcomes in the Danish National Patient Registry have been validated with positive predictive values of 97% for myocardial infarction
+
+, 88% for ischemic stroke
+
+, 76% for heart failure
+
+, and 98% for percutaneous coronary intervention and coronary artery bypass grafting
+
+, and the registered date of death in the Danish Civil Registration System is virtually complete
+
+.
+
+However, registration of the cause of death has not been validated and some misclassification of death from cardiovascular causes is expected because of the low autopsy rate in Denmark (less than 10%)
+
+.
+
+Also, information on the cause of death was unavailable for 2022, resulting in deflated absolute risks of MACE.
+
+Such deflation is expected to be minimal, as indicated by the low number of cardiovascular deaths observed in our study.
+
+Also, since this deflation would likely be of similar relative size in both the semaglutide and dulaglutide groups, the consequence would likely be lower absolute risks but similar relative risks of MACE between the two groups, as, although limited by low precision, indicated by our sensitivity analyses.
+
+The small number of dulaglutide initiators led to imprecise estimates in subgroup analyses and for secondary outcomes, rendering these findings inconclusive.
+
+As such, the observed higher risk of myocardial infarction and cardiovascular death among semaglutide initiators compared with dulaglutide initiators may be due to chance and should be regarded as exploratory until confirmed in future studies.
+
+The limited precision also hindered the assessment of other treatment strategies, such as dosespecific effects.
+
+The relatively low cardiovascular risk in the overall population of individuals with treated type 2 diabetes may explain the similar effectiveness observed between initiators of semaglutide and dulaglutide.
+
+Further research is needed to determine whether these findings generalize to higher-risk patients.
+
+| Conclusions
+
+This target trial emulation did not provide evidence for a substantial difference in cardiovascular outcomes between individuals with type 2 diabetes treated with standard care at baseline, initiating semaglutide versus dulaglutide.
+
+These data, therefore, do not support that cardiovascular effectiveness should guide the choice between these drugs when treating type 2 diabetes.
+
+| Plain Language Summary
+
+Subcutaneous semaglutide and dulaglutide are both glucagonlike peptide-1 receptor agonists used to treat type 2 diabetes.
+
+While trials have shown semaglutide to be modestly more effective than dulaglutide in lowering blood sugar and body weight, their comparative impact on cardiovascular outcomes is unknown.
+
+This study used Danish nationwide health data to emulate a randomized trial comparing the two drugs head-to-head.
+
+Adults with type 2 diabetes initiating semaglutide were matched to those initiating dulaglutide using propensity scores based on 52 variables.
+
+The primary outcome was MACEs, including heart attack, stroke, heart failure, coronary revascularization, or cardiovascular death.
+
+In per-protocol analyses over 3 years, the risk of MACE was 6.0% in the semaglutide group and 6.2% in the dulaglutide group, yielding a risk difference of -0.2 percentage points (95% CI, -3.2 to 2.8) and a risk ratio of 0.97 (95% CI, 0.59-1.61).
+
+These results do not provide evidence for a substantial difference in cardiovascular outcomes between semaglutide and dulaglutide when used in routine clinical practice.
+
+10991557, 2025, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/pds.70276
+
+by Mount Vernon Nazarene University, Wiley Online Library on [04/12/2025].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

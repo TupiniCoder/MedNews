@@ -51,7 +51,8 @@ def search_and_store_articles(fontes: str|list, assunto_medico: str) -> None:
         print(f"PMCID: {artigo['pmcid']}")
         print(f"DOI: {artigo['doi']}")
         print(f"Data: {artigo['pub_date']}")
-        print(f"Link: {artigo['url']}")
+        print(f"Link XML: {artigo['url_xml']}")
+        print(f"Link PDF: {artigo['link_pdf']}")
         print(f"Abstract: {artigo['abstract'][:150]}...")
         print(f"Journal: {artigo['journal']}")
     
@@ -68,7 +69,8 @@ def extract_article_content():
     
 
     for artigo in artigos_sem_pdf:
-        url = artigo.get("url")
+        url_xml = artigo.get("url_xml")
+        link_pdf = artigo.get("link_pdf")
         pmcid = artigo.get("pmcid")
         source = artigo.get("source")
         caminho_xml = os.path.join(pasta_pdf_or_xml, f"XML_{artigo['doi'].replace('/', '_')}.txt")
@@ -87,10 +89,10 @@ def extract_article_content():
                 except Exception as e:
                     print(f"Erro ao extrair conteúdo do XML para o artigo DOI: {artigo['doi']}. Erro: {e}")
 
-        elif source == "openalex" and "grobid-xml" in url:
+        elif source == "openalex" and "grobid-xml" in url_xml:
         # Verifica se o artigo é do OpenAlex e possui URL de GROBID XML, então tenta extrair o XML oficial e salva em um arquivo local
                 try:
-                    extracted_content = extractor_factory.extract_text(url, method="openalex_xml")
+                    extracted_content = extractor_factory.extract_text(url_xml, method="openalex_xml")
                     if extracted_content:
                         with open(caminho_xml, "w", encoding="utf-8") as f:
                             f.write(extracted_content)
@@ -103,8 +105,8 @@ def extract_article_content():
         else:
         # Se o artigo não for do Europe PMC ou OpenAlex, tenta baixar o PDF usando o LlamaParse e salva em um arquivo local
             try:
-                print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {url}")
-                extracted_content = extractor_factory.extract_text(url, method="llama_parse")
+                print(f"Tentando baixar PDF para o artigo DOI: {artigo['doi']} a partir da URL: {link_pdf}")
+                extracted_content = extractor_factory.extract_text(link_pdf, method="llama_parse")
                 time.sleep(3)  # Pausa de 3 segundos entre os downloads para evitar sobrecarga
                 if extracted_content:
                     with open(caminho_pdf , "w" , encoding="utf-8") as f:
@@ -168,8 +170,8 @@ def summarizer_article():
         except Exception as e:
             print(f"Erro ao resumir o artigo DOI: {doi}. Erro: {e}")
 
-# search_and_store_articles(fontes="openalex" , assunto_medico="semaglutide")
-# extract_article_content()
+search_and_store_articles(fontes="europe_pmc" , assunto_medico="semaglutide")
+extract_article_content()
 # parser_article()
-summarizer_article()
+# summarizer_article()
 

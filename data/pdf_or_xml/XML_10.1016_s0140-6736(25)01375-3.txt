@@ -1,0 +1,501 @@
+Introduction
+
+Glucagon-like peptide-1 receptor agonists (GLP-1RAs) were initially developed for glycaemic control in type 2 diabetes and some have also demonstrated efficacy in weight reduction and cardiovascular risk modification in non-diabetic popula tions.
+
+2]
+
+Obesity is a well established risk factor for cardiovascular morbidity and mortality, operating through haemo dynamic, metabolic, and inflammatory pathways.
+
+4
+
+Weight alone, however, does not distinguish between fat and lean muscle mass, nor does it capture differences between visceral and subcutaneous fat-each of which may have distinct implications for cardiovascular risk.
+
+5
+
+Visceral adiposity in particular has been causally implicated in adverse cardiovascular outcomes via the release of proinflammatory cytokines.
+
+6
+
+Moreover, ectopic fat depots, such as epicardial and perivascular fat, might exert local pathogenic effects on heart and blood vessels.
+
+8]
+
+In trials with GLP-1RAs, the relationship between baseline adiposity phenotypes and their changes with treatment, with subsequent ischaemic major adverse cardiovascular events (MACE), remains undefined.
+
+10
+
+This has important implications for clinical practice, particularly regarding patient stratification and the elucidation of mechanisms underlying GLP-1RA-mediated cardiovascular protection.
+
+The SELECT trial, including 17 604 participants, was the largest study of GLP-1RA therapy in patients with established cardiovascular disease and elevated BMI (≥27 kg/m²) who did not have diabetes.
+
+It demonstrated that semaglutide resulted in an 8•51% percentage points mean placebo-adjusted weight reduction and a 20% reduction in MACE.
+
+1
+
+We conducted a prespecified analysis of the trial to address two issues: first, the association between baseline adiposity measuresincluding both total body mass and central fat distribution-and MACE; and, second, the relationship between the magnitude and pattern of weight loss and subsequent cardiovascular benefit.
+
+These analyses aim to assist practitioners with patient selection, provide clinically relevant adiposity characteristics for treatment response, advance understanding of mechanisms for benefit, and inform health-care policy decisions.
+
+Such insights are crucial, as they could help reconceptualise GLP-1RAs from primarily weight-loss medications to disease-modifying treatments with broader therapeutic applications.
+
+Methods
+
+Study design and participants
+
+The SELECT trial was a randomised, double-blind, multicentre, placebo-controlled, event-driven phase 3 trial in 41 countries (804 sites) which evaluated whether once-weekly subcutaneous semaglutide 2•4 mg, given as an adjunct to standard of care, was superior to placebo in reducing the risk of MACE in patients with established cardiovascular disease and overweight or obesity, but without diabetes.
+
+1,
+
+11,
+
+12
+
+The protocol was approved by the Institutional Review Board and Ethics Committee at each participating centre.
+
+Patients were eligible if they were aged 45 years or older, had a BMI of 27 kg/m² or above, and had established atherosclerotic cardiovascular disease, defined as one or more of the following: previous myocardial infarction, stroke, or symptomatic peripheral artery disease.
+
+Exclusion criteria included glycated haemoglobin (HbA₁ c ) of 48 mmol/mol or above (≥6•5%); history of type 1 or 2 diabetes; presence of end-stage kidney disease; or previous myocardial infarction, stroke, hospitalisation for unstable angina pectoris, or transient ischaemic attack within 60 days of screening; or New York Heart Association class IV heart failure.
+
+All patients provided written informed consent, consistent with the Declaration of Helsinki.
+
+The study was registered at ClinicalTrials.gov
+
+(NCT03574597) and is completed with results.
+
+Randomisation and masking
+
+Patients were randomised in a 1:1 ratio with a block size of four to escalating doses of once-weekly subcutaneous
+
+Research in context
+
+Evidence before this study Obesity-related cardiovascular disease is associated with substantial morbidity and mortality.
+
+Glucagon-like peptide-1 receptor agonists (GLP-1RAs) were initially developed for glycaemic control in type 2 diabetes and some have been associated with significant weight loss and reductions in cardiovascular risk.
+
+Previous GLP-1RA cardiovascular outcome trials were conducted predominantly in cohorts with type 2 diabetes, where interpretation of cardiovascular benefits was confounded by concurrent glycaemic effects and potentially other cardiovascular disease mechanisms driven by diabetes.
+
+In searching PubMed, MEDLINE, and the Cochrane Library from database inception to April 1, 2024, using the terms "GLP-1 receptor agonist", "CV outcomes", "obesity", "weight loss", "adiposity", and "MACE" for studies in patients without diabetes, only limited data are available.
+
+In the SELECT trial, in patients with obesity (BMI ≥27 kg/m2) and established cardiovascular disease but not diabetes, semaglutide resulted in a 20% reduction in major adverse cardiovascular events (MACE), while in the STEP-HFpEF trial, among patients with obesity (BMI ≥30 kg/m 2 and heart failure with preserved ejection fraction but not diabetes), semaglutide improved heart failure symptoms and physical function.
+
+Despite these findings, the relationship between baseline adiposity measures, semaglutide-induced weight loss patterns, and cardiovascular outcomes remained undefined.
+
+Added value of this study
+
+This prespecified analysis of the SELECT trial, the largest cardiovascular outcomes trial of a GLP-1RA in patients without diabetes, provides several novel insights.
+
+First, we demonstrate that the cardiovascular benefits of semaglutide were independent of baseline adiposity measures.
+
+Second, we show that the magnitude of early weight loss did not predict subsequent cardiovascular benefit.
+
+Third, changes in waist circumference were associated with cardiovascular outcomes, but explained only a proportion (33%) of the observed benefit on MACE.
+
+Implications of all the available evidence
+
+Our findings, combined with existing evidence, suggest that semaglutide and perhaps other GLP1-RAs should be reconceptualised as disease-modifying treatments rather than solely medications for glycaemic control or weight loss.
+
+The independence of cardiovascular benefit from baseline adiposity and weight loss magnitude has important implications for clinical practice and health-care policy.
+
+Prescribing restrictions based on BMI thresholds or weight-loss targets may not be appropriate, as patients such as those included in our study (with overweight or obesity) might benefit regardless of weight-loss response.
+
+These results also suggest that future research should focus on the broader potential mechanisms of cardiovascular protection with GLP-1RAs.
+
+semaglutide over 16 weeks to a target dose of 2•4 mg, or to placebo.
+
+Injections were in the form of pre-filled pen-injectors (provided by Novo Nordisk, Søborg, Denmark), and each trial site was supplied with sufficient trial products on an ongoing basis controlled by an interactive web response system.
+
+Both investigators and participants were masked to treatment allocation.
+
+1,
+
+12
+
+f there were tolerability issues, investigators were permitted to extend dose-escalation intervals, pause treatment, or maintain the dose below 2•4 mg onceweekly.
+
+Investigators were instructed to follow evidence-based guidelines to optimise the management of underlying cardiovascular disease, and there was no lifestyle intervention to target weight reduction.
+
+Patients who developed diabetes during the study remained on their assigned treatment, with subsequent use of glucose-lowering therapies at the discretion of the investigator; however, initiation of an open-label GLP-1RA was not permitted.
+
+The pre-filled pen-injector for the investigational medical product and placebo were visually identical and packaged to maintain masking.
+
+Masking was permitted to be broken in the case of a medical emergency.
+
+Procedures
+
+After written informed consent was obtained, participants entered a 16-week period of dose escalation or injection with placebo.
+
+At the screening appointment, the investigator at each site orally directed the participant on how to use the injection device, and directions were provided in writing at the first dispensing visit.
+
+The semaglutide injection starting dose was 0•24 mg, rising to 0•5 mg, 1•0 mg, and 1•7 mg, with the target dose of 2•4 mg starting at week 17.
+
+Participants were instructed to inject semaglutide or placebo once weekly on the same day of the week, with a choice of thigh, abdomen, or upper arm as injection sites.
+
+All injections were taken at home (except from the first dose for some participants), and there was no dosing diary, but changes to dosing (date and dose) were recorded in the electronic case report file.
+
+The choice of injection site was decided by the participant, but the chosen site was requested to remain consistent throughout the trial, although changing between the left and right site of the body was permitted.
+
+Outcomes
+
+Bodyweight was measured at the time of random allocation, every 4 weeks until week 20, and every 13 weeks thereafter until the end of treatment.
+
+Waist circumference was measured at random allocation, week 20, and annually thereafter until the end of treatment (appendix p 2).
+
+The primary outcome of this prespecified analysis was MACE (defined as a composite of cardiovascular death, non-fatal myocardial infarction, or non-fatal stroke, as adjudicated by a masked independent committee) in a time-to-first-event analysis, which was examined in relation to adiposity changes in the treatment groups.
+
+Data from patients who withdrew from the trial, died from causes not included in the endpoint, or were lost to follow-up were censored at the time of withdrawal, death, or last contact with the investigator.
+
+Waist circumference to height ratio, mean (SD)
+
+Statistical analysis
+
+Cumulative change in bodyweight and waist circumference were calculated from baseline to each visit week, and treatment groups were compared by difference in means.
+
+Missing values for each visit week were multiply imputed under missing-at-random models that used data from each treatment group separately (appendix pp 2-3).
+
+Risk of MACE was summarised both within and between treatment groups according to baseline adiposity measurements and changes after random assignment by incidence rates per 100 personyears of observation.
+
+Cox proportional hazards models used categorisations for descriptive assessment of trends, and linear continuous modelling for statistical inference of trends.
+
+Quadratic terms were used to detect nonlinearity of effects.
+
+The association between changes in adiposity during the first 20 weeks of the trial and subsequent risk of MACE by treatment group was assessed with a landmark approach, where the risk of MACE occurring after 20 weeks was compared between patients by changes in adiposity during the first 20 weeks of the trial.
+
+A further analysis considered the risk of MACE throughout the trial period by changes in adiposity up to death or visit week 104, whichever occurred first, thereby gaining precision from the inclusion of MACE before week 20 and allowing greater variation in changes in adiposity, although this approach ignores temporal relationships between changes in adiposity and the first MACE (appendix pp 3-4).
+
+A time-varying, covariateadjusted Cox proportional hazards model was used to estimate the extent to which changes in adiposity measures (bodyweight and waist circumference, using for each the observed value which was carried forward each day until a new value was obtained at a subsequent trial visit or otherwise left unchanged) might be mediators or markers of the effect of semaglutide treatment on MACE reduction throughout the postrandom assign ment period.
+
+This model compares the estimated treatment effect when the time-varying covariate is included with the estimated effect from the unadjusted analysis, where the percentage attenuation between the estimates reflects the extent to which changes in adiposity might mediate changes in the risk of MACE.
+
+Serious adverse events were summarised by weight loss and change in waist circumference by the proportion of patients with an event by system organ class.
+
+95% CIs were not adjusted for multiplicity, so should not be used to infer definitive treatment effects.
+
+A two-sided significance level of 5% was considered significant.
+
+Statistical analyses were performed using SAS version 9.4.
+
+Role of the funding source
+
+The funder, along with the Academic Steering Committee (AML, DHR, HMC, JD, SSE, SEK, RFK, IL, JP, KB-F, GKH, SH-L, and CWT), was responsible for the study design and contributed to data collection, analysis, preparation, and review of the manuscript in collaboration with the authors.
+
+Results
+
+Baseline characteristics by BMI category are shown in table
+
+1
+
+.
+
+13
+
+The primary analysis of SELECT showed no interaction between sex, age, region, race, ethnicity, BMI, cardiovascular disease, history of heart failure, estimated glomerular filtration rate, or HbA₁ c , and treatment effect of semaglutide.
+
+1
+
+Figure
+
+1
+
+provides incidence rates for MACE within categories of baseline weight and waist circumference for each treatment group, with hazard ratios (HRs).
+
+Results based on BMI and the ratio of waist circumference to height demonstrated similar patterns to those for weight and waist circumference.
+
+Treatment with semaglutide reduced the incidence of MACE, with no heterogeneity in treatment effect across measures of body habitus at baseline.
+
+Within each treatment group, the risk of MACE was lower in patients with lower baseline adiposity measures.
+
+For baseline weight, there was a significant linear trend towards 4% lower risk per 5 kg lower baseline weight in the semaglutide group (HR 0•96 [95% CI 0•94-0•99]; p=0•001), but not in the placebo group (HR 0•99 [95% CI 0•97-1•01]; p=0•28).
+
+For baseline waist circumference, significant linear trends towards a 4% lower risk per 5 cm smaller baseline waist circumference were observed in both the semaglutide (HR 0•96 [95% CI 0•93-0•99]; p=0•004) and placebo (HR 0•96 [95% CI 0•94-0•99]; p=0•007) groups.
+
+Only weight and waist circumference are presented in the subsequent analyses of change in adiposity measures and MACE, as patterns for BMI and waist circumference to height ratio closely follow their corresponding numerators (data not shown).
+
+Effects of semaglutide on bodyweight, waist circumference, and other adiposity outcomes using a missing-at-random by baseline values imputation scheme have been previously reported.
+
+1,
+
+11
+
+Average change in bodyweight and waist circumference over time for each treatment group over 208 weeks are shown in the appendix (p 14).
+
+For the missing-at-random last observation carried forward imputation analysis, mean change in bodyweight at 20 weeks was -6•4% and -0•8% in the semaglutide and placebo groups, respectively, for an estimated treatment difference of -5•6% (95% CI -5•7 to -5•4; appendix p 7).
+
+Mean change in waist circumference at 20 weeks was -5•0 cm and -1•1 cm in the semaglutide and placebo groups, respectively, for an estimated treatment difference of -3•9 cm (95% CI -4•1 to -3•7).
+
+There was a significantly greater (p<0•0001) correlation between percentage of weight loss and change in waist circumference in the semaglutide group than in the placebo group (correlation coefficients 0•68 vs 0•53 at week 104 and 0•67 vs 0•52 at week 208 for semaglutide vs placebo, respectively;
+
+Figure 1: Forest plot of adiposity subgroups at baseline for primary MACE endpoint
+
+Data are from the in-trial period.
+
+For the full analysis set analysis, the HR and CI are adjusted for the group sequential design using the likelihood ratio ordering.
+
+For the subgroup analyses, estimated HRs and corresponding CIs are calculated in a Cox proportional hazards model with interaction between treatment group and the relevant subgroup as a fixed factor.
+
+p value represents the p value for test of no interaction effect.
+
+HR=hazard ratio.
+
+MACE=major adverse cardiovascular events.
+
+appendix p 5). Sensitivity analyses for semaglutide effect on change in bodyweight and waist circumference conducted using alternative imputation strategies are shown in the appendix (pp 7-8), and the joint distribution of changes in adiposity measures at week 104 are presented (p 9).
+
+At 20 weeks, changes in adiposity in the semaglutide group represent 71% of the weight loss and 68% of the decrease in waist circumference that were observed at 104 weeks (appendix pp 7-8).
+
+Of the total 1270 first MACE, 142 (11•2%) had occurred within the first 20 weeks (52 in the semaglutide group and 90 in the placebo group; table
+
+2
+
+), and incidence rates between patients receiving semaglutide and placebo had already diverged (HR 0•58 [95% CI 0•41-0•81]).
+
+These earliest events are omitted from the analyses of MACE after week 20 but are included in the analyses of in-trial MACE conditioning on week 104 adiposity changes.
+
+In the placebo group, there was no linear trend in subsequent MACE risk by the amount of weight loss at week 20 (HR 0•99 [95% CI 0•88-1•11]; p=0•84), but there were non-linear effects (HR 0•98 [95% CI 0•97-1•00]; p=0•007) driven by the higher incidence rates of MACE in the patients with 5% or greater weight loss (figure
+
+2A
+
+, appendix pp 10-11).
+
+In the semaglutide group, there was no linear (HR 0•95 [95% CI 0•86-1•05]; p=0•31) or non-linear (HR 1•00 [95% CI 1•00-1•01]; p=0•54) trend in subsequent MACE risk of weight loss at week 20 (figure
+
+2B
+
+, appendix pp 10-11).
+
+The HR for the interaction of linear effects for semaglutide versus placebo was 0•96 (95% CI 0•83-1•12; p=0•62).
+
+Among patients who lost weight by week 20, the incidence of MACE was lower in the semaglutide group compared with placebo, but patients receiving semaglutide had similar incidence rates whether they lost 5% or more or less than 5% weight.
+
+There was no difference in incidence of MACE in the small number of patients receiving semaglutide who gained weight at week 20 (488 [5•5%] of 8803) compared with the larger number who gained weight while receiving placebo (3433 [39•0%] of 8801; table
+
+2
+
+).
+
+Analyses between weight loss at week 104 and risk of MACE throughout the study showed similar overall patterns (appendix pp 12-13, 15).
+
+Patients receiving placebo with the greatest weight loss at week 104 had the highest incidence of in-trial MACE, whereas the patients receiving semaglutide who lost the most weight at week 104 had the lowest incidence of MACE.
+
+In the placebo group there was no linear trend in the risk of MACE on trial by amount of weight lost at week 104, but with semaglutide, there was a linear trend towards lower risk of in-trial MACE by weight lost over this period.
+
+In the semaglutide group there was a linear trend towards decreased subsequent MACE by waist circumference change at week 20 (HR 0•91 [95% CI 0•84-0•98]; p=0•02).
+
+This was not seen in the Data from the in-trial period.
+
+Missing data for bodyweight and waist circumference were imputed using a missing-at-random assumption with 500 imputations for patients while still in trial, and for patients who died or withdrew from the trial, the last observed/imputed observation was carried forward to the week in question.
+
+There were 42 patients in each treatment group with missing waist circumference at baseline who did not have MACE before week 20.
+
+In both treatment groups they had five first MACE after week 20.
+
+HR=hazard ratio.
+
+MACE=major adverse cardiovascular events.
+
+Figure 2: Cumulative incidence plots showing time from randomisation to first MACE by bodyweight loss at week 20 in (A) the placebo group and (B) the semaglutide group
+
+Data from the in-trial period.
+
+Cumulative incidence estimates are based on time from randomisation to first MACE, with non-cardiovascular death modelled as competing risk using the Aalen-Johansen estimator.
+
+Patients without events of interest were censored at the end of their in-trial observation period.
+
+Missing data for bodyweight at week 20 were imputed using a missing-at-random assumption with 500 imputations for patients while still in trial; for patients who died or withdrew from the trial, the last observed or imputed observation was carried forward to week 20.
+
+IR=incidence rate.
+
+MACE=major adverse cardiovascular events.
+
+there was a linear trend towards lower incidence of MACE with greater decrease in waist circumference at week 104 in the semaglutide group (appendix p 13).
+
+There was no evidence that the semaglutide effect on MACE was mediated by time-varying weight loss, as the unadjusted HR of 0•80 (95% CI 0•72-0•90) for the risk of MACE with semaglutide versus placebo was not attenuated (HR 0•81 [95% CI 0•71-0•93]; data not shown) after adjustment for weight loss as a time-varying covariate.
+
+In contrast, an early change in waist circumference was estimated to mediate or mark 33% of the semaglutide reduction in the later risk of MACE,
+
+Figure 3: Cumulative incidence plots showing time from randomisation to first MACE by change in waist circumference at week 20 in (A) the placebo group and (B) the semaglutide group
+
+Data from the in-trial period.
+
+Cumulative incidence estimates are based on time from randomisation to first MACE with non-cardiovascular death modelled as competing risk using the Aalen-Johansen estimator.
+
+Patients without events of interest were censored at the end of their in-trial observation period.
+
+Missing data for waist circumference at week 20 were imputed using a missing-at-random assumption with 500 imputations for patients while still in trial; for patients who died or withdrew from the trial, the last observed or imputed observation was carried forward to week 20.
+
+IR=incidence rate.
+
+MACE=major adverse cardiovascular events.
+
+with attenuation of the HR to 0•86 (95% CI 0•77-0•97; data not shown).
+
+There were no substantial differences in serious adverse events in patients treated with semaglutide according to the strata of change in weight or waist circumference (tables
+
+3
+
+and
+
+4
+
+).
+
+Patients in the placebo group with a 5% or greater bodyweight loss had higher rates of mortality compared with patients receiving placebo who had weight loss of 0% up to 5% or weight gain.
+
+There was a small increase in cardiovascularrelated deaths but a larger increase in non-cardiovascular-related deaths and overall mortality in this placebo cohort with the highest weight loss (table
+
+3
+
+).
+
+A
+
+Discussion
+
+In the SELECT trial, semaglutide was superior to placebo for MACE reduction at all levels of baseline weight or waist circumference from early in the study.
+
+We now show that early in-trial weight loss, however, was not related to the cardiovascular benefit after 20 weeks.
+
+By contrast, there was a linear relationship between waist circumference (a measure of central adiposity) and treatment effects of semaglutide.
+
+However, mediation analyses estimated that
+
+Serious adverse events
+
+Data are n (%).
+
+Adverse events that were not classified as cardiac disorders in the system organ class are classified as non-cardiac disorders.
+
+Missing data for bodyweight at week 20 were imputed using a missing-at-random assumption with 500 imputations for patients while still in trial; for patients who died or withdrew from the trial, the last observed or imputed observation was carried forward to week 20.
+
+EAC=event adjudication committee.
+
+Table
+
+3
+
+: Adverse events reported in patients with weight changes at week 20 waist circumference reduction accounted for no more than 33% of the MACE effect.
+
+These findings suggest that the cardioprotective effects of semaglutide extend beyond its impact on adiposity, with important implications for clinical practice and understanding of the mechanisms responsible for the benefits from GLP1-RAs.
+
+Obesity represents a complex pathophysiological state with multiple potential mechanisms for harm.
+
+4,
+
+5
+
+Although some adverse effects are related directly to weight burden, such as sleep apnoea or musculoskeletal complications,
+
+4,
+
+14,
+
+15
+
+others are likely to be mediated through the effects of obesity on different pathways, including glycaemic control, lipids, blood pressure, and inflammation.
+
+4,
+
+16
+
+The relationship between BMI and adverse cardiovascular outcomes is already present from adolescence, largely due to emergence of coronary risk factors such as diabetes and hypertension.
+
+17,
+
+18
+
+As a result, obesity-related complications may vary in their relationship to weight and adipose tissue size distribution as well as in their response to weight change.
+
+In heart failure with preserved ejection fraction, which is causally related to obesity, the magnitude of weight loss has been shown to predict the extent of improvement in patient-reported outcomes and exercise performance with semaglutide treatment.
+
+19
+
+In contrast, we demonstrate that, in individuals with atherosclerotic cardiovascular disease and overweight or obesity, although baseline adiposity was positively associated with MACE risk, semaglutide consistently reduced MACE incidence relative to placebo across the full spectrum of baseline adiposity.
+
+Importantly, the observed treatment effect was only modestly attenuated by on-treatment weight reduction.
+
+Cardiovascular outcomes were similar among semaglutide-treated patients who did or did not lose at least 5% of their baseline bodyweight.
+
+In the 5•5% of patients in the semaglutide group who gained weight, semaglutide appeared to have less treatment effect on MACE, although the extent to which non-adherence to study drug contributed is unknown.
+
+Comparison between the effect of semaglutide and placebo on MACE is complicated by the paradoxical relationship between weight change and cardiovascular outcome which was observed among patients receiving placebo.
+
+The few patients in the placebo group who lost at least 5% of their baseline bodyweight had the highest MACE rates, suggesting that substantial weight loss may have been unintentional in some of those patients and driven by comorbid conditions that also influenced the risk of MACE.
+
+20
+
+Furthermore, weight loss may result from reductions in both fat and muscle mass, and the degree of each may differ between individuals as well as between drivers of weight loss.
+
+Future studies could usefully include formal measures of body composition.
+
+MACE outcomes were more closely associated with changes in waist circumference than with overall bodyweight, suggesting that reduction in central adiposity may contribute to the cardiovascular benefits of semaglutide.
+
+This is consistent with substantial evidence indicating that visceral fat-more accurately reflected by waist circumference than by total bodyweight-exerts greater adverse metabolic and inflammatory effects than peripheral fat.
+
+Moreover, the stronger correlation between changes in waist circumference and bodyweight in the semaglutide group compared with the placebo group suggests that weight loss induced by semaglutide preferentially targets visceral adiposity.
+
+Despite the association between the benefit of semaglutide on MACE and the magnitude of waist circumference decrease, this mediated or marked only 33% of the semaglutide treatment effect.
+
+Several potential mechanisms might explain the cardiovascular benefits of semaglutide on MACE beyond adiposity reduction.
+
+Direct effects on endothelial function and other atherosclerotic pathways have been demonstrated.
+
+Furthermore, recent data suggest a role for GLP-1 receptor signalling in the brain, which may modulate systemic inflammation as well as other downstream effects on inflammatory pathways.
+
+21
+
+The effects on blood pressure control and lipid levels may also be important.
+
+22
+
+These pleiotropic effects of GLP-1RAs on multiple organ systems indicate a complex network of beneficial mechanisms that might be independent of adipose tissue reductions reflected by weight or waist circumference change.
+
+Furthermore, adipose tissue biology undoubtedly changes before the mass of adipose tissue is measurably reduced, and this may in part mediate the earliest effects of semaglutide on MACE.
+
+4
+
+The temporal dissociation between weight loss and MACE reduction observed in our study supports the hypothesis that these and other mechanisms may play a key role in vascular protection.
+
+Strengths of our study include its scale and duration, as well as the inclusion of patients with a broad range of BMIs, representing most patients seen in a typical cardiovascular practice.
+
+23
+
+We made comprehensive, repeated adiposity measures with a standardised protocol and methodology and had robust outcome adjudication.
+
+However, several limitations merit discussion.
+
+Although conducted in 41 countries, the study population was predominantly White and male.
+
+This might limit generalisability to other demographic groups in which relationships between adiposity measures and cardiovascular outcomes differ.
+
+Although SELECT was a randomised comparison between semaglutide and placebo, analysis of MACE outcomes according to postrandomisation changes in weight or waist circum ference within the treatment groups is subject to confounding and therefore cannot prove causation or define mechanisms.
+
+In our study, we were interested both in associations between adiposity measures and cardiovascular events and in the degree to which early changes in adiposity while on treatment might be prognostic for later decreases in the risk of MACE.
+
+Our analyses based on changes in adiposity by week 20 and subsequent risk of MACE examined temporal relationships, but of necessity made no use of the earliest observed differences in risk of MACE across treatment groups.
+
+The additional analyses of associations between cumulative weight loss at week 104 and the risk of MACE benefit from using all the MACE endpoints and the greater precision in characterising individual cumulative weight changes, but cannot consider temporal relationships between the timing of changes in adiposity and the timing of MACE (appendix pp 15-16).
+
+Our findings have substantial implications for both clinical practice and health-care policy.
+
+Most patients who are treated for cardiovascular disease have a BMI of at least 27 kg/m², suggesting that many patients may benefit from semaglutide to reduce adverse cardiovascular outcomes.
+
+The early cardiovascular benefits of semaglutide in SELECT were not related to weight change and only modestly related to waist circumference change.
+
+This is in keeping with studies of other drug classes and different GLP1-RAs, which have shown cardiovascular outcome benefit in association with little or no weight loss.
+
+24
+
+herefore, for the clinician and patient, it should not be assumed that lack of substantial weight loss on semaglutide would preclude the opportunity for improved cardiovascular outcome.
+
+Furthermore, the demonstration of cardiovascular benefits across a broad range of adiposity levels, coupled with the independence from weight loss magnitude, suggests that current prescribing restrictions, which are based on BMI thresholds, need to be reconsidered.
+
+In conclusion, our findings from the longest and largest trial of GLP-1RAs in patients with atherosclerotic cardiovascular disease demonstrate that semaglutide resulted in im proved cardiovascular outcomes, independent of base line adiposity and over a wide range of treatment-induced weight loss.
+
+This supports the recon ceptuali sation of GLP-1RAs as potential cardiovascular disease-modifying agents, with implications for clinical practice and health-care policy.
+
+www.thelancet.com
+
+Vol 406 November 8, 2025
+
+www.thelancet.com
+
+Vol 406 November 8, 2025

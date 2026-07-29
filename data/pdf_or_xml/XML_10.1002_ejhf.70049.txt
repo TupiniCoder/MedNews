@@ -1,0 +1,233 @@
+Conclusion
+
+In patients with HFpEF enrolled across the STEP-HFpEF and STEP-HFpEF DM trials, treatment with semaglutide improved disease-specific symptoms, physical function and reduced body weight across the age spectrum.
+
+The safety profile of semaglutide was consistent in older and younger patients.
+
+Background
+
+Obesity-related heart failure (HF) with preserved ejection fraction (HFpEF) is characterized by worse quality of life, impaired physical function, and high cardiac filling pressures.
+
+2]
+
+Older patients with obesity-related HFpEF have a high burden of sarcopenia and physical dysfunction and are at a higher risk of adverse clinical outcomes.
+
+4
+
+Incretin-based weight loss therapies have demonstrated efficacy in improving disease-specific symptoms, physical function, and exercise capacity among patients with obesity-related HFpEF.
+
+5,
+
+6
+
+However, their efficacy across the age spectrum in HFpEF is unknown.
+
+Additionally, there have been concerns that the use of weight loss therapies in older adults may worsen sarcopenia.
+
+8]
+
+We performed a pre-specified, age-stratified analysis of the pooled participant-level data from the randomized, double-blind, placebo-controlled STEP-HFpEF programme (STEP-HFpEF and STEP-HFpEF DM) to evaluate the efficacy of semaglutide in HFpEF across the age spectrum.
+
+Methods
+
+The design and primary results of the individual trials and the overall programme have been published previously.
+
+5,
+
+6
+
+Institutional review board or ethics committee approval was obtained at each study site, and all patients provided written informed consent.
+
+Study population
+
+The inclusion and exclusion criteria for both STEP-HFpEF trials have been reported previously.
+
+5,
+
+6
+
+Briefly, the trial enrolled participants with symptomatic HF (left ventricular ejection fraction ≥45%) and obesity (body mass index [BMI] ≥30 kg/m 2 ) with objective evidence of HFpEF based on elevated filling pressures or elevated natriuretic peptide levels and echocardiographic abnormalities, or HF hospitalization in the previous 12 months.
+
+Only patients with type 2 diabetes mellitus (T2DM) were included in the STEP-HFpEF DM trial, in which semaglutide or placebo was added to background therapy for T2DM.
+
+Eligible participants were randomized 1:1 to receive once-weekly semaglutide 2.4 mg or matching placebo in addition to standard care for 52 weeks.
+
+Outcomes
+
+The dual primary endpoints were: (1) change in Kansas City Cardiomyopathy Questionnaire clinical summary score (KCCQ-CSS) and percentage change in body weight from baseline to 52 weeks.
+
+The confirmatory secondary endpoints were changes in 6-min walk distance (6MWD) and C-reactive protein (CRP), and a hierarchical composite endpoint (comprised of all-cause death [from baseline to 57 weeks]).
+
+HF events (hospitalizations or urgent visits requiring intravenous therapy; an exploratory endpoint in both STEP-HFpEF trials) were adjudicated by a blinded clinical events committee as previously described.
+
+5,
+
+6
+
+. .
+
+Change in N-terminal pro-B-type natriuretic peptide (NT-proBNP) concentrations from baseline to week 52 was also evaluated as an exploratory endpoint.
+
+Serious adverse events (SAEs), SAEs leading to permanent treatment discontinuation, and cardiac and gastrointestinal SAEs were also evaluated as safety endpoints.
+
+Finally, atrial fibrillation events and bone/joint injuries were also assessed as safety endpoints of interest for this analysis.
+
+Statistical analysis
+
+The study participants were stratified according to age into four categories: (i) <55 years, (ii) 55-64 years, (iii) 65-74 years, and (iv) ≥75 years.
+
+Baseline characteristics were compared across age strata using the Wilcoxon test and the Chi-square test for continuous and categorical variables, respectively.
+
+The efficacy endpoints were examined according to the intention-to-treat principle.
+
+Analyses of continuous endpoints were performed using analysis of covariance models adjusted for the baseline value of the endpoint, treatment arm, trial, and BMI (<35 kg/m 2 or ≥35 kg/m 2 ) as fixed factors using 1000 imputations; analyses also included an interaction term between treatment arm and age category.
+
+Estimates were combined using Rubin's rule.
+
+For outcomes of change in KCCQ-CSS and 6MWD, missing observations at week 52 caused by cardiovascular death or previous HF events (if not observed) were single-imputed using the lowest observed value across both treatment arms and visits.
+
+Missing values caused by other reasons were imputed from retrieved participants in the same randomized treatment arm.
+
+For other endpoints, missing observations at week 52 were imputed irrespective of death or prior HF events using the same imputation method.
+
+Interaction p-values were derived from an F-test of equality between the treatment differences across the age subgroups.
+
+Analyses of the hierarchical composite endpoint (win ratio) were performed stratified by age, based on direct comparisons of each participant in semaglutide versus placebo arms, as reported previously.
+
+5,
+
+6
+
+A two-sided p-value of <0.05 was considered statistically significant and no adjustment for multiplicity was performed.
+
+Results are presented as estimated changes from baseline to 52 weeks for continuous endpoints and a win ratio for the hierarchical composite endpoint with 95% confidence intervals (CI) and two-sided p-values.
+
+NT-proBNP and CRP were log-transformed; hence, the treatment ratio with the corresponding 95% CI is reported.
+
+Statistical analyses were performed using SAS version 9.4 (SAS/STAT version 15.1).
+
+Results
+
+Baseline characteristics by Age
+
+The median age of participants was 69 years (interquartile range: 62-75).
+
+Participants in the older age subgroups (65-74 years and
+
+Efficacy of semaglutide versus placebo by Age
+
+The effect of semaglutide on the dual primary endpoint of KCCQ-CSS and body weight was consistent across age strata  without any significant heterogeneity in the treatment effect by age (Figure
+
+1
+
+, Table
+
+2
+
+).
+
+For body weight, a significant reduction ranging from -7.7% to -9.2% was observed across all age groups (p-interaction = 0.41).
+
+Similarly, semaglutide use resulted in 5.6-point to 8.4-point improvement of KCCQ-CSS across the age groups (p-interaction = 0.80).
+
+Among confirmatory secondary endpoints, semaglutide led to an increase in 6MWD (p-interaction = 0.96) and a favourable win ratio for the hierarchical composite endpoint (p-interaction = 0.85) in each age category without significant heterogeneity in treatment effect.
+
+Semaglutide was also associated with consistent reductions in CRP and NT-proBNP across different age groups (p-interaction: CRP = 0.20, NT-proBNP = 0.78).
+
+In terms of safety, the proportion of participants with SAEs was higher in the older age groups, with a higher frequency noted in the placebo group versus the semaglutide .
+
+3
+
+).
+
+Frequency of investigator-reported atrial fibrillation events and bone/joint injuries on follow-up was low, with no difference between the semaglutide and placebo arms across age strata (Table
+
+3
+
+).
+
+Discussion
+
+In this pre-specified, pooled, patient-level, secondary analysis of the STEP-HFpEF programme trials, we observed that older participants with obesity-related HFpEF had a higher burden of comorbidities, lower functional status, lower exercise capacity, and higher NT-proBNP levels.
+
+In contrast, younger patients had higher body weight and a greater burden of inflammation.
+
+The favourable effect of semaglutide was consistent across the age spectrum for the primary and key secondary outcomes with no significant treatment © 2025 The Author(s
+
+Atrial fibrillation/flutter 0 3) Eye disorders 0 (0) 0 (0) 0 (0) 1 (0.8) 0 (0) 1 (0.4) 0 (0) 1 (0.6)
+
+Immune system disorders 0 (0) 1 (1.6) 1 (0.7) 1 (0.8) 0 (0) 0 (0) 0 (0) 0 (0) Ear and labyrinth disorders 0 (0) 0 (0) 0 (0) 0 (0) 0 (0) 2 (0.9) 2 (1.5) 0 (0) Investigations 0 (0) 0 (0) 1 (0.7) 1 (0.8) 1 (0.4) 0 (0) 0 (0) 1 (0.6) Congenital, familial, and genetic disorders 0 (0) 0 (0) 0 (0) 1 (0.8) 0 (0) 5 (2.2) 0 (0) 0 (0) Psychiatric disorders 0 (0) 0 (0) 0 (0) 0 (0) 0 (0) 1 (0.4) 0 (0) 0 (0) Endocrine disorders 0 (0) 0 (0) 0 (0) 0 (0) 0 (0) 1 (0.4) 0 (0) 0 (0) Skin and subcutaneous disorders 0 (0) 0 (0) 0 (0) 0 (0) 0 (0) 2 (0.9) 0 (0) 1 (0.6) Surgical and medical procedures 0 (0) 0 (0) 0 (0) 0 (0) 0 (0)
+
+Data are presented as n (%).
+
+Adverse events are from the in-trial period using the safety analysis set.
+
+heterogeneity (Figure
+
+2
+
+).
+
+Moreover, the lower rates of SAEs with semaglutide versus placebo was consistent across age categories.
+
+HFpEF has emerged as a true geriatric syndrome with the highest prevalence among older adults who have sarcopenic obesity and a high burden of comorbidities, sarcopenia, frailty, and physical function impairment.
+
+4
+
+As a result, there have been concerns about worsening malnutrition in these patients with the use of weight loss agents, like semaglutide, which may potentially worsen frailty . . . . . . . . . . . . . . . . . . . . . . . .
+
+and sarcopenia.
+
+7,
+
+10
+
+Our findings help to alleviate these concerns by demonstrating that adults with obesity-related HFpEF derive similar treatment benefits from semaglutide regardless of age.
+
+We observed that semaglutide improved disease-specific symptoms, physical function, and exercise capacity, even amongst the oldest participants.
+
+These findings support the use of semaglutide as an effective therapy for obesity-related HFpEF, even amongst older patients for whom there may be greater therapeutic inertia due  to concerns of side effects, higher frailty burden, and lower BMI.
+
+It is noteworthy that we do not have objective measures of lean body mass and frailty available in the study, limiting our ability to assess the effects of semaglutide on these meaningful parameters.
+
+This is particularly relevant considering the high burden of frailty in patients with HF, particularly HFpEF.
+
+11,
+
+12
+
+Furthermore, prior studies have demonstrated substantial loss of lean mass with the use of glucagon-like peptide-1 receptor agonists (GLP-1RAs).
+
+8,
+
+9
+
+uture studies with objective assessment of body composition and frailty burden are needed to address these knowledge gaps.
+
+While a higher frequency of adverse events, including atrial fibrillation, was noted in older participants, the use of semaglutide was not associated with a meaningful increase in risk of adverse events in any age group, highlighting its safety and tolerability across the age spectrum.
+
+Specifically, we did not see increased bone fractures/joint injuries with semaglutide use in older participants, which is reassuring considering the prior reports of loss of bone mineral density with use of this therapy.
+
+13
+
+everal limitations to our study are noteworthy.
+
+First, owing to the trial-specific inclusion/exclusion criteria, the study population may not be generalizable to the broader population of HFpEF patients, which includes a larger proportion of older patients with a high burden of frailty.
+
+11
+
+Second, the study is not powered to assess the efficacy of semaglutide on clinical outcomes, and future studies with longer-term follow-up are needed to establish the clinical efficacy of GLP-1RAs in HFpEF, particularly among older patients.
+
+In conclusion, semaglutide is effective in treating obesity-related HFpEF across the age spectrum.
+
+The safety profile of semaglutide was consistent across age groups.
+
+Future studies are required to characterize its impact on clinical events, long-term outcomes, and safety.
+
+18790844, 0, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/ejhf.70049,
+
+Wiley Online Library on [26/11/2025].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

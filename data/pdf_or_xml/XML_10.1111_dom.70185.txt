@@ -1,0 +1,127 @@
+| BACKGROUND
+
+The rise of obesity in type 1 diabetes (T1D) and ongoing dysglycemia has led to an increase in the adjunctive therapy use of glucagon-like-peptide-1 receptor agonists (GLP1-RAs), in particular longer-acting agents such as semaglutide.
+
+1,
+
+2
+
+Though there is no label for use for glycemic control in T1D, they may be used within their indication to treat obesity.
+
+Only very recently has there been published data on the effects of semaglutide in T1D, which are improved glycemic control, weight loss, and lower insulin requirements during automated insulin delivery (AID).
+
+3,
+
+4
+
+Though withdrawal and weight regain data exist for semaglutide in obesity,
+
+5
+
+there is no data concerning semaglutide withdrawal in T1D.
+
+| METHODS
+
+Here we present a post-hoc analysis of our double-blinded, randomized crossover trial assessing semaglutide (≤1 mg) versus placebo in adults with T1D using pump therapy, to compare their effects during AID use.
+
+3
+
+Participants were randomized to start with semaglutide or placebo for Intervention 1, followed by the subsequent drug in a double-blind fashion.
+
+Study drug was used up to 1 mg for 11 weeks on their routine pump therapy, as per the product monograph: 0.25 mg subcutaneous weekly for 4 weeks, then 0.5 mg for 4 weeks, then 1 mg onward.
+
+Dose was de-escalated based on the side effect profile.
+
+This was followed by 4 weeks using research-based AID.
+
+There was a 2-week wash-out period with return to their routine therapy, where mid-way continuous glucose monitoring (CGM) data alone were assessed and pump settings adjusted based on safety as opposed to treatment-to-target.
+
+This was followed by Intervention 2, where the second drug was used with the same study timeline.
+
+The objective of this post-hoc analysis was to assess changes to insulin requirements, carbohydrate intake, CGM data, and parameter changes around scheduled follow-ups during observation after semaglutide use, where participants returned to their routine pump use and CGM.
+
+Given the cross-over design, this refers to half the participants.
+
+Remote follow-ups were scheduled at specific timepoints, as per protocol.
+
+3
+
+The days of withdrawal refer to when the subsequent dose of semaglutide should have been administered.
+
+Therefore, Day 7 of semaglutide withdrawal refers to 14 days from the last semaglutide dose, given semaglutide would be therapeutic for another 7 days.
+
+The last 7 days of data prior to each timepoint were used, given changes related to the titration schedule.
+
+Comparisons were made to values obtained from the Enrolment Visit, with the exception of CGM metrics.
+
+As most values did not demonstrate a normal distribution, comparisons were predominantly made using the Wilcoxin signed-rank test in SPSS (v.29.0.1.1).
+
+Any normally distributed comparisons were performed via t-test.
+
+| RESULTS
+
+Of the 28 participants enrolled in the study, 14 participants were randomized to receive semaglutide first, then placebo second.
+
+There   (thus a larger bolus dose).
+
+In assessments of those using Control-IQ or non-AID systems, decreasing basal rates and decreasing correction factors or CFs (thus increasing the dose) were also common.
+
+Numerically more dose increases occurred earlier in the withdrawal, whereas more dose decreases or mixed changes occurred later.
+
+This post-hoc analysis has limitations.
+
+First, it is limited by statistical power due to the small sample size; this is noted by the lack of statistical significance in changes to basal and carbohydrate intake with semaglutide that were seen in the original study.
+
+3
+
+Ideally, the effects of withdrawal should be assessed in a larger trial.
+
+Withdrawal effects may also be more heterogeneous in comparison to therapeutic effects.
+
+Second, the various pump types at baseline also reduced consistency in the data, and limit extrapolation of dose adjustments due to differing algorithms.
+
+Third, due to protocol design, some data from baseline or specific time points are missing, which would be clinically relevant.
+
+For example, baseline CGM metrics are not available as participants did not require CGM use prior to enrolment.
+
+Fourth, our analysis does not explain why the insulin or glycemic changes occur.
+
+Increased food consumption may contribute to rapid changes in insulin without semaglutide, but other prandial factors affecting postprandial glycemia (such as withdrawn effects of glucagon suppression or gastric emptying) cannot be ruled out.
+
+2
+
+| CONCLUSION
+
+In conclusion, semaglutide withdrawal results in a rise in insulin requirements, predominantly from an increase in bolus insulin, despite the significant reduction in insulin needs with semaglutide use compared to baseline.
+
+This is accompanied by a potential degradation of glucose control by 1 week without semaglutide use that requires intensification of insulin doses despite AID use.
+
+However, these changes and the need for adjustments may depend on pump or AID type.
+
+There is a temporary rise in bolus insulin needs that subsides over time.
+
+Insulin requirements normalize by 13 weeks of withdrawal, by which time there is weight regain.
+
+Those with T1D using semaglutide should be made aware of how withdrawal may affect their diabetes care.
+
+It is recommended that people with T1D have close follow-up with their diabetes team soon after semaglutide withdrawal and in follow-up weeks later to adjust insulin parameters to compensate for evolving insulin needs, as changes may be more variable than expected.
+
+AUTHOR CONTRIBUTIONS
+
+Melissa
+
+PASQUA ET AL. 14631326, 0, Downloaded from https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.70185,
+
+Wiley Online Library on [09/10/2025].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+14631326, 0, Downloaded from https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.70185,
+
+Wiley Online Library on [09/10/2025].
+
+See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions)
+
+on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -33,7 +33,7 @@ class ResearcherFactory:
 
     @classmethod
     def register(cls, name: str, researcher_cls: type):
-        """Registra uma nova classe pesquisadora. Ponto de extensão (OCP)."""
+        """Registra uma nova classe pesquisadora. Ponto de extensão."""
         if not issubclass(researcher_cls, BaseResearcher):
             raise TypeError(f"{researcher_cls} deve herdar de BaseResearcher")
         cls._researchers[name] = researcher_cls
@@ -136,12 +136,8 @@ class OpenAlexResearcher(BaseResearcher):
         primary = article.get("primary_location") or {}
         source = primary.get("source") or {}
         journal = source.get("display_name", "N/A")
-        # Se houver XML do artigo, atribui a URL do XML; caso contrário, tenta extrair a URL do PDF
-        if article.get("content_urls").get("grobid_xml"):
-            url = article.get("content_urls").get("grobid_xml")
-        else:
-            url = self._extract_url(article)
-
+        url_xml = article.get("content_urls").get("grobid_xml")
+        link_pdf = self._extract_url(article)
         return {
             "title": article.get("title", "N/A"),
             "authors": self._extract_authors(article),
@@ -149,7 +145,8 @@ class OpenAlexResearcher(BaseResearcher):
             "pub_date": article.get("publication_date", "N/A"),
             "journal": journal,
             "abstract": article.get("abstract", "N/A"),
-            "url": url,
+            "url_xml": url_xml,
+            "link_pdf": link_pdf,
             "source": "openalex",
             "doi": article.get("doi", "N/A"),
         }
@@ -183,12 +180,27 @@ class OpenAlexResearcher(BaseResearcher):
 
     @staticmethod
     def _extract_authors(article: dict) -> str:
-        authors = article.get("authors", [])
-        if not authors:
+        authorships = article.get("authorships", [])
+        if not authorships:
             return "N/A"
-        return ", ".join(
-            a.get("name", "N/A") for a in authors if isinstance(a, dict)
-        )
+        
+        nomes_autores = []
+        for authorship in authorships:
+            if isinstance(authorship, dict):
+                author_data = authorship.get("author", {})
+                nome = author_data.get("display_name")
+                if nome:
+                    nomes_autores.append(nome)
+                    
+        if not nomes_autores:
+            return "N/A"
+            
+        # Se houver mais de 3 autores, resume para "Primeiro Autor, et al."
+        if len(nomes_autores) > 3:
+            return f"{nomes_autores[0]}, et al."
+            
+        # Caso contrário, lista todos separados por vírgula
+        return ", ".join(nomes_autores)
 
 # ── Adapter Europe PMC ─────────────────────────────────────────
 class EuropePMCResearcher(BaseResearcher):
@@ -209,7 +221,8 @@ class EuropePMCResearcher(BaseResearcher):
         
         doi = article.get("doi", "N/A")
         pmcid = article.get("pmcid", "N/A")
-        url_final = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
+        url_xml = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
+        link_pdf = self._extract_link_pdf(article)
         # 2. Limpeza de Abstract (O Europe PMC às vezes manda tags HTML)
         abstract_sujo = article.get("abstractText", "N/A")
         abstract_limpo = re.sub(r'<[^>]+>', '', abstract_sujo) if abstract_sujo != "N/A" else "N/A"
@@ -230,12 +243,22 @@ class EuropePMCResearcher(BaseResearcher):
             "pub_date": article.get("firstPublicationDate", str(article.get("pubYear", "N/A"))),
             "journal": journal_name,
             "abstract": abstract_limpo,
-            "url": url_final, 
+            "url_xml": url_xml, 
+            "link_pdf": link_pdf,   
             "source": "europepmc",
             "doi": doi,
             "pmcid": pmcid,
 
         }
+
+    @staticmethod
+    def _extract_link_pdf(article: dict) -> str:
+        """Extrai o link do PDF do artigo, se disponível."""
+        full_text_links = article.get("fullTextUrlList", {}).get("fullTextUrl", [])
+        for link in full_text_links:
+            if link.get("documentStyle") == "pdf":
+                return link.get("url", "N/A")
+        return "N/A"
     
 # Registro das implementações conhecidas (ponto de extensão: basta adicionar mais linhas)
 ResearcherFactory.register("doaj", DOAJResearcher)

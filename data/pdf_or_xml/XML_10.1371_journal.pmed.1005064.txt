@@ -1,0 +1,910 @@
+Introduction
+Semaglutide is a potent glucose-lowering agent that functions as a glucagon-like peptide-1 receptor agonist (GLP-1 RAs). Although initially developed for the management of type 2 diabetes [
+1
+], subsequent studies have demonstrated that the therapeutic benefits of GLP-1 RAs extend beyond glycemic control [
+2
+,
+3
+], with higher doses associated with clinically meaningful efficacy in the treatment of obesity. Its use is supported by robust evidence showing substantial reductions in cardiovascular risk [
+4
+–
+9
+], and semaglutide is now recommended in many international guidelines [
+10
+–
+13
+]. As its indications expand and cumulative exposure grows [
+14
+], careful evaluation of rare but potentially serious adverse events becomes increasingly important [
+2
+].
+Recently, several registry-based cohort studies [
+15
+–
+28
+], pharmacovigilance reports [
+29
+–
+33
+], and case series [
+34
+–
+40
+] have reported an association between semaglutide therapy and nonarteritic anterior ischemic optic neuropathy (NAION)—a rare condition with an incidence of approximately 3.89–10.19 cases per 100,000 patient-years in the general population [
+41
+], characterized by sudden, painless unilateral vision loss due to acute ischemia of the anterior portion of the optic nerve [
+42
+]. Patients with type 2 diabetes treated with semaglutide were found to be at an elevated risk for developing NAION, with adjusted hazard ratios (HRs) ranging from ~1.26 to 6.84, and increased incidence, particularly in the first 12 months after treatment initiation [
+15
+–
+26
+].
+The causal link between semaglutide treatment and NAION remains uncertain. Many established NAION risk factors—older age, hypertension, hyperlipidemia, diabetes mellitus, coronary heart disease, obstructive sleep apnea, and smoking—mirror indications for semaglutide use, raising concern about confounding by indication and disease severity [
+43
+–
+51
+]. Furthermore, meta-analyses of randomized controlled trials (RCTs) of GLP-1 RAs have not demonstrated a statistically significant increase in NAION [
+52
+,
+53
+]. However, event counts are extremely small (due to low absolute risk of NAION), and trial populations may under-represent some of the highest-risk individuals routinely treated in practice.
+Amid this uncertainty, regulators have recently moved from treating NAION as a signal under evaluation to a labelled, very rare adverse reaction of semaglutide [
+54
+–
+60
+]. The European Medicines Agency’s (EMA) Pharmacovigilance Risk Assessment Committee concluded that semaglutide approximately doubles the risk of NAION, corresponding to about 1 excess case per 10,000 person-years of exposure, and recommended discontinuing treatment if NAION is diagnosed. The World Health Organization (WHO) has issued a coordinated global safety communication, advising urgent ophthalmic assessment and discontinuation of semaglutide if patients experience sudden vision loss.
+Considering this evolving and sometimes conflicting evidence, we conducted a systematic review and meta-analysis of longitudinal observational studies to quantify the association between semaglutide use and NAION in patients with type 2 diabetes. We provide a comprehensive evaluation of all eligible studies (
+S1
+–
+S3 Tables
+) and perform a synthesis of evidence, taking into consideration both the choice of comparators (any other treatment; specifically excluding other GLP-1 RAs; specifically, sodium-glucose cotransporter 2 inhibitors [SGLT2i]) and overlap in populations across studies (
+S5 Table
+). We have also included a comprehensive overview of other available systematic reviews and meta-analyses on the topic as an umbrella review (
+S6
+–
+S9 Tables
+).
+Methods
+Primary systematic review and meta-analysis
+The primary objective of this systematic review and meta-analysis was to determine whether semaglutide therapy is associated with an increased risk of NAION in patients with type 2 diabetes compared with other antidiabetic treatment regimens, based on data from longitudinal observational real-world studies that report time-to-event outcomes. To evaluate this impact, we conducted a systematic review in accordance with the Methodological Expectations of Cochrane Intervention Reviews (MECIR) standards [
+61
+], and reported the results in accordance with the PRISMA 2020 guidelines [
+62
+]. The review was registered in the International Prospective Register of Systematic Reviews (PROSPERO) no. CRD420251025896 with further amendments.
+A comprehensive literature search was conducted in PubMed, Scopus, and Web of Science databases for studies published between January 2023 and April 2025, with a repeat search after the first round of manuscript review, including studies published through November 2025. The search strategy combined Medical Subject Headings and keywords related to semaglutide, GLP-1 receptor agonists, and NAION. The search terms are reported in the PROSPERO protocol (
+S1 PROSPERO
+Protocol). Additional relevant articles were identified through manual screening of reference lists and citation tracking of key publications. Only studies published in English were included; however, the sensitivity search identified no other relevant manuscripts published in other languages [
+63
+–
+65
+].
+In this systematic review and meta-analysis, we focused exclusively on longitudinal observational studies that evaluated the risk of NAION associated with semaglutide use in patients aged 12 years or older with type 2 diabetes, including prospective, retrospective, and registry-based studies.
+Exclusion criteria were RCTs, other study designs, nonpeer-reviewed publications, and studies without clear documentation of semaglutide exposure or other lack of NAION-specific outcome. The exclusion of RCTs was to focus specifically on the early reports of the NAION-semaglutide link, and to describe and quantify the potential bias. For registry-based studies, to avoid including studies with overlapping populations, we retained the largest, most comprehensive cohort to avoid double-counting (
+S5 Table
+) and substituted it with equivalent population studies as a sensitivity analysis.
+Due to the complexity and incomplete reporting of multidrug regimens used in the treatment of type 2 diabetes, it was difficult to define specific comparator groups. As such, comparator groups were defined as hierarchical treatment groupings: (A) treatment other than semaglutide (could include nonsemaglutide GLP-1 RAs); (B) other than GLP-1 RAs; and (C) specifically SGLT2i treatment. The primary outcome was the hazard ratio for NAION. The outcome definition was primarily based on International Classification of Diseases (ICD-10) diagnostic codes, with some studies verifying NAION against source medical documentation [
+15
+]. Studies identified semaglutide treatment using national prescription registries, though Cai and colleagues [
+19
+] and Hathaway and colleagues [
+15
+] did not provide detailed information on the definitions of semaglutide use. To minimize dependence, we included at most one effect size per study within each comparator stratum. Any residual dependence was acknowledged as a limitation. For details, see
+S2 Table
+. Duplicates were removed. Two reviewers (JC, MW) independently screened titles and abstracts—studies that did not meet the inclusion criteria were excluded at this stage. Full-text articles were retrieved and assessed by the same reviewers. Disagreements were resolved by discussion with the arbiter (JB). Reasons for exclusion of full-text articles were documented in the
+S3
+–
+S5 Tables
+. Data were extracted using a standardized form by two independent reviewers (JC, MW). Extracted information included study characteristics (author, year, design, setting, and sample size), participant demographics (age, sex, and diagnosis), intervention and comparator details, measures for developing NAION (adjusted HR with 95% confidence interval [95%CI] for semaglutide use against comparator, incidence for treatment groups if available—for details on confounding variables and additional adjustment methods see
+S2 Table
+), and follow-up duration. In cases with multiple NAION episodes, only the time to the first event was included in subsequent analyses. No missing data handling or data-conversion methods were applied. Risk of bias was assessed using the Newcastle-Ottawa Scale (NOS) [
+66
+] and Risk of Bias in Non-Randomized Studies of Interventions (ROBINS-I, version 2) [
+67
+]. Assessments were performed independently by two reviewers (JC, MW), with disagreements resolved by a third reviewer (JB).
+Results were synthesized using Cochrane’s Review Manager (RevMan, v9.5.1, Cochrane Collaboration) software and using R (v.4.5.1) with metafor package (v.4.8). Code for reproducibility is available in Zenodo (
+https://doi.org/10.5281/zenodo.17885011
+).
+Primary analysis was conducted using inverse-variance fixed-effects (Wald CI), with sensitivity analyses using the Hartung–Knapp random-effects method [
+68
+]. Heterogeneity was assessed with Cochran’s Q test and reported as I² with 95% CI and
+p
+-value [
+69
+,
+70
+]. Sensitivity analyses also included alternative synthesis scenarios using unadjusted HR, other NAION definition criteria, and consideration of replacement studies (defined as samples from the overlapping source population). Small study effects and reporting bias were assessed using leave-one-out sensitivity testing [
+71
+]. The certainty of the evidence was evaluated using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) [
+72
+] as implemented in GRADEpro GDT by two reviewers (JC, MW), with disagreements resolved through consensus.
+Umbrella review
+To complement the primary meta-analysis, we conducted an umbrella review of systematic reviews, structured narrative reviews, meta-analyses, expert consensus statements, and regulatory safety communications on the link between semaglutide or other GLP-1 RAs and NAION. We followed the JBI Manual for Evidence Synthesis [
+73
+] and Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA 2020) [
+62
+]. A literature search was conducted in parallel with the primary meta-analysis, using the same databases (PubMed, Scopus, and Web of Science) and time frame (January 2023–November 2025). Additional sources (WHO, EMA, and Food and Drug Administration [FDA]) were identified through targeted grey literature searches and citation tracking. Two reviewers (JC, JB) independently screened and retrieved full texts. Eligible publications were required to (i) use systematic methods for study identification, selection, or appraisal; and (ii) examine ocular safety outcomes relevant to NAION in the context of semaglutide, GLP-1 RAs, or related agents. Commentaries and nonmethodological narrative summaries were excluded unless issued by regulatory agencies or professional societies.
+Data were extracted using a structured form including review type, objective, population, intervention, comparators, included study designs, synthesis methods, and principal findings. Methodological quality of each review was appraised using A Measurement Tool to Assess Systematic Reviews (AMSTAR 2 [
+74
+]) by two reviewers (JC, JB), with discrepancies resolved by consensus.
+Because of heterogeneity in scope, analytical approaches, and outcome definitions, no quantitative pooling across reviews was performed. Findings were synthesized narratively and grouped by evidence type (
+S6
+–
+S9 Tables
+). The umbrella review results were used to contextualize the primary meta-analytic estimates, assess consistency of effect direction across evidence tiers, and evaluate the extent of concordance with regulatory assessments.
+Results
+Study selection
+The study selection process is summarized in
+Fig 1
+. Our search strategy identified 218 records across 3 databases. After removing duplicates, 95 records were screened based on titles and abstracts, with a brief review of the full text, resulting in the exclusion of 57 records. The remaining 38 full-text reports (20 for meta-analysis, 18 for umbrella review) were assessed in depth for eligibility.
+Fig 1
+PRISMA flow diagram.
+Meta-analysis
+of
+observational studies
+For meta-analysis, we selected only studies that reported time-to-event measures. As such, 15 studies were excluded, based on inappropriate event reporting (10), inclusion criteria (7), improper intervention (1), composite outcome (1), or overlapping populations (5)—for details see
+S3
+,
+S4 Tables
+. The remaining 5 studies were included in the meta-analysis, whereas the 7 studies excluded from the primary analysis were additionally used in the sensitivity analyses (
+S3 Table
+). Key characteristics of included studies are summarized in
+S1 Table
+.
+The majority of included studies were registry-based and enrolled patients aged >18 years. Two studies additionally included younger patients (≥12 years old,
+Table 1
+) [
+15
+,
+16
+], and one considered in the sensitivity analysis included only older adults (>65 years old) [
+21
+]. Only two studies applied extra criteria for NAION classification beyond ICD-10 codes (H47.0 and H47.0c). Most studies provided a 5-year follow-up [
+16
+–
+18
+], while the other 2 or 3 years [
+15
+,
+19
+]. Simonsen and colleagues [
+18
+] reported data from two separate registries in Denmark and Norway; therefore, the cohorts were included as separate entries, with particular attention to avoid overlap with the cohort described by Grauslund and colleagues [
+17
+].
+Table 1
+Characteristics of selected studies.
+Study
+Design
+Population
+Intervention
+Comparator
+Outcome
+Follow-up
+NAION incidence (intervention group)
+Cai, 2025 [
+19
+]
+Registry
+>18-year-old, type 2 diabetes
+Semaglutide (
+N
+= 43,620)
+A) Dulaglutide (
+N
+= 14,923)
+B) Glipizide (
+N
+= 44,092)
+C) Sitagliptin (
+N
+= 19,581)
+D) Empagliflozin (
+N
+= 43,302)
+NAION (ICD10 codes twice in 90-days)
+~2 years
+14.5 per 100,000 py
+Hsu, 2025 [
+16
+]
+Registry
+≥12-year-old, type 2 diabetes
+Semaglutide (
+N
+= 174,584)
+non-GLP-1 RAs (
+N
+= 174,584)
+NAION (ICD10)
+~5 years
+0.026%
+Simonsen, 2025 [
+18
+]
+Registry
+>18-year-old, type 2 diabetes
+Semaglutide (
+N
+= 44,517, 16,860)
+SGLT2i (
+N
+= 84,814, 34,153)
+NAION (ICD10: H47.0, H47.0c)
+~5 years
+Denmark: 21.9 per 100,000 py
+Norway: 29.0 per 100,000 py
+Grauslund, 2024 [
+17
+]
+Registry
+>18-year-old, type 2 diabetes
+Semaglutide (
+N
+= 106,454)
+Any other treatment (
+N
+= 317,698)
+NAION (ICD10: H47.0c)
+~5 years
+22.8 per 100,000 py
+Hathaway, 2024 [
+15
+]
+Case-control
+≥12-year-old, type 2 diabetes, admitted to neuro-ophthalmology clinic
+Semaglutide (
+N
+= 169)
+non-GLP-1 RAs (
+N
+= 234)
+NAION (ICD10: H47.01 + manual reviews in source documents)
+~3 years
+8.9%
+NAION, nonarteritic anterior ischemic optic neuropathy; SGLT2i, sodium-glucose co-transporter 2 inhibitors; non-GLP-1 RAs, nonglucagon-like peptide-1 receptor agonists; py, person-years.
+Altogether, the meta-analysis was performed in three settings: A, semaglutide versus any other antidiabetic treatment (386,207 versus 626,406 patients); B, semaglutide versus non-GLP-1 RAs (279,753 versus 357,458 patients); and C, semaglutide versus SGLT2i (104,997 versus 162,269 patients). A more precise definition of the comparator groups was unavailable, and patients in those groups might have been treated with a combination of diabetes treatments (except for semaglutide for all and any other GLP-1 receptor agonist in setting B). Reported incidence rates for NAION in semaglutide groups spanned from 8.7 to 22.8 per 100,000 patient-years.
+We observed a consistent significant increased hazard for NAION associated with semaglutide treatment, with HR ranging from 2.17 (95% CI [1.73, 2.74];
+p
+< 0.001) for any other antidiabetic treatment, to 1.96 (95% CI [1.28, 2.99];
+p
+= 0.002) for SGLT2i treatment (
+Fig 2
+), translating to the absolute risk of NAION of 0.014% (95% CI [0.005%, 0.023%];
+p
+= 0.002) or 1 additional NAION case per 7,000 patients treated for 1 year.
+Fig 2
+A forest plot of the included studies comparing semaglutide with other treatment regimens in patients with type 2 diabetes, along with a detailed assessment for risk of bias (Newcastle-Ottawa and ROBINS-I v.2 score) in each study, and certainty of evidence for each comparison.
+Details for certainty of evidence assessment:
+(a)
+– the study with the reported larger effect was chronologically first (publication bias);
+(b)
+– studies report either disagreement in direction or statistical significance;
+(c)
+– despite a large patient group, at least one study provides a wide confidence intervals;
+(d)
+– despite a large patient group, each study individually provided wide confidence intervals.
+Despite differences in study designs and definitions, statistical heterogeneity appeared to be low, with Hartung–Knapp random-effects I² of 0% (95% CI: [0%, 92%];
+p
+= 0.538). However, because only five studies were included and we observed considerable uncertainty in the heterogeneity estimate, the reported low value should not be interpreted as evidence of homogeneity. The significance and direction persisted across sensitivity scenarios, with HR ranging from 1.26 to 4.95. All five studies scored 6–7 out of 9 on the NOS (
+Fig 2
+) and were rated at moderate to serious risk of bias on the ROBINS-I v.2 scale.
+Funnel plots demonstrated approximate symmetry. Leave-one-out refitting indicated that the results were robust to sequentially excluding each study. Overall, these findings suggest an absence of measurable publication bias or small-study effects.
+The studies covered in this synthesis were observational, at serious risk of bias, and did not fully resolve issues related to patient selection, exposure classification, and residual confounding. Although the direction of association was consistent and statistical heterogeneity was low, serious concerns about indirectness arose because NAION diagnoses were based on administrative coding without ophthalmologic confirmation, and key risk modifiers (optic disc anatomy, rate of glycemic reduction) were not accounted for.
+Comparator groups were also limited, and a lack of randomization might have increased the risk of bias. Imprecision was judged to be very serious, given wide confidence intervals and a small absolute risk increase, which renders effect estimates unstable. Following the GRADE criteria, the limitations result in a low-to-very-low certainty rating, indicating that current evidence is insufficient to establish a causal relationship and that future research may substantially affect our confidence in the effect estimate (
+Fig 2
+).
+Umbrella review of systematic reviews and meta-analyses
+In parallel with the primary meta-analysis, we conducted an umbrella review of higher-level evidence on the association between semaglutide and NAION. We identified 18 eligible publications, including 2 meta-analyses of RCTs [
+52
+,
+53
+], 4 meta-analyses of observational studies [
+75
+–
+78
+], 9 systematic or structured narrative reviews [
+43
+–
+46
+,
+48
+–
+51
+], and 2 statements [
+54
+,
+55
+]. We also included 4 regulatory and safety communications from the EMA and WHO [
+56
+–
+60
+]. Detailed characteristics and individual conclusions are summarized in
+S6
+–
+S9 Tables
+.
+The 2 RCT meta-analyses consistently reported a low number of NAION events, with odds ratios of 1.53 (95% CI [0.53, 4.44];
+p
+= 0.43) for GLP-1 RAs [
+53
+] and 3.92 (95% CI [1.02, 15.03];
+p
+= 0.045) for semaglutide [
+52
+]. Both reviews emphasized that NAION is a rare event and that RCT data remain underpowered to exclude a moderate increase in relative risk. Observational meta-analyses focused mostly converged on a modestly increased relative risk of NAION. Pooled adjusted HRs generally range from about 1.35 (95% CI [1.20, 1.52];
+p
+< 0.001) to 2.62 (95% CI [1.81, 3.80];
+p
+< 0.001) compared with non-GLP-1 regimens [
+75
+,
+76
+,
+78
+], with one demonstrating a nonsignificant odds ratio of 1.40 (95% CI [0.97, 2.04];
+p
+= 0.07) [
+77
+]. All meta-analyses cited residual confounding (by disease severity and vascular risk), heterogeneity in comparator choice (SGLT2i versus any non-GLP-1 therapy), and reliance on administrative coding of NAION. The AMSTAR-2 assessment yielded a confidence score of low to critically low, primarily due to the absence of a complete list of excluded items, the lack of a publication bias assessment, and the omission of key methodological details.
+Systematic reviews discussed a repeated but heterogeneous observation signal for increased NAION risk with semaglutide, concentrated on older adults with type 2 diabetes and high vascular burden, but with very low absolute incidence and substantial uncertainty about causality. Several reviews highlighted strong disproportionality signals in FAERS and VigiBase, while emphasizing that spontaneous reporting cannot provide incidence estimates or adjust for confounding [
+43
+,
+47
+–
+50
+]. Moreover, systematic reviews highlight recurring risk factors that are potential confounders for NAION diagnosis, i.e., old age, long-standing diabetes, vascular comorbidities [
+44
+,
+45
+] (hypertension, hyperlipidemia, coronary artery disease, stroke history, obstructive sleep apnea, and smoking), and concurrent use of PDE-5 inhibitors [
+45
+]. Again, the AMSTAR-2 assessment yielded a critically low confidence score, largely due to a general lack of registered protocols, excluded-study lists, study-level bias assessments, and key method details.
+The consensus statements and EMA/WHO communications were concordant in their overall interpretation [
+54
+–
+60
+]. The consensus groups did not consider the current evidence sufficient to prove a class-wide causal relationship. All statements agreed to the recommendations for heightened vigilance, particularly for patients at greater risk (e.g., prior NAION, significant optic nerve disease). Although WHO advisory committee had initially judged the evidence as inconclusive, after the EMA took more decisive action, both regulatory authorities concluded that NAION should be classified as a “very rare” (up to 1 in 10,000 users per year) side effect of semaglutide and recommended discontinuation of the drug if NAION is confirmed. Regulatory agencies and expert societies explicitly highlighted that the benefits of GLP-1 RAs outweigh potential ocular risks and should not limit access to treatment.
+Taken together, the available literature provides coherent guidance, interpreting the available data as signaling a possible, but still low certainty, increase in NAION risk with semaglutide, while framing this against the drug’s substantial cardiometabolic benefits.
+Discussion
+Our meta-analysis of longitudinal observational studies suggests that semaglutide use in patients with type 2 diabetes is associated with an approximately 2-fold increase in the hazard of NAION. Across comparator strata, pooled HRs ranged from 1.96 to 2.17, with broadly consistent direction and magnitude across sensitivity analyses (HRs ranging from 1.26 to 4.95) and other published meta-analyses (HRs range from 1.35 to 2.62). Our more focused approach, which restricted the intervention to semaglutide, used longitudinal designs with time-to-event analysis, and carefully handled comparators and overlapping populations, may partly explain the higher pooled HR. Importantly, systematic reviews and meta-analyses that summarize these and additional cohorts, including studies not eligible for our primary meta‑analysis [
+20
+–
+33
+,
+79
+], converge on a similar picture as evidenced by our umbrella review: a repeated, biologically plausible observational signal, but with low certainty due to residual confounding, outcome misclassification, and design limitations.
+This increased hazard translates into an absolute risk difference of about 0.014% per year (95% CI [0.005%, 0.023%];
+p
+= 0.002), equivalent to ~1 additional NAION case per 7,000 patients treated for 1 year—similar in magnitude to the regulatory classification of 1 extra case per 10,000 person-years of exposure. On an individual level, this represents a very small risk; nevertheless, NAION is often irreversible and can be devastating in specific risk groups (patients with monocular vision or prior NAION in the fellow eye), in which even a small excess risk matters for clinical decision-making [
+34
+–
+36
+,
+38
+–
+40
+].
+However, the burden of NAION associated with semaglutide exposure should also be considered in the broader context. Recent studies estimate that ~6.2–22.7 million US adults meet the inclusion criteria for semaglutide treatment [
+80
+], with a reported real-world prescription rate of less than 15% [
+80
+]. Under these assumptions, the absolute risk difference is less than 500 excess diagnostic codes per year for NAION cases. Given the potential for overdiagnosis of ~40%–50% as reported by Cai and colleagues and others [
+19
+,
+81
+], the true NAION burden could be even lower. At the same time, the cardiometabolic benefits of semaglutide for those high-risk individuals cannot be overstated, with nearly one and a half million major adverse cardiovascular events and more than 1 million deaths which could be prevented over 10 years [
+82
+,
+83
+]. This illustrates that in patients with a substantial baseline cardiovascular risk, the expected cardiometabolic gains from semaglutide outweigh the small absolute increase in NAION risk by at least 2 orders of magnitude. Understanding both the relative and absolute dimensions, while considering both potential risks and benefits, is essential for informed clinical decision-making and clear communication with patients. An overall risk assessment should consider individual patient risk factors and the potential therapeutic benefits of semaglutide.
+One of the key lines of evidence missing from our meta-analysis was post-marketing reports, which have consistently shown a marked disproportionality signal for semaglutide and NAION [
+29
+–
+33
+,
+79
+]. Both WHO VigiBase and FDA FAERS analyses show similar characteristics, with most cases occurring early after treatment initiation in older males using subcutaneous formulations. However, the reported odds ratios ranged from 11.12 (95% CI [8.15, 15.16];
+p
+< 0.001) to 68.58 (95% CI [16.75, 280.67];
+p
+< 0.001) [
+29
+–
+33
+,
+79
+] are unlikely to reflect the true magnitude due to the nature of spontaneous reporting. Both VigiBase and FAERS systems lack denominators and cannot provide incidence rates; they are also heavily influenced by confounding by indication, channeling bias, and differential reporting behavior once a signal attracts sufficient attention. Indeed, pharmacovigilance time-trend analyses demonstrated an increase in NAION reports during 2023–2025 [
+29
+,
+31
+,
+33
+,
+79
+]. At the same time, regulatory focus on early diabetic retinopathy worsening with GLP-1 RAs and guideline recommendations [
+84
+] for closer ophthalmic surveillance in high-risk patients or after treatment intensification might have also increased the numbers for eye screening in semaglutide recipients more than in other comparator groups, particularly in the first treatment year, which is also the median follow-up in many of the included cohorts.
+This combination of enhanced surveillance, drug-specific diagnostic suspicion, and nonspecific codes could inflate NAION incidence estimates in semaglutide-treated patients. Notably, not all real-world data sets show an excess: in a large Polish private care network including over 36,000 GLP-1 RA users and matched controls with up to 2 years’ follow-up, GLP-1 RAs exposure was not an independent predictor of blindness, NAION, papilledema, or optic neuritis after multivariable adjustment, despite semaglutide being the most commonly used agent [
+26
+,
+85
+,
+86
+].
+Given the limited understanding of the role of semaglutide in NAION pathogenesis, any causal link should be considered with extreme caution. The major anatomical risk factor is the small cap-to-disc ratio, also known as the “disc-at-risk,” which predisposes to pressure-flow mismatch [
+45
+]. It’s critical to remember that some NAION risk factors overlap with the semaglutide indications. Other factors, such as vascular comorbidities, male sex, and rapid changes in glucose and blood pressure (especially nocturnal dips), may predispose to NAION [
+44
+]. In this context, semaglutide’s potent glucose-lowering effect or effect on blood pressure, particularly when combined with antihypertensive or diuretic therapies, may compromise optic nerve perfusion [
+24
+,
+45
+,
+77
+,
+87
+]. Interestingly, the semaglutide NAION case series reports a more often bilateral and progressive presentation [
+36
+,
+37
+,
+88
+]. Unfortunately, no current analysis considered glucose-lowering dynamics, nor could it fully adjust for bias by indication. This sentiment is reflected in the Royal College of Ophthalmologists, the European Association for Diabetic Eye Complications, and the British Clinical Diabetologists’ statements [
+54
+,
+55
+] and mirrors evidence for the semaglutide link to diabetic retinopathy [
+48
+].
+Nonetheless, the clinical message is clear. Both diabetologists and ophthalmologists should be aware of this rare but serious potential adverse event, especially in patients at higher risk—those with a previous history of NAION or significant optic nerve disease. Careful glucose titration and blood pressure monitoring, especially during the first 12 months of treatment, could be considered a safety approach [
+32
+]. Shared decision-making is essential and should involve an individualized risk-benefit assessment that carefully weighs metabolic goals against ocular safety [
+54
+,
+55
+]. For high-risk individuals, alternative glucose-lowering therapies could be considered or preferred (DDP-4i, SGLT2i, bariatric surgery) [
+54
+]. Efforts should also focus on proactive risk management of established and modifiable NAION risk factors. If NAION is confirmed, semaglutide should be stopped [
+56
+–
+60
+].
+To our knowledge, this is the fifth meta-analysis evaluating the risk of NAION in patients with type 2 diabetes treated with GLP-1 RAs based on observational studies [
+75
+–
+78
+], and the second to focus specifically on semaglutide [
+75
+]. Distinctively to previous meta-analyses, our work focuses on inter-study correlation (through addressing the issue of overlapping datasets), performs a comprehensive sensitivity analysis, and provides robust pooled HR estimates. Our results are in opposition to those recently published by Özbek and colleagues [
+77
+], with the reason for the discrepancy described in detail in the
+S6 Table
+. Briefly, we suspect the discrepancy arises from differences in the design and use of published adjusted models HR rather than recalculating HR to OR. Our results are more in line with those of Goldenberg and colleagues [
+76
+] (HR of 1.60, 95% CI [1.12, 2.31];
+p
+= 0.01) and Ho and colleagues (HR of 1.35, 95% CI [1.20, 1.52];
+p
+< 0.001) [
+78
+]. Two other meta-analyses of RCTs, despite conflicting results, highlight the common limitation of insufficient sample size [
+52
+,
+53
+]. Indeed, to observe a doubling of the risk of a rare event such as NAION, extremely large cohorts and long follow-up are necessary [
+41
+]. Although data from RCTs are probably best suited for comprehensive detection of adverse events due to rigorous safety monitoring, they are also likely to under-represent high-risk patients.
+Our meta-analysis also has many limitations. First, we focused exclusively on retrospective, mostly registry-based observational studies that reported hazard ratios. As such, publication and reporting biases could not be excluded, possibly inflating the reported measures. Source studies were susceptible to misclassifications of NAION, with only Cai and colleagues [
+19
+] and Hathaway and colleagues [
+15
+] utilizing more specific diagnostic criteria. The lack of a dedicated diagnostic code for NAION forced most studies to rely on administrative coding, which may not accurately distinguish true NAION cases. This introduces a risk of outcome misclassification that can bias hazard ratio estimates upward or downward. Additionally, the absence of detailed clinical data on key risk modifiers, such as optic disc anatomy and glycemic reduction rates, limits the ability to adjust for confounding. These methodological limitations highlight the need for cautious interpretation of results and support the importance of prospective studies with rigorous ophthalmologic confirmation of NAION diagnosis. Another limitation of our analysis stems from the broad age range of patients included in the source studies. Two studies included patients as young as 12 years [
+15
+,
+16
+], whereas others included individuals over 18; this was necessary to provide comprehensive coverage of the relevant literature. However, NAION is predominantly an age-related disorder, with incidence increasing substantially in older populations, typically above 40 years of age [
+41
+,
+42
+]. The inclusion of younger patients, who are at very low risk for NAION, likely dilutes the true hazard ratio for semaglutide in the older population, who are the primary recipients of this therapy. Thus, those studies may have underestimated the effect size. It should also be noted that treatment duration and doses were not comprehensively reported. Despite extensive statistical adjustment, residual covariance of factors not recorded in registries, such as frequency of ophthalmological consultations, smoking status, or history of cardiovascular disease, might have persisted. We were unable to resolve biases arising from potentially overlapping populations, owing to the inclusion of smaller national registries in multinational databases and the complexity of type 2 diabetes treatment regimens.
+Finally, registry-based observational studies may be susceptible to various biases, particularly in the reporting of adverse events, which can lead to unwarranted public concern if not carefully scrutinized. While such studies often provide valuable data, their results should be interpreted cautiously given inherent methodological limitations. Considering available literature, the absence of evidence cannot be assumed as evidence of absence. As such, we call for the research community to conduct further large-scale, prospective, controlled studies, comprehensive pharmacoepidemiologic analyses, and target-trial emulations to confirm or refute the potential association between semaglutide and NAION. Future prospective studies with robust control groups and mechanistic studies are needed to elucidate how semaglutide may influence NAION risk, including its effects on optic nerve perfusion, microcirculation, and endothelial function. It may also be helpful to identify populations at higher risk of NAION, such as individuals with pre-existing ocular conditions or cardiovascular disease, to tailor risk-management strategies.
+To conclude, our study indicates a potential association between semaglutide and NAION, though the absolute risk remains low. Given the multifactorial, incompletely elucidated pathogenesis of NAION, it seems unlikely that semaglutide is the sole contributor to its development. However, a direct triggering effect in some patients cannot be entirely excluded. Greater emphasis should be placed on identifying potential ophthalmological risk factors for NAION in patients treated with semaglutide. While clinical vigilance cannot be overstated, clinical decisions should be individualized, with particular emphasis on careful management of established NAION risk factors in patients treated with semaglutide.
+Artificial intelligence (AI)-associated technologies
+We disclose that no AI-based technologies were used in the analysis or manuscript preparation.
+Supporting information
+S1 Table
+Details on the primary included studies—design, PICO, and follow-up period.
+(PDF)
+S2 Table
+Further details on the primary included studies—definition and route of semaglutide use, assessed confounding factors, and adjustment method.
+(PDF)
+S3 Table
+Characteristics of additional cohort studies (design, population, exposures, comparators, outcomes, and follow-up) and reasons for exclusion from the primary analysis.
+(PDF)
+S4 Table
+Non-cohort study designs and pharmacovigilance analyses (design, population, outcome definitions, follow-up, exclusion reasons, and reported effect estimates).
+(PDF)
+S5 Table
+Inter-study correlation assessment through the source dataset and potential overlap—sensitivity analysis studies marked with *.
+(PDF)
+S6 Table
+Summary of meta-analyses on GLP-1 RAs and NAION.
+(PDF)
+S7 Table
+Narrative and mixed-methods reviews on GLP-1 RAs and NAION (context, data sources, role of NAION, and authors’ interpretation).
+(PDF)
+S8 Table
+Positions of professional societies and expert groups on the semaglutide–NAION association (interpretation of evidence and practical recommendations).
+(PDF)
+S9 Table
+Regulatory and global safety communications (EMA, WHO) regarding NAION as a potential or confirmed very rare adverse effect of semaglutide.
+(PDF)
+S10 Table
+Funding sources and stated funder roles for each included or related study.
+(PDF)
+S11 Table
+Domain-level risk of bias and overall quality scores (ROBINS-I and NOS) for observational studies.
+(PDF)
+S1 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using crude hazard ratios.
+(PDF)
+S2 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using crude hazard ratios with exclusion of overlapping cohorts.
+(PDF)
+S3 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using crude hazard ratios.
+(PDF)
+S4 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using crude hazard ratios with exclusion of overlapping cohorts.
+(PDF)
+S5 Fig
+Forest plot of the meta-analysis for the SGLT2i comparison using crude hazard ratios.
+(PDF)
+S6 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using the more sensitive NAION definition.
+(PDF)
+S7 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using the more sensitive NAION definition with exclusion of overlapping cohorts.
+(PDF)
+S8 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using the more sensitive NAION definition.
+(PDF)
+S9 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using the more sensitive NAION definition with exclusion of overlapping cohorts.
+(PDF)
+S10 Fig
+Forest plot of the meta-analysis for the SGLT2i comparison using the more sensitive NAION definition.
+(PDF)
+S1 PRISMA Checklist
+PRISMA 2020 checklist for reporting of systematic reviews.
+PRISMA 2020 checklist for reporting of systematic reviews. All 27 items of the PRISMA 2020 statement were addressed; the column ‘Location where item is reported’ specifies the section and paragraph(s) in the manuscript where each item is documented. Adapted from: Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, and colleagues. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.
+BMJ
+2021;372:n71.
+https://doi.org/10.1136/bmj.n71
+. Licensed under CC BY 4.0 (
+https://creativecommons.org/licenses/by/4.0/
+).
+(PDF)
+S1 PROSPERO
+PROSPERO protocol registration form.
+(PDF)
+Abbreviations
+CIs
+confidence intervals
+EMA
+European Medicines Agency’s
+FDA
+Food and Drug Administration
+GLP-1 RAs
+glucagon-like peptide-1 receptor agonist
+GRADE
+Grading of Recommendations Assessment, Development and Evaluation
+HRs
+hazard ratios
+ICD-10
+International Classification of Diseases Ten
+MECIR
+Methodological Expectations of Cochrane Intervention Reviews
+NAION
+nonarteritic anterior ischemic optic neuropathy
+NOS
+Newcastle-Ottawa Scale
+PROSPERO
+Prospective Register of Systematic Reviews
+RCT
+randomized controlled trials
+ROBINS-I
+Risk of Bias in Non-Randomized Studies of Interventions
+SGLT2i
+sodium-glucose co-transporter 2 inhibitor
+T2DM
+type 2 diabetes
+WHO
+World Health Organization
+Data Availability
+Standardized data extraction form is available from Review Manager (RevMan v.9.5.1;
+https://revman.cochrane.org
+). Data extracted from included studies are provided in the manuscript and Supporting information. Data used for all analyses are available in the manuscript. Code for reproducibility is publicly available in Zenodo (
+https://doi.org/10.5281/zenodo.17885011
+).
+Funding Statement
+A.M. and J.C. are supported by the Foundation for Polish Science START and Medical University of Lodz BRaIN P1 programme. J.C. is supported by National Science Centre PRELUDIUM BIS 4 (2022/47/O/NZ5/00683), ISPAD-Breakthrough T1D, CRIDO “Korzenie Przyszłości” and Polish Ministry of Science and Education “Perły Nauki 1” (PN/01/0025/2022) programme. A.M. is supported by Kościuszko Foundation, Diabetes Poland, and National Science Centre PRELUDIUM 22 (2023/49/N/NZ5/02321) programme. The authors would like to acknowledge the Medical University of Lodz—Digital Medicine Center (MULDiMediC) project (2023/ABM/02/00009), financed by the Medical Research Agency in Poland for access to its computational resources. The funding was not associated with article preparation. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+References
+1.
+Davies M, Færch L, Jeppesen OK, Pakseresht A, Pedersen SD, Perreault L, et al. Semaglutide 2·4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2): a randomised, double-blind, double-dummy, placebo-controlled, phase 3 trial. Lancet. 2021;397:971–84. doi: 10.1016/S0140-6736(21)00213-0
+2.
+Marso SP, Bain SC, Consoli A, Eliaschewitz FG, Jódar E, Leiter LA, et al. Semaglutide and cardiovascular outcomes in patients with type 2 diabetes. N Engl J Med. 2016;375(19):1834–44. doi: 10.1056/NEJMoa1607141
+3.
+Mahaffey KW, Tuttle KR, Arici M, Baeres FMM, Bakris G, Charytan DM, et al. Cardiovascular outcomes with semaglutide by severity of chronic kidney disease in type 2 diabetes: the FLOW trial. Eur Heart J. 2025;46(12):1096–108. doi: 10.1093/eurheartj/ehae613
+4.
+Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, Emerson SS, Esbjerg S. Semaglutide and cardiovascular outcomes in obesity without diabetes. N Engl J Med. 2023;389:2221–32. doi: 10.1056/NEJMOA2307563
+5.
+McGuire DK, Marx N, Mulvagh SL, Deanfield JE, Inzucchi SE, Pop-Busui R. Oral semaglutide and cardiovascular outcomes in high-risk type 2 diabetes. N Engl J Med. 2025;392:2001–12. doi: 10.1056/NEJMOA2501006/SUPPL_FILE/NEJMOA2501006_DATA-SHARING.PDF
+6.
+Sadraei S, Aarabi A, Rajai Firouzabadi S, Alinejadfard M, Mohammadi I, Jolfayi AG. Cardiovascular benefits of semaglutide: a systematic review and meta-analysis of randomized controlled trials. BMC Cardiovasc Disord. 2025;25(1):881. doi: 10.1186/s12872-025-05278-3
+7.
+Sillassen CDB, Petersen JJ, Faltermeier P, Yucel D, Siddiqui F, Andersen RK, et al. The adverse effects associated with semaglutide use in patients at increased risk of cardiovascular events: a systematic review with meta-analysis and Trial Sequential Analysis. BMC Med. 2025;23(1):654. doi: 10.1186/s12916-025-04486-0
+8.
+Arslanian S, Gies I, Goldman B, Karlsson T, Kelly AS, Skalshøi Kjær M, et al. Effect of semaglutide on insulin sensitivity and cardiometabolic risk factors in adolescents with obesity: the STEP TEENS study. Diabetes Care. 2025;:dc250824. doi: 10.2337/dc25-0824
+9.
+Weghuber D, Barrett T, Barrientos-Pérez M, Gies I, Hesse D, Jeppesen OK, et al. Once-weekly semaglutide in adolescents with obesity. N Engl J Med. 2022;387(24):2245–57. doi: 10.1056/NEJMoa2208601
+10.
+American Diabetes Association Professional Practice Committee. 8. Obesity and weight management for the prevention and treatment of type 2 diabetes: standards of care in diabetes-2025. Diabetes Care. 2025;48(1 Suppl 1):S167–80. doi: 10.2337/dc25-S008
+11.
+Pharmacologic approaches to glycemic treatment: standards of care in diabetes-2025. Diabetes Care. 2025;48:S181–206. doi: 10.2337/DC25-S009
+12.
+Cardiovascular disease and risk management: standards of care in diabetes-2025. Diabetes Care. 2025;48:S207–38. doi: 10.2337/DC25-S010
+13.
+Grunvald E, Shah R, Hernaez R, Chandar AK, Pickett-Blakely O, Teigen LM, et al. AGA clinical practice guideline on pharmacological interventions for adults with obesity. Gastroenterology. 2022;163(5):1198–225. doi: 10.1053/j.gastro.2022.08.045
+14.
+Ryan N, Savulescu J. The ethics of ozempic and wegovy. J Med Ethics. 2025. doi: 10.1136/JME-2024-110374
+15.
+Hathaway JT, Shah MP, Hathaway DB, Zekavat SM, Krasniqi D, Gittinger JW Jr, et al. Risk of nonarteritic anterior ischemic optic neuropathy in patients prescribed semaglutide. JAMA Ophthalmol. 2024;142(8):732–9. doi: 10.1001/jamaophthalmol.2024.2296
+16.
+Hsu AY, Kuo H-T, Wang Y-H, Lin C-J, Shao Y-C, Chiang C-C, et al. Semaglutide and nonarteritic anterior ischemic optic neuropathy risk among patients with diabetes. JAMA Ophthalmol. 2025;143(5):400–7. doi: 10.1001/jamaophthalmol.2025.0349
+17.
+Grauslund J, Taha AA, Molander LD, Kawasaki R, Möller S, Højlund K, et al. Once-weekly semaglutide doubles the five-year risk of nonarteritic anterior ischemic optic neuropathy in a Danish cohort of 424,152 persons with type 2 diabetes. Int J Retina Vitreous. 2024;10(1):97. doi: 10.1186/s40942-024-00620-x
+18.
+Simonsen E, Lund LC, Ernst MT, Hjellvik V, Hegedüs L, Hamann S, et al. Use of semaglutide and risk of non-arteritic anterior ischemic optic neuropathy: a Danish-Norwegian cohort study. Diabetes Obes Metab. 2025;27(6):3094–103. doi: 10.1111/dom.16316
+19.
+Cai CX, Hribar M, Baxter S, Goetz K, Swaminathan SS, Flowers A, et al. Semaglutide and nonarteritic anterior ischemic optic neuropathy. JAMA Ophthalmol. 2025;143(4):304–14. doi: 10.1001/jamaophthalmol.2024.6555
+20.
+Chou C-C, Pan S-Y, Sheen Y-J, Lin J-F, Lin C-H, Lin H-J, et al. Association between semaglutide and nonarteritic anterior ischemic optic neuropathy: a multinational population-based study. Ophthalmology. 2025;132(4):381–8. doi: 10.1016/j.ophtha.2024.10.030
+21.
+Fung KW, Baye F, Baik SH, McDonald CJ. GLP-1 RAs and risk of nonarteritic anterior ischemic optic neuropathy in older patients with diabetes. JAMA Ophthalmol. 2025;143(9):790–2. doi: 10.1001/jamaophthalmol.2025.2299
+22.
+Tesfaye H, Paik JM, Wexler DJ, Hathaway JT, Yu EW, Freedman A, et al. GLP-1RA and the risk of non-arteritic anterior ischaemic optic neuropathy in patients with type 2 diabetes: a population-based study. Diabetes Obes Metab. 2026;28(2):1517–28. doi: 10.1111/dom.70200
+23.
+Ramsey DJ, Makwana B, Dani SS, Patel M, Panchal K, Shah J. GLP-1 Receptor agonists and sight-threatening ophthalmic complications in patients with type 2 diabetes. JAMA Netw Open. 2025;8:e2526321. doi: 10.1001/JAMANETWORKOPEN.2025.26321
+24.
+Wang L, Volkow ND, Kaelber DC, Xu R. Semaglutide or tirzepatide and optic nerve and visual pathway disorders in type 2 diabetes. JAMA Netw Open. 2025;8:e2526327. doi: 10.1001/JAMANETWORKOPEN.2025.26327
+25.
+Klonoff DC, Hui G, Gombar S. Real-world evidence assessment of the risk of nonarteritic anterior ischemic optic neuropathy in patients prescribed semaglutide. J Diabetes Sci Technol. 2024;18(6):1517–8. doi: 10.1177/19322968241268050
+26.
+Bahit MC, Gibson M, Kuleta M, Szarpak Ł, Malinowski KP, Kowalska-Bobko I, et al. Vision impairment following glucagon-like peptide-1 receptor agonist use: is it harmful?
+Pol Arch Intern Med. 2025;135(4):16987. doi: 10.20452/pamw.16987
+27.
+Abbass NJ, Nahlawi R, Shaia JK, Allan KC, Kaelber DC, Talcott KE, et al. The effect of semaglutide and GLP-1 RAs on risk of nonarteritic anterior ischemic optic neuropathy. Am J Ophthalmol. 2025;274:24–31. doi: 10.1016/j.ajo.2025.02.025
+28.
+Nagdeve P, Griffin R. GLP-1RA exposure and nonarteritic anterior ischemic optic neuropathy prevalence by diabetes status. JAMA Ophthalmol. 2025;143(9):792. doi: 10.1001/jamaophthalmol.2025.2332
+29.
+Azab M, Pasina L. Semaglutide: nonarteritic anterior ischemic optic neuropathy in the FDA adverse event reporting system - a disproportionality analysis. Obes Res Clin Pract. 2025;19(1):77–9. doi: 10.1016/j.orcp.2025.01.011
+30.
+Suresh J, Vivekanandan K. Blinded by the drug? A vigilyze signal linking semaglutide to NAION. Int Ophthalmol. 2025;45(1):398. doi: 10.1007/s10792-025-03760-7
+31.
+Cheng X, Jiang Z, Li G, Wang J, Han F. Multi-database pharmacovigilance assessment of GLP-1 receptor agonist-related ophthalmic risks using advanced signal detection in FAERS and vigibase. J Endocrinol Invest. 2026;49(2):425–33. doi: 10.1007/s40618-025-02712-3
+32.
+Lakhani M, Kwan ATH, Mihalache A, Popovic MM, Nanji K, Xie JS, et al. Association of glucagon-like peptide-1 receptor agonists with optic nerve and retinal adverse events: a population-based observational study across 180 countries. Am J Ophthalmol. 2025;277:148–68. doi: 10.1016/j.ajo.2025.05.007
+33.
+Zhao T, Zheng L, Feng Y, Lao M, Huang Y, Wu G. Association between various dosage forms of semaglutide and ocular adverse events in a real-world setting. BMC Ophthalmol. 2025;25(1):248. doi: 10.1186/s12886-025-04096-7
+34.
+Lixi F, Calabresi V, Cukurova F, Giannaccare G. Non-arteritic anterior ischemic optic neuropathy in an otherwise healthy young adult patient treated with liraglutide and semaglutide for weight loss: a cautionary tale. Int Med Case Rep J. 2025;18:991–5. doi: 10.2147/IMCRJ.S531930
+35.
+Ahmadi H, Hamann S. Anterior ischemic optic neuropathy in patients treated with semaglutide: report of four cases with a possible association. BMC Ophthalmol. 2025;25(1):132. doi: 10.1186/s12886-025-03958-4
+36.
+Karam EZ, Johnson N, Sensenbrenner S. Bilateral non-arteritic anterior ischemic optic neuropathy following weight loss from semaglutide (Ozempic): a case report. Neuroophthalmology. 2025;49:313–9. doi: 10.1080/01658107.2024.2411260
+37.
+Katz BJ, Lee MS, Lincoff NS, Abel AS, Chowdhary S, Ellis BD, et al. Ophthalmic complications associated with the antidiabetic drugs semaglutide and tirzepatide. JAMA Ophthalmol. 2025;143(3):215–20. doi: 10.1001/jamaophthalmol.2024.6058
+38.
+Pericic DJ, August AH. Retrospective clinical analysis of non-arteritic anterior ischemic optic neuropathy (NAION) in patients using semaglutide. Invest Ophthalmol Vis Sci. 2025;66:4315–4315.
+39.
+Gaćina DL, Vidović T, Oreb NV, Matković L, Jandroković S, Gaćina DL. Is semaglutide linked to NAION? A case report on a rare ocular complication. Reports. 2025;8:149. doi: 10.3390/REPORTS8030149
+40.
+Maceroni M, Sasso P, Giarletti M, Bruno V, Minnella AM. Non arteritic ischemic optic neuropathy in a patient taking semaglutide: is there a relation? A case report and a review of the literature. Eur J Ophthalmol. 2025;35(4):NP10–5. doi: 10.1177/11206721251331655
+41.
+Foster RC, Bhatti MT, Crum OM, Lesser ER, Hodge DO, Chen JJ. Reexamining the incidence of nonarteritic anterior ischemic optic neuropathy: a rochester epidemiology project study. J Neuroophthalmol. 2024;44(3):337–41. doi: 10.1097/WNO.0000000000002102
+42.
+Miller NR, Arnold AC. Current concepts in the diagnosis, pathogenesis and management of nonarteritic anterior ischaemic optic neuropathy. Eye (Lond). 2015;29(1):65–79. doi: 10.1038/eye.2014.144
+43.
+Hidalgo Ramos RA, Ortiz M, Dufner Krieger S, Secades D. Semaglutide and non-arteritic anterior ischemic optic neuropathy: a systematic review. Cureus. 2025;17(8):e89656. doi: 10.7759/cureus.89656
+44.
+Amini A, Hamann S, Larsen M. Semaglutide and non-arteritic anterior ischaemic optic neuropathy: review and interpretation of reported association. Acta Ophthalmol. 2025;103(6):615–21. doi: 10.1111/aos.17473
+45.
+Feldman-Billard S. What the diabetologist needs to know about the risk of non-arteritic anterior ischaemic optic neuropathy and GLP-1 receptor agonist use in patients with type 2 diabetes. Diabetes Metab. 2025;51(4):101664. doi: 10.1016/j.diabet.2025.101664
+46.
+Nadeem N, Al Issa RM, Shah A, Wardeh R, Rashid F, Abdelgadir EI, et al. In the eye of controversy: a deeper look into the impact of glucagon-like peptide-1 receptor agonists on diabetic retinopathy and nonarteritic anterior ischemic optic neuropathy. Can J Diabetes. 2025;49(7):401–10. doi: 10.1016/j.jcjd.2025.07.002
+47.
+Albanese GM, Visioli G, Alisi L, Giovannetti F, Lucchino L, Armentano M, et al. Ocular effects of GLP-1 receptor agonists: a review of current evidence and safety concerns. Diabetology. 2025;6(10):117. doi: 10.3390/diabetology6100117
+48.
+Muzurović E, Zečević K, Maggio V, El Tanani M, Rizzo M. Semaglutide and the retina: weighing evidence against concern. J Diabetes Complications. 2025;39(11):109148. doi: 10.1016/j.jdiacomp.2025.109148
+49.
+Biedka K, Wesołowski M, Ziobro O, Błaszczyk K, Bulski J, Sobaś AE, et al. Semaglutide in modern medicine: therapeutic opportunities in obesity and the emerging challenge of NAION – a narrative review. fmpcr. 2025;27(2):215–21. doi: 10.5114/fmpcr.2025.150180
+50.
+Liu L, Mohan S, Wu L. GLP-1 receptor agonists and non-arteritic anterior ischemic optic neuropathy: what an endocrinologist needs to know. J Clin Endocrinol Metab. 2025;111(1):e308–13. doi: 10.1210/clinem/dgaf541
+51.
+Singh AK, Kesavadev J, Tiwaskar M. Nonarteritic anterior ischemic optic neuropathy and semaglutide: what is this all about?
+J Assoc Physicians India. 2024;72:11–2. doi: 10.59556/JAPI.72.0621
+52.
+Natividade GR, Spiazzi BF, Baumgarten MW, Bassotto C, Pereira AA, Fraga BL, et al. Ocular adverse events with semaglutide: a systematic review and meta-analysis. JAMA Ophthalmol. 2025;143(9):759–68. doi: 10.1001/jamaophthalmol.2025.2489
+53.
+Silverii GA, Pala L, Cresci B, Mannucci E. Glucagon-like peptide 1 (GLP1) receptor agonists and risk for ischemic optic neuropathy: a meta-analysis of randomised controlled trials. Diabetes Obes Metab. 2025;27(2):1005–9. doi: 10.1111/dom.16076
+54.
+Gregory V, Mollan SP. Are synthetic incretins associated with ischaemic optic neuropathy?
+Eye (Lond). 2025;39(5):808–9. doi: 10.1038/s41433-025-03718-0
+55.
+Carter P, Simó R, Lövestam-Adrian M, Pearce I, Bain SC, Dinah C, et al. Addressing the risk of ocular complications of GLP-1RAs; a multi-disciplinary expert consensus. Diabetes Obes Metab. 2025;27(12):7535–43. doi: 10.1111/dom.70160
+56.
+The use of semaglutide medicines and risk of non-arteritic anterior ischemic optic neuropathy (NAION). Available from:
+https://pubmed.ncbi.nlm.nih.gov/40840943/
+. Accessed 2025 December 10.
+57.
+2025 May ACSoMP recommendations. Available from:
+https://www.who.int/publications/m/item/2025-may-acsomp-recommendations
+. 2025. Accessed 2025 December 10.
+58.
+European Medicines Agency. PRAC concludes eye condition NAION is a very rare side effect of semaglutide medicines Ozempic, Rybelsus and Wegovy. Available from:
+https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy
+. Accessed 2025 December 10.
+59.
+Medicines Agency. Human Medicines Division Pharmacovigilance Risk Assessment Committee (PRAC). Available from:
+www.ema.europa.eu/contact
+. 2025. Accessed 2025 December 10.
+60.
+Medicines Agency. Human Medicines Division Pharmacovigilance Risk Assessment Committee (PRAC). Available from:
+www.ema.europa.eu/contact
+. Accessed 2025 December 10.
+61.
+Higgins JP, Lasserson T, Chandler J, Tovey D, Churchill R. Methodological Expectations of Cochrane Intervention Reviews (MECIR) standards for the conduct and reporting of new cochrane intervention reviews, reporting of protocols and the planning, conduct and reporting of updates; 2016.
+62.
+Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. Syst Rev. 2021;10(1):89. doi: 10.1186/s13643-021-01626-4
+63.
+Egger M, Zellweger-Zähner T, Schneider M, Junker C, Lengeler C, Antes G. Language bias in randomised controlled trials published in English and German. Lancet. 1997;350(9074):326–9. doi: 10.1016/S0140-6736(97)02419-7
+64.
+Jüni P, Holenstein F, Sterne J, Bartlett C, Egger M. Direction and impact of language bias in meta-analyses of controlled trials: empirical study. Int J Epidemiol. 2002;31(1):115–23. doi: 10.1093/ije/31.1.115
+65.
+Konno K, Akasaka M, Koshida C, Katayama N, Osada N, Spake R, et al. Ignoring non-English-language studies may bias ecological meta-analyses. Ecol Evol. 2020;10(13):6373–84. doi: 10.1002/ece3.6368
+66.
+Wells GAGWBSBSDOJPWMLPTSWGGAZ and JAP. The Newcastle-Ottawa Scale (NOS) for assessing the quality of nonrandomised studies in meta-analyses; 2014.
+67.
+ROBINS-I. Cochrane bias. Available from:
+https://methods.cochrane.org/bias/risk-bias-non-randomized-studies-interventions
+. Accessed 2025 December 10.
+68.
+Rice K, Higgins JPT, Lumley T. A re-evaluation of fixed effect(s) meta-analysis. J R Statist Soc A. 2018;181:205–27. doi: 10.1111/rssa.12275
+69.
+Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21(11):1539–58. doi: 10.1002/sim.1186
+70.
+Borenstein M, Higgins JPT, Hedges LV, Rothstein HR. Basics of meta-analysis: I2 is not an absolute measure of heterogeneity. Res Synth Methods. 2017;8(1):5–18. doi: 10.1002/jrsm.1230
+71.
+Lin L, Chu H, Murad MH, Hong C, Qu Z, Cole SR, et al. Empirical comparison of publication bias tests in meta-analysis. J Gen Intern Med. 2018;33(8):1260–7. doi: 10.1007/s11606-018-4425-7
+72.
+GRADE Handbook. Available from:
+https://evidence-impact.org/tools/problem-and-cause/GRADE-Handbook
+. Accessed 2025 December 10.
+73.
+Aromataris E, Fernandez R, Godfrey C, Holly C, Khalil H, Tungpunkom P. Umbrella reviews. In: JBI Manual for Evidence Synthesis. JBI; 2024. doi: 10.46658/jbimes-24-08
+74.
+Shea BJ, Reeves BC, Wells G, Thuku M, Hamel C, Moran J, et al. AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both. BMJ. 2017;358:j4008. doi: 10.1136/bmj.j4008
+75.
+Chen K-Y, Chan H-C, Chan C-M. Does semaglutide increase the risk of non-arteritic anterior ischemic optic neuropathy? A systematic review and meta-analysis of emerging evidence. Asia Pac J Ophthalmol (Phila). 2026;15(1):100245. doi: 10.1016/j.apjo.2025.100245
+76.
+Goldenberg RM, Aronson R, Trinacty J. Glucagon-like peptide-1 receptor agonists and the risk of nonarteritic anterior ischaemic optic neuropathy: a systematic review and meta-analysis of observational studies. Diabetes Obes Metab. 2025;27(11):6753–7. doi: 10.1111/dom.70013
+77.
+Özbek L, Güldan M, Fidan DG, Abdel-Rahman SM, Kanbay M. Nonarteritic anterior ischemic optic neuropathy and glucagon-like peptide-1 receptor agonists: evaluating a potential association. Eur J Intern Med. 2025;140:106346. doi: 10.1016/j.ejim.2025.05.011
+78.
+Ho C, Ayers A, Kohn MA, Gombar S, Klonoff DC. 1972-LB: glucagon-like peptide 1 receptor agonists and NAION—a systematic review and meta-analysis. Diabetes. 2025;74(Supplement_1). doi: 10.2337/db25-1972-lb
+79.
+Procacci A, Poluzzi E, De Ponti F, Raschi E. Disproportionality analysis on semaglutide and nonarteritic anterior ischemic optic neuropathy in the FDA adverse event reporting system: an emerging pharmacovigilance signal?
+Obes Res Clin Pract. 2025;19(2):178–80. doi: 10.1016/j.orcp.2025.03.001
+80.
+Hasselbalch RB, Andrea MK, Nolsøe CV, Hindborg M, Yazdanfard PDW, Sørensen KK, et al. Association between socioeconomic factors and semaglutide use for weight loss: a population-based cross-sectional study in Denmark. Lancet Reg Health Eur. 2025;56:101398. doi: 10.1016/j.lanepe.2025.101398
+81.
+Stunkel L, Kung NH, Wilson B, McClelland CM, Van Stavern GP. Incidence and causes of overdiagnosis of optic neuritis. JAMA Ophthalmol. 2018;136:76–81. doi: 10.1001/JAMAOPHTHALMOL.2017.5470
+82.
+Nanna MG, Doan QV, Fabricatore A, Faurby M, Henry AD, Houshmand-Oeregaard A, et al. Population-level impact of semaglutide 2.4 mg in patients with obesity or overweight and cardiovascular disease: a modelling study based on the SELECT trial. Diabetes Obes Metab. 2025;27(6):3442–52. doi: 10.1111/dom.16370
+83.
+Lübker C, Bhavsar J, Duque do Vale R, Emerson SS, Nørtoft E, Plutzky J, et al. The composite number needed to treat for semaglutide in populations with overweight or obesity and established cardiovascular disease without diabetes. Adv Ther. 2025;42(5):2513–25. doi: 10.1007/s12325-025-03176-w
+84.
+Retinopathy, neuropathy, and foot care: standards of care in diabetes-2025. Diabetes Care. 2025;48:S252–65. doi: 10.2337/DC25-S012
+85.
+Bahit MC, Gibson CM, Kuleta M, Szarpak Ł, Malinowski KP, Kowalska-Bobko I, et al. Ocular safety of glucagon-like peptide-1 receptor agonists: insights and unanswered questions. Authors’ reply. Pol Arch Intern Med. 2025;135(6):17046. doi: 10.20452/pamw.17046
+86.
+Dziewierz A, Rajtar-Salwa R, Pelliccia F. Ocular safety of glucagon-like peptide-1 receptor agonists: insights and unanswered questions. Pol Arch Intern Med. 2025;135(6):17045. doi: 10.20452/pamw.17045
+87.
+Lee J-Y, Park K-A, Oh SY. Prevalence and incidence of non-arteritic anterior ischaemic optic neuropathy in South Korea: a nationwide population-based study. Br J Ophthalmol. 2018;102(7):936–41. doi: 10.1136/bjophthalmol-2017-311140
+88.
+Alsakran WA, Alkhaldi HM. Reversable bilateral ischemic optic neuropathy following semaglutide discontinuation with crowded optic discs. In: Moustafa Magliyah King Khaled Eye Specialist Hospital Case Report. 2025. doi: 10.21203/rs.3.rs-7587757/v1
+Associated Data
+Supplementary Materials
+S1 Table
+Details on the primary included studies—design, PICO, and follow-up period.
+(PDF)
+S2 Table
+Further details on the primary included studies—definition and route of semaglutide use, assessed confounding factors, and adjustment method.
+(PDF)
+S3 Table
+Characteristics of additional cohort studies (design, population, exposures, comparators, outcomes, and follow-up) and reasons for exclusion from the primary analysis.
+(PDF)
+S4 Table
+Non-cohort study designs and pharmacovigilance analyses (design, population, outcome definitions, follow-up, exclusion reasons, and reported effect estimates).
+(PDF)
+S5 Table
+Inter-study correlation assessment through the source dataset and potential overlap—sensitivity analysis studies marked with *.
+(PDF)
+S6 Table
+Summary of meta-analyses on GLP-1 RAs and NAION.
+(PDF)
+S7 Table
+Narrative and mixed-methods reviews on GLP-1 RAs and NAION (context, data sources, role of NAION, and authors’ interpretation).
+(PDF)
+S8 Table
+Positions of professional societies and expert groups on the semaglutide–NAION association (interpretation of evidence and practical recommendations).
+(PDF)
+S9 Table
+Regulatory and global safety communications (EMA, WHO) regarding NAION as a potential or confirmed very rare adverse effect of semaglutide.
+(PDF)
+S10 Table
+Funding sources and stated funder roles for each included or related study.
+(PDF)
+S11 Table
+Domain-level risk of bias and overall quality scores (ROBINS-I and NOS) for observational studies.
+(PDF)
+S1 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using crude hazard ratios.
+(PDF)
+S2 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using crude hazard ratios with exclusion of overlapping cohorts.
+(PDF)
+S3 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using crude hazard ratios.
+(PDF)
+S4 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using crude hazard ratios with exclusion of overlapping cohorts.
+(PDF)
+S5 Fig
+Forest plot of the meta-analysis for the SGLT2i comparison using crude hazard ratios.
+(PDF)
+S6 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using the more sensitive NAION definition.
+(PDF)
+S7 Fig
+Forest plot of the meta-analysis for the non-semaglutide comparison using the more sensitive NAION definition with exclusion of overlapping cohorts.
+(PDF)
+S8 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using the more sensitive NAION definition.
+(PDF)
+S9 Fig
+Forest plot of the meta-analysis for the non-GLP-1 RA comparison using the more sensitive NAION definition with exclusion of overlapping cohorts.
+(PDF)
+S10 Fig
+Forest plot of the meta-analysis for the SGLT2i comparison using the more sensitive NAION definition.
+(PDF)
+S1 PRISMA Checklist
+PRISMA 2020 checklist for reporting of systematic reviews.
+PRISMA 2020 checklist for reporting of systematic reviews. All 27 items of the PRISMA 2020 statement were addressed; the column ‘Location where item is reported’ specifies the section and paragraph(s) in the manuscript where each item is documented. Adapted from: Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, and colleagues. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.
+BMJ
+2021;372:n71.
+https://doi.org/10.1136/bmj.n71
+. Licensed under CC BY 4.0 (
+https://creativecommons.org/licenses/by/4.0/
+).
+(PDF)
+S1 PROSPERO
+PROSPERO protocol registration form.
+(PDF)
+Data Availability Statement
+Standardized data extraction form is available from Review Manager (RevMan v.9.5.1;
+https://revman.cochrane.org
+). Data extracted from included studies are provided in the manuscript and Supporting information. Data used for all analyses are available in the manuscript. Code for reproducibility is publicly available in Zenodo (
+https://doi.org/10.5281/zenodo.17885011
+).

@@ -45,6 +45,7 @@ class ResearchOpenAlex:
             "type": "article",
             "primary_location.source.host_organization": COMMERCIAL_PUBLISHERS,
             "is_oa": True,
+            "oa_status": "gold|hybrid|green",
             "has_content.grobid_xml": True|False,
             "has_content.pdf": True,
             "has_fulltext": True,

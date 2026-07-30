@@ -2,7 +2,7 @@ from typing import Optional, List, Dict
 from datetime import datetime, date
 from sqlalchemy.orm import Session
 from data.repository.database import SessionLocal
-from data.repository.models import Artigo, DadosInstrinsecos, Resumos, Usuarios, StatusArtigo
+from data.repository.models import Artigo, DadosEstatisticos, Resumos, Usuarios, StatusArtigo
 from dateutil import parser
 
 class ArticleFactory:
@@ -61,14 +61,14 @@ class ArticleFactory:
             if not artigo:
                 raise ValueError(f"Artigo com DOI {doi} não encontrado.")
 
-            resumo = session.query(DadosInstrinsecos).filter_by(doi=doi).first()
+            resumo = session.query(DadosEstatisticos).filter_by(doi=doi).first()
             if resumo:
                 for key, value in summary_data.items():
                     if hasattr(resumo, key):
                         setattr(resumo, key, value)
             else:
                 try:
-                    resumo = DadosInstrinsecos(
+                    resumo = DadosEstatisticos(
                         doi=doi,
                         metadados=summary_data.get("metadados"),
                         populacao=summary_data.get("populacao_pico"),
@@ -146,7 +146,7 @@ class ArticleFactory:
     def get_article_data(self, doi: str) -> Optional[Dict]:
         """Recupera o resumo médico completo de um artigo."""
         with self._get_session() as session:
-            resumo = session.query(DadosInstrinsecos).filter_by(doi=doi).first()
+            resumo = session.query(DadosEstatisticos).filter_by(doi=doi).first()
             if not resumo:
                 return None
             return {

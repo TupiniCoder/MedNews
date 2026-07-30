@@ -43,22 +43,22 @@ class Artigo(Base):
         back_populates="artigos_recebidos"
     )
 
-    dados_intrinsecos = relationship("DadosInstrinsecos", back_populates="artigo", uselist=False, cascade="all, delete-orphan")
+    dados_estatisticos = relationship("DadosEstatisticos", back_populates="artigo", uselist=False, cascade="all, delete-orphan")
     resumos = relationship("Resumos", back_populates="artigo", uselist=True, cascade="all, delete-orphan")
     status_artigos = relationship("StatusArtigo", back_populates="artigo", uselist=True, cascade="all, delete-orphan")
 
 
-class DadosInstrinsecos(Base):
-    __tablename__ = "dados_instrinsecos"
+class DadosEstatisticos(Base):
+    __tablename__ = "dados_estatisticos"
 
     doi = Column(String(255), ForeignKey("artigos.doi", ondelete="CASCADE"), primary_key=True)
     metadados = Column(JSON, nullable=True)          # JSON string
     populacao = Column(JSON, nullable=True)          # JSON string
     intervencao = Column(JSON, nullable=True)         # JSON string
     resultados = Column(JSON, nullable=True)          # JSON string
-    impacto_clinico = Column(JSON, nullable=True)      # JSON string    
+    impacto_clinico = Column(JSON, nullable=True)      # JSON string 
 
-    artigo = relationship("Artigo", back_populates="dados_intrinsecos")
+    artigo = relationship("Artigo", back_populates="dados_estatisticos")
 
 class Resumos(Base):
     __tablename__ = "resumos"

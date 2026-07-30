@@ -48,7 +48,7 @@ class IntervencaoPico(BaseModel):
         description="Comparator used, e.g., Placebo, Standard care, or Unexposed group"
     )
 
-class DesfechosResultados(BaseModel):
+class ResultadosQualitativos(BaseModel):
     desfecho_primario: Optional[str] = Field(
         None,
         description="Primary endpoint the study aimed to prove"
@@ -57,7 +57,13 @@ class DesfechosResultados(BaseModel):
         None,
         description="Actual textual result for the primary endpoint"
     )
+    analise_de_subgrupos: Optional[str] = Field(
+            None,
+            description="Key differences found in subgroup analyses (e.g., subjective vs objective diagnosis, or US vs Non-US)."
+        )
     
+
+class ResultadosQuantitativos(BaseModel):  
     # ── MÉTRICAS PARA O MOTOR ESTATÍSTICO (Floats) ──
     medida_efeito: Optional[str] = Field(
         None,
@@ -102,13 +108,8 @@ class DesfechosResultados(BaseModel):
         description="Total number of patients in the control group."
     )
     
-    # ── INSUMOS PARA A CRÍTICA MÉDICA ──
-    analise_de_subgrupos: Optional[str] = Field(
-        None,
-        description="Key differences found in subgroup analyses (e.g., subjective vs objective diagnosis, or US vs Non-US)."
-    )
-
-class ImpactoClinico(BaseModel):
+    
+class Desfechos(BaseModel):
     limitacoes_declaradas: Optional[str] = Field(
         None,
         description="Limitations explicitly stated by the authors (e.g., retrospective design, recall bias, high dropout)."
@@ -126,8 +127,9 @@ class ResumoEstruturado(BaseModel):
     metadados: Metadados = Field(default_factory=Metadados)
     populacao_pico: PopulacaoPico = Field(default_factory=PopulacaoPico)
     intervencao_pico: IntervencaoPico = Field(default_factory=IntervencaoPico)
-    desfechos_resultados: DesfechosResultados = Field(default_factory=DesfechosResultados)
-    impacto_clinico: ImpactoClinico = Field(default_factory=ImpactoClinico)
+    resultados_quantitativos: ResultadosQuantitativos = Field(default_factory=ResultadosQuantitativos)
+    resultados_qualitativos: ResultadosQualitativos = Field(default_factory=ResultadosQualitativos)
+    desfechos: Desfechos = Field(default_factory=Desfechos)
 
 
 # --- Agent definition ---

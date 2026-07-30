@@ -73,8 +73,9 @@ class ArticleFactory:
                         metadados=summary_data.get("metadados"),
                         populacao=summary_data.get("populacao_pico"),
                         intervencao=summary_data.get("intervencao_pico"),
-                        resultados=summary_data.get("desfechos_resultados"),
-                        impacto_clinico=summary_data.get("impacto_clinico"),
+                        resultados_quantitativos=summary_data.get("resultados_quantitativos"),
+                        resultados_qualitativos=summary_data.get("resultados_qualitativos"),
+                        desfechos=summary_data.get("desfechos"),
                     )
                     artigo.is_parsed = True  # Marca o artigo como resumido
 
@@ -113,6 +114,29 @@ class ArticleFactory:
                     
             session.commit()
 
+    def add_status_artigo(self, doi:str, status:str, alertas:Optional[List[str]]=None, impacto_clinico:Optional[Dict]=None) -> None:
+        """Adiciona ou atualiza o status do artigo."""
+        with self._get_session() as session:            
+            status_artigo = session.query(StatusArtigo).filter_by(doi=doi).first()
+            if status_artigo:
+                status_artigo.status = status
+                status_artigo.alertas = alertas
+            else:
+                try:
+                    status_artigo = StatusArtigo(
+                        doi=doi,
+                        status=status,
+                        alertas=alertas,
+                        impacto_clinico=impacto_clinico  # Inicialmente None, pode ser atualizado depois
+                    )
+                except Exception as e:
+                    print(f"Erro ao criar o status do artigo DOI {doi}: {e}")
+                    return None
+                
+                session.add(status_artigo)
+                    
+            session.commit()
+
     def get_articles_by_medical_category(self, category: str) -> List[Dict]:
         """Busca artigos por categoria médica (texto exato)."""
         with self._get_session() as session:
@@ -138,13 +162,13 @@ class ArticleFactory:
             return [self._artigo_to_dict(a) for a in artigos]
         
     def get_article_parsed(self) -> List[Dict]:
-        """Retorna todos os artigos que foram parseados e possuem dados intrinsecos."""
+        """Retorna todos os artigos que foram parseados e possuem dados estatisticos."""
         with self._get_session() as session:
             artigos = session.query(Artigo).filter_by(is_parsed=True).all()
             return [self._artigo_to_dict(a) for a in artigos]
         
-    def get_article_data(self, doi: str) -> Optional[Dict]:
-        """Recupera o resumo médico completo de um artigo."""
+    def get_statistical_data(self, doi: str) -> Optional[Dict]:
+        """Recupera os dados estatisticos de um artigo."""
         with self._get_session() as session:
             resumo = session.query(DadosEstatisticos).filter_by(doi=doi).first()
             if not resumo:
@@ -154,8 +178,9 @@ class ArticleFactory:
                 "metadados": resumo.metadados,
                 "populacao": resumo.populacao,
                 "intervencao": resumo.intervencao,
-                "resultados": resumo.resultados,
-                "impacto_clinico": resumo.impacto_clinico,
+                "resultados_quantitativos": resumo.resultados_quantitativos,
+                "resultados_qualitativos": resumo.resultados_qualitativos,
+                "desfechos": resumo.desfechos,
             }
     
     def articles_doi_for_users(self, user_id: str) -> List:

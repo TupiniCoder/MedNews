@@ -9,14 +9,14 @@ class DadosEstatisticos(BaseModel):
     valor_efeito: float
     ic_inferior: float
     ic_superior: float
-    p_valor: Optional[float] = None
+    p_value: Optional[float] = None
     i2_heterogeneidade: Optional[float] = None 
     eventos_intervencao: Optional[int] = None
     total_intervencao: Optional[int] = None
     eventos_controle: Optional[int] = None
     total_controle: Optional[int] = None
 
-class EngineStatistical:
+class StatisticalEngine:
     """
     Avaliador determinístico de EBM.
     Valida a matemática antes do LLM emitir opinião.
@@ -49,7 +49,7 @@ class EngineStatistical:
                 alertas.append("⚠️ HETEROGENEIDADE MODERADA: Resultados devem ser interpretados com cautela.")
 
         # 4. Regra do p-valor (Opcional, pois o IC já dita a regra principal)
-        if dados.p_valor is not None and dados.p_valor >= 0.05:
+        if dados.p_value is not None and dados.p_value >= 0.05:
              if dados.ic_inferior > 1.0 or dados.ic_superior < 1.0:
                  alertas.append("🔴 PARADOXO ESTATÍSTICO: O IC indica significância, mas o p-valor é >= 0.05. Possível erro de extração ou no estudo original.")
 
@@ -58,9 +58,10 @@ class EngineStatistical:
         resultado = {
             "status": status_validade,
             "alertas_gerados": alertas,
+            "impacto_clinico": impacto_clinico
         }
         
-        return resultado.update(impacto_clinico)
+        return resultado
 
     @staticmethod
     def calcular_impacto_clinico(dados: DadosEstatisticos) -> Dict[str, any]:

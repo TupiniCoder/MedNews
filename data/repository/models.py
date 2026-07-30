@@ -55,8 +55,9 @@ class DadosEstatisticos(Base):
     metadados = Column(JSON, nullable=True)          # JSON string
     populacao = Column(JSON, nullable=True)          # JSON string
     intervencao = Column(JSON, nullable=True)         # JSON string
-    resultados = Column(JSON, nullable=True)          # JSON string
-    impacto_clinico = Column(JSON, nullable=True)      # JSON string 
+    resultados_quantitativos = Column(JSON, nullable=True)          # JSON string
+    resultados_qualitativos = Column(JSON, nullable=True)          # JSON string
+    desfechos = Column(JSON, nullable=True)      # JSON string 
 
     artigo = relationship("Artigo", back_populates="dados_estatisticos")
 
@@ -72,6 +73,8 @@ class StatusArtigo(Base):
     __tablename__ = "status_artigos"
     doi = Column(String(255), ForeignKey("artigos.doi", ondelete="CASCADE"), primary_key=True)
     status = Column(String(50), nullable=False)
+    alertas = Column(JSON, nullable=True)  # JSON string
+    impacto_clinico = Column(JSON, nullable=True)  # JSON string
 
     artigo = relationship("Artigo", back_populates="status_artigos")
 
